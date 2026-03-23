@@ -1,0 +1,14 @@
+u,v,b_edge,alt_path_len,alt_path_nodes,alt_path_edge_origins,alt_uses_nonB_edge
+sea-level rise,inundation,sea-level rise -> inundation,2,sea-level rise -> flood -> inundation,A+B ; B,1
+sea-level rise,migration,sea-level rise -> migration,2,sea-level rise -> flood -> migration,A+B ; B,1
+wildfire,mortality,wildfire -> mortality,3,wildfire -> resilience -> vector-borne diseas -> mortality,A ; B ; B,1
+biodiversity,resilience,biodiversity -> resilience,2,biodiversity -> wildfire -> resilience,B ; A,1
+drought,livestock production,drought -> livestock production,2,drought -> heat stress -> livestock production,A+B ; B,1
+drought,migration,drought -> migration,2,drought -> sea-level rise -> migration,A ; B,1
+drought,mortality,drought -> mortality,2,drought -> heat stress -> mortality,A+B ; A+B,1
+drought,scarcity,drought -> scarcity,2,drought -> water resource -> scarcity,A ; B,1
+drought,wildfire,drought -> wildfire,2,drought -> sea-level rise -> wildfire,A ; A,1
+drought,crop yield,drought -> crop yield,3,drought -> sea-level rise -> flood -> crop yield,A ; A+B ; B,1
+fire weather,wildfire,fire weather -> wildfire,2,fire weather -> sea-level rise -> wildfire,A ; A,1
+storm,flood,storm -> flood,2,storm -> extreme precipitation -> flood,B ; A+B,1
+air conditioning,morbidity,air conditioning -> morbidity,2,air conditioning -> heat stress -> morbidity,A+B ; A,1

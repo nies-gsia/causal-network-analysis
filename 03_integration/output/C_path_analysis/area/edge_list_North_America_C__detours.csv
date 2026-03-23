@@ -1,0 +1,19 @@
+u,v,b_edge,alt_path_len,alt_path_nodes,alt_path_edge_origins,alt_uses_nonB_edge
+higher temperature,sea-level rise,higher temperature -> sea-level rise,2,higher temperature -> storm -> sea-level rise,B ; A,1
+higher temperature,storm,higher temperature -> storm,2,higher temperature -> sea-level rise -> storm,B ; A,1
+higher temperature,drought,higher temperature -> drought,2,higher temperature -> snow -> drought,B ; A+B,1
+sea-level rise,flood,sea-level rise -> flood,2,sea-level rise -> storm -> flood,A ; A+B,1
+air conditioning,morbidity,air conditioning -> morbidity,6,air conditioning -> heat stress -> wildfire -> biodiversity -> resilience -> vector-borne diseas -> morbidity,B ; A ; B ; B ; B ; B,1
+air conditioning,mortality,air conditioning -> mortality,2,air conditioning -> heat stress -> mortality,B ; A+B,1
+aridity,wildfire,aridity -> wildfire,2,aridity -> drought -> wildfire,B ; A+B,1
+biodiversity,food security,biodiversity -> food security,2,biodiversity -> fishery -> food security,B ; A+B,1
+biodiversity,resilience,biodiversity -> resilience,2,biodiversity -> fishery -> resilience,B ; A,1
+biodiversity,fishery,biodiversity -> fishery,2,biodiversity -> tourism -> fishery,B ; A,1
+drought,migration,drought -> migration,2,drought -> heat stress -> migration,B ; A,1
+drought,mortality,drought -> mortality,2,drought -> heat stress -> mortality,B ; A+B,1
+drought,scarcity,drought -> scarcity,3,drought -> wildfire -> water resource -> scarcity,A+B ; A ; B,1
+drought,tree mortality,drought -> tree mortality,2,drought -> wildfire -> tree mortality,A+B ; B,1
+fishery,livelihood,fishery -> livelihood,2,fishery -> food security -> livelihood,A+B ; B,1
+flood,vector-borne diseas,flood -> vector-borne diseas,5,flood -> transportation -> tourism -> fishery -> resilience -> vector-borne diseas,B ; B ; A ; A ; B,1
+extreme precipitation,wildfire,extreme precipitation -> wildfire,2,extreme precipitation -> drought -> wildfire,B ; A+B,1
+tourism,livelihood,tourism -> livelihood,2,tourism -> fishery -> livelihood,A ; B,1

@@ -1,0 +1,344 @@
+node_id,label,normalized_text,representative_text,node_category,node_role,raw_variants,total_occurrences,doc_freq
+1,aal,aal,AAL,loss,downstream,AAL,20,2
+2,adaptation,adaptive capacity,Adaptive capacity,adaptation,upstream,Adaptive capacity,22,2
+3,adaptation finance,adaptation finance,adaptation finance,adaptation,upstream,adaptation finance,101,4
+4,adaptation finance gap,adaptation finance gap,adaptation finance gap,adaptation,downstream,adaptation finance gap,34,2
+5,adaptation fund,adaptation fund,Adaptation Fund,adaptation,upstream,Adaptation Fund,22,4
+6,aerosol,aerosol,aerosols,other,upstream,aerosols,20,2
+7,affordability,affordability,affordability,adaptation,upstream,affordability,21,6
+8,agricultural expansion,agricultural expansion,agricultural expansion,other,upstream,agricultural expansion,23,1
+9,agricultural productivity,agricultural productivity,agricultural productivity,adaptation,both_or_unclear,agricultural productivity,28,3
+10,agroecology,agroecology,agroecology,adaptation,upstream,Agroecology;agroecology,50,2
+11,agroforestry,agroforestry,Agroforestry Systems,adaptation,upstream,Agroforestry;Agroforestry Systems;Forestry;agroforestry;agroforestry systems;forestry,317,11
+12,air conditioning,air conditioning,air conditioning,adaptation,upstream,air conditioning,31,2
+13,air pollution,air pollution,air pollution,other,upstream,air pollution,70,3
+14,air quality,air quality,air quality,damage,downstream,air quality,59,3
+15,amphibian,amphibian,amphibians,other,both_or_unclear,amphibians,26,1
+16,anxiety,anxiety,anxiety,loss,downstream,anxiety,24,1
+17,aquaculture,aquaculture,aquaculture,other,both_or_unclear,Aquaculture;aquaculture,289,5
+18,aridity,aridity,aridity,other,upstream,aridity,67,1
+19,armed conflict,armed conflict,armed conflict,other,both_or_unclear,armed conflict;armed conflicts;conflict;conflicts;violence;violent conflict,517,13
+20,belém roadmap,belém roadmap,Belém Roadmap,other,both_or_unclear,Belém Roadmap,22,2
+21,biodiversity,biodiversity,biodiversity,loss,downstream,Biodiversity;Biodiversity and Ecosystem Services;Ecosystem Services;biodiversity;biodiversity and ecosystem services;biodiversity conservation;biodiversity hotspots;biodiversity loss;ecosystem function;ecosystem functions;ecosystem services;marine biodiversity,1382,32
+22,bioenergy,bioenergy,bioenergy,adaptation,upstream,bioenergy,31,1
+23,biological diversity,biological diversity,Biological Diversity,loss,downstream,Biological Diversity,28,2
+24,biomass,biomass,biomass,other,both_or_unclear,biomass,72,1
+25,biome shift,biome shift,biome shifts,loss,downstream,biome shifts,22,1
+26,blended finance,blended finance,blended finance,adaptation,upstream,blended finance,21,5
+27,building resilience,building resilience,Building Resilience,adaptation,upstream,Building Resilience,20,3
+28,burned area,burned area,burned area,damage,downstream,burned area,42,2
+29,carbon capture,carbon capture,carbon capture,adaptation,upstream,carbon capture,18,2
+30,carbon dioxide,carbon dioxide,carbon dioxide,other,upstream,carbon dioxide,33,3
+31,carbon sequestration,carbon sequestration,carbon sequestration,other,both_or_unclear,carbon sequestration,52,2
+32,carbon storage,carbon storage,carbon storage,adaptation,upstream,carbon storage,53,2
+33,cholera,cholera,cholera,damage,downstream,cholera,23,1
+34,clean water,clean water,clean water,damage,downstream,clean water,21,4
+35,cleaner production,cleaner production,Cleaner Production,other,both_or_unclear,Cleaner Production,28,1
+36,climate finance,climate finance,climate finance,adaptation,upstream,climate finance,77,5
+37,climate-smart agriculture,climate-smart agriculture,climate-smart agriculture,adaptation,upstream,climate-smart agriculture,31,4
+38,coal,coal,coal,other,both_or_unclear,coal,20,3
+39,coastal ecosystem,coastal ecosystem,coastal ecosystems,loss,downstream,coastal ecosystems,136,4
+40,coastal erosion,coastal erosion,coastal erosion,adaptation,upstream,coastal erosion;coastal protection,139,6
+41,coastal flooding,coastal flooding,coastal flooding,other,upstream,coastal flooding,96,3
+42,coastal hazard,coastal hazard,coastal hazards,other,upstream,coastal hazards,25,1
+43,coastal risk,coastal risk,coastal risks,other,upstream,coastal risks,18,1
+44,coastal wetland,coastal wetland,coastal wetlands,other,both_or_unclear,coastal wetlands,26,1
+45,coffee,coffee,coffee,other,both_or_unclear,coffee,21,4
+46,community-based adaptation,community-based adaptation,community-based adaptation,adaptation,upstream,community-based adaptation,30,1
+47,compensation,compensation,compensation,damage,both_or_unclear,compensation,18,2
+48,compound event,compound event,compound events,other,upstream,compound events,20,1
+49,conservation agriculture,conservation agriculture,conservation agriculture,adaptation,upstream,conservation agriculture,29,2
+50,coral bleaching,coral bleaching,coral bleaching,damage,downstream,coral bleaching,25,1
+51,coral reef,coral reef,coral reefs,loss,downstream,coral reefs,149,5
+52,corruption,corruption,corruption,other,upstream,corruption,23,1
+53,cotton,cotton,cotton,other,both_or_unclear,cotton,20,2
+54,crop diversification,crop diversification,crop diversification,adaptation,upstream,crop diversification,23,3
+55,crop yield,crop loss,crop losses,loss,downstream,crop losses;crop production;crop yields;harvest,170,13
+56,cultivation,cultivation,cultivation,other,both_or_unclear,cultivation,38,3
+57,cultural heritage,cultural heritage,cultural heritage,loss,downstream,cultural heritage,62,4
+58,cultural identity,cultural identity,cultural identity,loss,downstream,cultural identity,24,1
+59,dam,dam,dams,other,upstream,dams,32,1
+60,deforestation,deforestation,deforestation,loss,downstream,Deforestation;deforestation;forest degradation,264,9
+61,dengue,dengue,dengue,loss,downstream,dengue;dengue fever,89,3
+62,deoxygenation,deoxygenation,deoxygenation,damage,upstream,deoxygenation,30,3
+63,depression,depression,depression,loss,downstream,depression,18,1
+64,desertification,desertification,desertification,loss,downstream,Desertification;desertification,159,6
+65,diarrhoea,diarrhoea,diarrhoea,loss,downstream,diarrhoea,22,1
+66,disability,disability,disability,other,upstream,disabilities;disability,42,5
+67,disaster loss,disaster loss,disaster losses,loss,downstream,disaster losses,26,4
+68,disaster management,disaster management,disaster management,adaptation,upstream,disaster management,20,2
+69,disaster preparedness,disaster preparedness,disaster preparedness,adaptation,upstream,disaster preparedness,21,4
+70,disaster risk reduction,disaster risk management,Disaster Risk Reduction,adaptation,upstream,Disaster Risk Reduction;Disaster risk reduction;disaster risk management;disaster risk reduction,544,10
+71,discrimination,discrimination,discrimination,other,both_or_unclear,discrimination,24,2
+72,disease,infectiou diseas,infectious diseases,loss,downstream,infectious diseases,36,2
+73,dispersal,dispersal,dispersal,other,both_or_unclear,dispersal,26,1
+74,drainage,drainage,drainage,adaptation,both_or_unclear,drainage,20,3
+75,drinking water,drinking water,drinking water,loss,both_or_unclear,drinking water,34,2
+76,drought,drought,drought,other,upstream,Drought;Droughts;drought;drought stress;droughts;severe droughts,1317,9
+77,dry season,dry season,dry season,other,upstream,dry season,26,2
+78,dry spell,dry spell,dry spells,other,upstream,dry spells,20,2
+79,dust storm,dust storm,dust storms,other,upstream,dust storms,33,1
+80,early warning system,early warning,EWS,adaptation,upstream,EWS;early warning;early warning systems,175,15
+81,earthquake,earthquake,earthquakes,other,upstream,earthquakes,50,3
+82,ecological indicator,ecological indicator,Ecological Indicators,other,both_or_unclear,Ecological Indicators,27,1
+83,economic activity,economic activity,economic activity,loss,downstream,economic activities;economic activity,44,2
+84,economic growth,economic growth,economic growth,loss,downstream,economic growth,93,4
+85,ecosystem degradation,ecosystem degradation,ecosystem degradation,loss,downstream,ecosystem degradation,18,2
+86,ecosystem structure,ecosystem structure,ecosystem structure,damage,downstream,ecosystem structure,31,1
+87,ecosystem-based adaptation,ecosystem-based adaptation,ecosystem-based adaptation,adaptation,upstream,Ecosystem-based adaptation;ecosystem-based adaptation,66,1
+88,el niño,el niño,El Niño,other,upstream,El Niño,44,3
+89,el niño-southern oscillation,el niño-southern oscillation,El Niño-Southern Oscillation,other,upstream,El Niño-Southern Oscillation,19,2
+90,electricity,electricity,electricity,other,both_or_unclear,electricity,38,4
+91,employment,employment,employment,loss,both_or_unclear,employment;jobs,169,8
+92,endemic specy,endemic specy,endemic species,loss,downstream,endemic species,27,1
+93,energy demand,energy demand,energy demand,damage,downstream,energy demand,26,2
+94,energy efficiency,energy efficiency,energy efficiency,adaptation,upstream,energy efficiency,26,3
+95,energy production,energy production,energy production,other,both_or_unclear,energy production,19,2
+96,energy system,energy system,energy systems,other,both_or_unclear,energy systems,25,3
+97,enso,enso,ENSO,other,upstream,ENSO,54,2
+98,epidemic,epidemic,epidemics,other,upstream,epidemics,20,2
+99,estuary,estuary,Estuaries,other,both_or_unclear,Estuaries,31,1
+100,eutrophication,eutrophication,eutrophication,other,upstream,eutrophication,29,1
+101,evapotranspiration,evapotranspiration,evapotranspiration,other,upstream,evapotranspiration,32,1
+102,existing inequality,existing inequality,existing inequalities,other,upstream,existing inequalities,18,2
+103,extinction,extinction,extinction,loss,downstream,extinction;extinction risk;extinctions,134,2
+104,extreme precipitation,extreme precipitation,extreme precipitation,other,upstream,Precipitation;Rainfall;extreme precipitation;extreme rainfall;heavy precipitation;heavy rainfall;precipitation;rainfall;rainfall patterns,740,22
+105,extreme weather,extreme weather event,Extreme weather events,other,upstream,Extreme weather events,20,2
+106,fatality,fatality,fatalities,loss,downstream,fatalities,24,3
+107,fire management,fire management,fire management,adaptation,upstream,fire management,18,2
+108,fire regime,fire regime,fire regimes,other,upstream,fire regimes,18,1
+109,fire suppression,fire suppression,fire suppression,adaptation,upstream,fire suppression,20,2
+110,fire weather,fire weather,fire weather,other,upstream,fire weather,19,1
+111,fish stock,fish stock,fish stocks,loss,downstream,fish stocks,23,4
+112,fishery,fishery,fisheries,other,both_or_unclear,Fisheries;fisheries;fishing;small-scale fisheries,669,10
+113,flood,flash flood,flash floods,other,upstream,Flooding;Floods;flash floods;flood;flood events;flood risks;flooding;floods;river flooding;river floods,1128,23
+114,flood protection,flood protection,flood protection,adaptation,upstream,flood protection,25,4
+115,flood risk management,flood risk management,Flood Risk Management,adaptation,upstream,Flood Risk Management;flood risk management,42,2
+116,food availability,food availability,food availability,loss,downstream,food availability,32,3
+117,food price,food price,food prices,loss,downstream,food prices,26,3
+118,food production,agricultural production,agricultural production,loss,both_or_unclear,agricultural production;food production,206,9
+119,food safety,food safety,food safety,adaptation,both_or_unclear,food safety,20,1
+120,food security,food insecurity,Global Food Security,loss,downstream,Food Security;Food security;Global Food Security;food insecurity;food security,775,15
+121,food supply,food supply,food supply,loss,downstream,food supply,18,3
+122,food system,agrifood system,agrifood systems,other,both_or_unclear,agrifood systems;food system;food systems,230,9
+123,food web,food web,food webs,other,both_or_unclear,food webs,22,1
+124,forest management,forest management,forest management,adaptation,upstream,forest management,24,3
+125,fossil fuel,fossil fuel,fossil fuels,other,upstream,fossil fuels,29,4
+126,future climate scenario,future climate scenario,future climate scenarios,other,upstream,future climate scenarios,20,1
+127,gdp,gdp,GDP,other,both_or_unclear,GDP,194,7
+128,gender equality,gender equality,gender equality,other,both_or_unclear,gender equality,28,3
+129,ghg emission,carbon emission,GHG emissions,other,upstream,GHG emissions;carbon emissions;emissions;greenhouse gas emissions;greenhouse gas fluxes;related global greenhouse gas emission pathways,372,21
+130,glacier,glacier,glaciers,other,both_or_unclear,glaciers,74,2
+131,glacier retreat,glacier retreat,glacier retreat,other,upstream,glacier retreat,23,2
+132,grant,grant,grants,adaptation,upstream,grants,45,6
+133,green climate fund,green climate fund,Green Climate Fund,other,upstream,Green Climate Fund,48,5
+134,green infrastructure,green infrastructure,green infrastructure,adaptation,upstream,green infrastructure,58,3
+135,green roof,green roof,green roofs,adaptation,upstream,green roofs,26,2
+136,green space,green space,green spaces,adaptation,upstream,green spaces,19,1
+137,greenhouse gas,greenhouse gas,greenhouse gases,other,upstream,greenhouse gases,33,6
+138,groundwater,groundwater,groundwater,other,both_or_unclear,groundwater,84,3
+139,growing season,growing season,growing season,other,both_or_unclear,growing season,47,4
+140,hab,hab,HABs,other,both_or_unclear,HABs,29,2
+141,habitat,habitat loss,habitat loss,loss,downstream,habitat loss;suitable habitat,68,2
+142,harmful algal bloom,harmful algal bloom,harmful algal blooms,damage,downstream,harmful algal blooms,44,2
+143,health care,health care,health care,other,both_or_unclear,health care,31,4
+144,health impact,health impact,health impacts,loss,downstream,health impacts,50,5
+145,health outcome,health outcome,health outcomes,loss,downstream,health outcomes,18,2
+146,health service,health service,health services,adaptation,upstream,health services,18,1
+147,healthcare,healthcare,healthcare,other,both_or_unclear,healthcare,21,5
+148,healthy diet,healthy diet,healthy diets,adaptation,downstream,healthy diets,21,4
+149,heat extreme,heat extreme,heat extremes,other,upstream,heat extremes,22,1
+150,heat stress,extreme heat,extreme heat,other,upstream,Heat stress;Heatwaves;extreme heat;extreme heat events;heat stress;heat waves;heatwaves,595,21
+151,higher temperature,air temperature,air temperature,other,upstream,Higher temperatures;Temperature;air temperature;ambient temperature;extreme temperatures;global temperature;high temperatures;higher temperatures;increased temperatures;increasing temperatures;rising temperatures;temperature;temperature increase;temperatures;warming temperatures,975,31
+152,hot day,hot day,hot days,other,upstream,hot days,19,1
+153,housing,housing,housing,other,both_or_unclear,housing,68,5
+154,human capital,human capital,human capital,other,both_or_unclear,human capital,25,2
+155,human security,human security,Human Security,other,both_or_unclear,Human Security;human security,38,4
+156,human well-being,human well-being,human well-being,loss,downstream,Wellbeing;human well-being;well-being;wellbeing,339,11
+157,humidity,humidity,humidity,other,upstream,humidity,31,2
+158,hunger,hunger,hunger,loss,downstream,hunger,56,5
+159,hunting,hunting,hunting,other,both_or_unclear,hunting,24,2
+160,hurricane,hurricane,hurricanes,other,upstream,hurricanes,51,4
+161,hurricane harvey,hurricane harvey,Hurricane Harvey,other,both_or_unclear,Hurricane Harvey,18,1
+162,hurricane sandy,hurricane sandy,Hurricane Sandy,other,both_or_unclear,Hurricane Sandy,21,1
+163,hydropower production,hydropower,hydropower,loss,both_or_unclear,hydropower;hydropower production,58,3
+164,hypoxia,hypoxia,hypoxia,other,upstream,hypoxia,30,1
+165,income,income,income,loss,downstream,income;incomes,176,6
+166,inequality,inequality,inequality,other,both_or_unclear,inequalities;inequality;social inequalities,260,5
+167,inequity,inequity,inequities,other,upstream,inequities;inequity,59,2
+168,inflation,inflation,inflation,loss,downstream,inflation,21,3
+169,informal settlement,informal settlement,informal settlements,other,upstream,informal settlements,101,1
+170,infrastructure,resilient infrastructure,resilient infrastructure,adaptation,upstream,resilient infrastructure,25,4
+171,institutional capacity,institutional capacity,institutional capacity,adaptation,upstream,institutional capacity,21,4
+172,insurance,insurance,insurance,adaptation,upstream,Insurance;insurance,197,6
+173,international environmental agreement,international environmental agreement,International Environmental Agreements,other,upstream,International Environmental Agreements,18,2
+174,intolerable risk,intolerable risk,intolerable risks,other,both_or_unclear,intolerable risks,26,3
+175,inundation,inundation,inundation,other,upstream,inundation,34,1
+176,invasive specy,invasive specy,invasive species,other,both_or_unclear,invasive species,83,3
+177,irrigated agriculture,irrigated agriculture,irrigated agriculture,adaptation,upstream,irrigated agriculture,19,1
+178,irrigation,irrigation,irrigation,adaptation,upstream,Irrigation;irrigation,174,5
+179,job creation,job creation,job creation,other,both_or_unclear,job creation,23,3
+180,kelp forest,kelp forest,kelp forests,loss,downstream,kelp forests,33,1
+181,labor demand,labor demand,labor demand,other,both_or_unclear,labor demand,21,1
+182,labor income,labor income,labor income,loss,downstream,labor income,18,1
+183,labour productivity,labour productivity,labour productivity,loss,downstream,labour productivity,23,3
+184,land degradation,land degradation,land degradation,loss,upstream,Land Degradation;land degradation,142,5
+185,land subsidence,land subsidence,land subsidence,damage,upstream,land subsidence;subsidence,43,3
+186,land tenure,land tenure,land tenure,adaptation,upstream,land tenure,20,2
+187,land use change,land use,land use,other,both_or_unclear,Land Use;land use;land use change,231,6
+188,land use policy,land use policy,Land Use Policy,adaptation,both_or_unclear,Land Use Policy,94,3
+189,land-use change,land-use change,land-use change,other,upstream,land-use change,26,2
+190,landslide,landslide,landslides,other,upstream,landslides,99,5
+191,litigation,litigation,litigation,other,upstream,litigation,21,1
+192,livelihood,livelihood,livelihood diversification,loss,downstream,Livelihoods;livelihood;livelihood diversification;livelihoods;rural livelihoods,767,13
+193,livestock production,livestock production,livestock production,other,both_or_unclear,livestock production,50,4
+194,living standard,living standard,living standards,loss,downstream,living standards,28,2
+195,local extinction,local extinction,local extinction,loss,downstream,local extinction,19,1
+196,local knowledge,indigenou knowledge,Indigenous knowledge,adaptation,upstream,Indigenous Knowledge;Indigenous knowledge,157,1
+197,local livelihood,local livelihood,local livelihoods,other,both_or_unclear,local livelihoods,18,2
+198,lyme disease,lyme disease,Lyme disease,loss,downstream,Lyme disease,25,1
+199,malaria,malaria,malaria,loss,downstream,malaria,83,2
+200,malnutrition,malnutrition,malnutrition,loss,downstream,malnutrition;undernutrition,90,5
+201,managed retreat,managed retreat,managed retreat,adaptation,upstream,Managed retreat;managed retreat,37,1
+202,mangrove,mangrove,mangroves,other,both_or_unclear,Mangroves;mangroves,187,5
+203,manufacturing,manufacturing,manufacturing,other,both_or_unclear,manufacturing,18,3
+204,marginalization,marginalization,marginalization,other,upstream,marginalization,27,2
+205,marine ecosystem,marine ecosystem,marine ecosystems,loss,downstream,marine ecosystems,83,5
+206,marine fishery,marine fishery,marine fisheries,other,both_or_unclear,marine fisheries,22,2
+207,marine heatwave,marine heatwave,marine heatwaves,other,upstream,marine heatwaves,58,3
+208,marine resource,marine resource,marine resources,loss,both_or_unclear,marine resources,20,3
+209,marine specy,marine specy,marine species,other,both_or_unclear,marine species,42,1
+210,medicinal plant,medicinal plant,medicinal plants,adaptation,both_or_unclear,medicinal plants,20,1
+211,mental health,mental health,mental health,loss,downstream,Mental Health;mental health,118,3
+212,methane,methane,methane,other,upstream,methane,20,3
+213,mhw,mhw,MHWs,other,upstream,MHWs,71,1
+214,migration,climate-related migration,climate-related migration,adaptation,downstream,Migration;climate-related migration;displacement;human migration;internal migration;international migration;migration;relocation,917,16
+215,mining,mining,mining,other,upstream,mining,32,4
+216,mobility,human mobility,human mobility,adaptation,both_or_unclear,human mobility;mobility,104,8
+217,morbidity,morbidity,morbidity,loss,downstream,morbidity,62,1
+218,mortality,heat-related mortality,heat-related mortality,loss,downstream,heat-related mortality;mortality,303,6
+219,mpa,mpa,MPAs,other,both_or_unclear,MPAs,31,1
+220,nationally determined contribution,nationally determined contribution,NDCs,adaptation,upstream,NDCs;Nationally Determined Contributions;nationally determined contributions,171,12
+221,natural disaster,natural disaster,natural disasters,other,upstream,natural disasters,63,5
+222,natural hazard,natural hazard,Natural Hazards,other,upstream,Natural Hazards;Natural hazards,115,4
+223,nature-based solution,nature-based solution,nature-based solutions,adaptation,upstream,Nature-Based Solutions;Nature-based Solutions;Nature-based solutions;nature-based solutions,224,7
+224,ncqg,ncqg,NCQG,other,both_or_unclear,NCQG,39,1
+225,nitrogen,nitrogen,nitrogen,other,both_or_unclear,nitrogen,22,1
+226,non-climate driver,non-climate driver,non-climate drivers,other,upstream,non-climate drivers,38,1
+227,ocean acidification,acidification,acidification,other,upstream,Acidification;Ocean Acidification;Ocean acidification;acidification;ocean acidification,449,8
+228,ocean warming,ocean warming,ocean warming,other,upstream,Ocean warming;ocean warming,125,3
+229,outbreak,outbreak,outbreaks,other,both_or_unclear,outbreaks,40,2
+230,oxygen,oxygen,oxygen,other,both_or_unclear,oxygen,22,1
+231,ozone,ozone,ozone,other,both_or_unclear,ozone,36,2
+232,pandemic,pandemic,pandemics,other,both_or_unclear,pandemics,18,2
+233,pari agreement,pari agreement,Paris Agreement,other,both_or_unclear,Paris Agreement,240,8
+234,pastoralism,pastoralism,Pastoralism,other,both_or_unclear,Pastoralism;pastoralism,47,2
+235,pdna,pdna,PDNAs,other,upstream,PDNAs,19,1
+236,peatland,peatland,peatlands,other,both_or_unclear,peatlands,56,2
+237,permafrost degradation,permafrost degradation,permafrost degradation,other,upstream,permafrost degradation,19,1
+238,permafrost thaw,permafrost thaw,permafrost thaw,other,upstream,permafrost thaw,32,1
+239,pesticide,pesticide,pesticides,other,upstream,pesticides,21,2
+240,phosphoru,phosphoru,phosphorus,other,both_or_unclear,phosphorus,20,2
+241,photosynthesi,photosynthesi,photosynthesis,other,both_or_unclear,photosynthesis,31,1
+242,phytoplankton,phytoplankton,phytoplankton,other,both_or_unclear,phytoplankton,31,2
+243,planned relocation,planned relocation,planned relocation,adaptation,upstream,planned relocation,24,1
+244,plant specy,plant specy,plant species,loss,downstream,plant species,18,1
+245,pollination,pollination,pollination,loss,downstream,pollination,26,2
+246,pollutant,pollutant,pollutants,other,upstream,pollutants,26,2
+247,poor household,poor household,poor households,other,upstream,poor households,30,2
+248,population growth,population growth,population growth,other,upstream,population growth,75,4
+249,poverty,extreme poverty,extreme poverty,damage,both_or_unclear,Poverty;extreme poverty;poverty;poverty alleviation;poverty reduction,576,12
+250,pre-industrial level,pre-industrial level,pre-industrial levels,other,both_or_unclear,pre-industrial levels,94,6
+251,pre-industrial period,pre-industrial period,pre-industrial period,other,both_or_unclear,pre-industrial period,26,2
+252,primary production,primary production,primary production,other,both_or_unclear,primary production,37,3
+253,primary productivity,primary productivity,primary productivity,other,both_or_unclear,primary productivity,26,2
+254,protected area,marine protected area,marine protected areas,adaptation,upstream,Protected areas;marine protected areas;protected areas,170,6
+255,range shift,range shift,range shifts,adaptation,downstream,range shifts,31,1
+256,rapid warming,rapid warming,rapid warming,other,upstream,rapid warming,19,1
+257,recreation,recreation,recreation,other,both_or_unclear,recreation,41,1
+258,redd,redd,REDD+,adaptation,upstream,REDD+,54,3
+259,reforestation,afforestation,afforestation,adaptation,upstream,afforestation;reforestation,89,4
+260,refugee,refugee,Refugees,loss,downstream,Refugees,19,4
+261,refugia,refugia,refugia,adaptation,upstream,refugia,31,1
+262,remittance,remittance,remittances,adaptation,upstream,remittances,33,1
+263,renewable energy,renewable energy,renewable energy,other,both_or_unclear,renewable energy,30,4
+264,reservoir,reservoir,reservoirs,other,both_or_unclear,reservoirs,21,2
+265,resilience,climate resilience,climate resilience,adaptation,both_or_unclear,Climate Resilience;Resilience;climate resilience;community resilience;resilience;restoration;urban resilience,1554,28
+266,respiration,respiration,respiration,other,both_or_unclear,respiration,18,1
+267,revenue,revenue,revenues,other,both_or_unclear,revenues,18,2
+268,risk perception,risk perception,risk perception,adaptation,upstream,risk perception,20,1
+269,runoff,runoff,runoff,other,upstream,runoff,74,2
+270,salinity,salinity,salinity,other,upstream,salinity,40,2
+271,salinization,salinization,salinization,damage,downstream,salinization,22,2
+272,saltwater intrusion,saltwater intrusion,saltwater intrusion,other,upstream,saltwater intrusion,20,3
+273,sanitation,sanitation,sanitation,other,both_or_unclear,Sanitation;sanitation,156,5
+274,scarcity,scarcity,scarcity,loss,downstream,scarcity,29,2
+275,sea ice,sea ice,sea ice,other,upstream,sea ice,29,1
+276,sea-level rise,ccb slr,CCB SLR,other,upstream,CCB SLR;SLR;Sea Level Rise;Sea-Level Rise;Sea-level rise;rising sea levels;sea level;sea level rise;sea levels;sea-level rise,1003,19
+277,seafood,seafood,seafood,other,both_or_unclear,seafood,27,2
+278,seagrass,seagrass,seagrasses,loss,both_or_unclear,seagrasses,33,2
+279,seagrass meadow,seagrass meadow,seagrass meadows,other,both_or_unclear,seagrass meadows,26,1
+280,seasonality,seasonality,seasonality,other,upstream,seasonality,49,1
+281,seawall,seawall,seawalls,adaptation,upstream,seawalls,25,1
+282,sedimentation,sedimentation,sedimentation,damage,downstream,sedimentation,18,1
+283,sendai framework,sendai framework,Sendai Framework,other,both_or_unclear,Sendai Framework,79,4
+284,settlement,resettlement,resettlement,adaptation,upstream,resettlement,30,1
+285,shared socioeconomic pathway,shared socioeconomic pathway,Shared Socioeconomic Pathways,other,upstream,Shared Socioeconomic Pathways,32,2
+286,shipping,shipping,shipping,other,both_or_unclear,shipping,33,3
+287,slow-onset event,slow-onset event,slow-onset events,other,upstream,slow-onset events,23,4
+288,slum,slum,slums,other,both_or_unclear,slums,19,1
+289,smoke,smoke,smoke,other,both_or_unclear,smoke,23,2
+290,snow,snow,snow,other,upstream,snow,96,3
+291,snow cover,snow cover,snow cover,other,upstream,snow cover,23,1
+292,social capital,social capital,social capital,adaptation,upstream,social capital,34,1
+293,social protection,social protection,social protection,adaptation,upstream,social protection,58,6
+294,social safety net,social safety net,social safety nets,adaptation,upstream,social safety nets,22,2
+295,social vulnerability,social vulnerability,social vulnerability,other,upstream,social vulnerability,27,1
+296,soil erosion,soil erosion,soil erosion,damage,downstream,soil erosion,56,5
+297,soil fertility,soil fertility,soil fertility,loss,downstream,soil fertility,21,3
+298,soil moisture,soil moisture,soil moisture,other,upstream,soil moisture,54,2
+299,specy composition,specy composition,species composition,loss,downstream,species composition,20,1
+300,specy distribution,specy distribution,species distributions,other,downstream,species distributions,20,1
+301,specy richness,specy richness,species richness,loss,downstream,species richness,22,1
+302,sst,sst,SST,other,upstream,SST,26,1
+303,storm,cyclone,cyclones,other,upstream,cyclones;storms;tropical cyclones,351,11
+304,storm surge,storm surge,storm surges,other,upstream,storm surge;storm surges,84,3
+305,streamflow,streamflow,streamflow,other,upstream,streamflow,29,1
+306,supply chain,supply chain,supply chains,other,both_or_unclear,supply chains,45,5
+307,surface water,surface water,surface waters,other,both_or_unclear,surface waters,20,1
+308,survival,survival,survival,loss,downstream,survival,64,2
+309,sustainable land management,sustainable land management,sustainable land management,adaptation,upstream,sustainable land management,44,3
+310,thermal stress,thermal stress,thermal stress,other,upstream,thermal stress,21,2
+311,timber,timber,timber,loss,downstream,timber,24,3
+312,tipping point,tipping point,tipping points,other,upstream,tipping points,50,2
+313,tourism,tourism,tourism,other,both_or_unclear,Tourism;tourism;tourism sector,266,10
+314,trade,international trade,international trade,other,both_or_unclear,international trade;trade,87,6
+315,transportation,transport,transport,other,both_or_unclear,transport;transportation,138,13
+316,tree mortality,tree mortality,tree mortality,loss,downstream,tree mortality,87,2
+317,urban agriculture,urban agriculture,urban agriculture,adaptation,upstream,urban agriculture,29,1
+318,urban climate,urban climate,Urban Climate,other,both_or_unclear,Urban Climate,63,1
+319,urban form,urban form,urban form,adaptation,upstream,urban form,18,1
+320,urban growth,urban growth,urban growth,other,upstream,urban growth,21,2
+321,urban heat island,urban heat island,urban heat island,other,upstream,urban heat island;urban heat islands,50,1
+322,urbanization,urbanisation,Urbanization,other,upstream,Urbanization;urbanisation;urbanization,213,5
+323,vector-borne diseas,vector-borne diseas,vector-borne diseases,damage,downstream,vector-borne diseases,34,1
+324,vulnerable population,vulnerable population,vulnerable populations,other,upstream,vulnerable populations,49,5
+325,wastewater,wastewater,wastewater,other,both_or_unclear,wastewater,35,3
+326,water cycle,water cycle,water cycle,other,upstream,water cycle,27,1
+327,water demand,water demand,water demand,other,upstream,water demand,26,1
+328,water insecurity,water insecurity,water insecurity,loss,downstream,water insecurity,42,1
+329,water management,agricultural water management,Agricultural Water Management,adaptation,upstream,Agricultural Water Management;water management,87,6
+330,water quality,water quality,water quality,damage,downstream,water quality,98,3
+331,water resource,water availability,water availability,damage,both_or_unclear,water availability;water resources;water scarcity;water supplies;water supply;water use,513,17
+332,water security,water security,water security,adaptation,downstream,Water Security;water security,122,3
+333,water shortage,water shortage,water shortages,loss,downstream,water shortages,21,3
+334,water storage,water storage,water storage,adaptation,upstream,water storage,22,1
+335,water stress,water stress,water stress,damage,upstream,water stress,44,1
+336,water temperature,water temperature,water temperature,other,upstream,water temperature,24,1
+337,water-energy-food nexu,water-energy-food nexu,Water-Energy-Food Nexus,adaptation,both_or_unclear,Water-Energy-Food Nexus,18,1
+338,waterborne diseas,waterborne diseas,waterborne diseases,loss,downstream,waterborne diseases,19,3
+339,wealth,wealth,wealth,other,both_or_unclear,wealth,27,2
+340,weed,weed,weeds,other,both_or_unclear,weeds,19,2
+341,wild food,wild food,wild foods,loss,downstream,wild foods,19,1
+342,wildfire,fire,fire,other,upstream,fire;fires;forest fires;wildfire;wildfires,646,17
+343,yield loss,yield loss,yield losses,loss,downstream,yield losses,27,2

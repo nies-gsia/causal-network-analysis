@@ -1,0 +1,42 @@
+u,v,b_edge,alt_path_len,alt_path_nodes,alt_path_edge_origins,alt_uses_nonB_edge
+drought,heat stress,drought -> heat stress,2,drought -> migration -> heat stress,A+B ; A,1
+drought,scarcity,drought -> scarcity,3,drought -> wildfire -> water resource -> scarcity,B ; A ; B,1
+drought,soil moisture,drought -> soil moisture,3,drought -> wildfire -> land use change -> soil moisture,B ; B ; A,1
+drought,wildfire,drought -> wildfire,4,drought -> livestock production -> ghg emission -> extreme precipitation -> wildfire,B ; B ; A ; B,1
+drought,crop yield,drought -> crop yield,2,drought -> heat stress -> crop yield,B ; A,1
+food security,armed conflict,food security -> armed conflict,8,food security -> livelihood -> migration -> heat stress -> livestock production -> gdp -> income -> poverty -> armed conflict,B ; B ; A ; B ; B ; B ; B ; B,1
+heat stress,mortality,heat stress -> mortality,5,heat stress -> livestock production -> ghg emission -> extreme precipitation -> flood -> mortality,B ; B ; A ; A+B ; B,1
+livestock production,gdp,livestock production -> gdp,4,livestock production -> ghg emission -> extreme precipitation -> flood -> gdp,B ; A ; A+B ; A,1
+wildfire,tree mortality,wildfire -> tree mortality,4,wildfire -> land use change -> extreme precipitation -> drought -> tree mortality,B ; A ; A+B ; B,1
+wildfire,biodiversity,wildfire -> biodiversity,5,wildfire -> land use change -> soil moisture -> agronomic practices -> agroforestry -> biodiversity,B ; A ; A ; A ; B,1
+wildfire,land use change,wildfire -> land use change,6,wildfire -> ghg emission -> extreme precipitation -> soil moisture -> agronomic practices -> agroforestry -> land use change,B ; A ; A ; A ; A ; B,1
+migration,livelihood,migration -> livelihood,4,migration -> heat stress -> crop yield -> food security -> livelihood,A ; A ; B ; B,1
+biodiversity,tourism,biodiversity -> tourism,6,biodiversity -> wildfire -> ghg emission -> extreme precipitation -> flood -> transportation -> tourism,B ; B ; A ; A+B ; B ; B,1
+biodiversity,wildfire,biodiversity -> wildfire,8,biodiversity -> food security -> livelihood -> migration -> heat stress -> livestock production -> ghg emission -> extreme precipitation -> wildfire,B ; B ; B ; A ; B ; B ; A ; B,1
+land use change,wildfire,land use change -> wildfire,2,land use change -> extreme precipitation -> wildfire,A ; B,1
+poverty,sanitation,poverty -> sanitation,9,poverty -> food security -> livelihood -> migration -> heat stress -> livestock production -> ghg emission -> extreme precipitation -> flood -> sanitation,B ; B ; B ; A ; B ; B ; A ; A+B ; B,1
+poverty,social vulnerability,poverty -> social vulnerability,9,poverty -> food security -> livelihood -> migration -> heat stress -> livestock production -> gdp -> income -> inequality -> social vulnerability,B ; B ; B ; A ; B ; B ; B ; B ; B,1
+resilience,vector-borne diseas,resilience -> vector-borne diseas,8,resilience -> livelihood -> migration -> heat stress -> livestock production -> ghg emission -> extreme precipitation -> flood -> vector-borne diseas,B ; B ; A ; B ; B ; A ; A+B ; B,1
+fishery,income,fishery -> income,6,fishery -> livelihood -> migration -> heat stress -> livestock production -> gdp -> income,B ; B ; A ; B ; B ; B,1
+fishery,biodiversity,fishery -> biodiversity,8,fishery -> income -> migration -> heat stress -> livestock production -> ghg emission -> extreme precipitation -> wildfire -> biodiversity,B ; B ; A ; B ; B ; A ; B ; B,1
+inequality,poverty,inequality -> poverty,7,inequality -> livelihood -> migration -> heat stress -> crop yield -> food security -> armed conflict -> poverty,B ; B ; A ; A ; B ; B ; B,1
+flood,vector-borne diseas,flood -> vector-borne diseas,8,flood -> transportation -> energy demand -> ghg emission -> extreme precipitation -> wildfire -> biodiversity -> resilience -> vector-borne diseas,B ; B ; B ; A ; B ; B ; B ; B,1
+flood,water quality,flood -> water quality,5,flood -> transportation -> energy demand -> ghg emission -> extreme precipitation -> water quality,B ; B ; B ; A ; A,1
+flood,crop yield,flood -> crop yield,3,flood -> migration -> heat stress -> crop yield,A+B ; A ; A,1
+transportation,tourism,transportation -> tourism,6,transportation -> energy demand -> ghg emission -> extreme precipitation -> wildfire -> biodiversity -> tourism,B ; B ; A ; B ; B ; B,1
+trade,food security,trade -> food security,5,trade -> livelihood -> migration -> heat stress -> crop yield -> food security,B ; B ; A ; A ; B,1
+water resource,scarcity,water resource -> scarcity,11,water resource -> armed conflict -> poverty -> food security -> livelihood -> migration -> heat stress -> livestock production -> ghg emission -> extreme precipitation -> drought -> scarcity,A ; B ; B ; B ; B ; A ; B ; B ; A ; A+B ; B,1
+desertification,food security,desertification -> food security,4,desertification -> ghg emission -> extreme precipitation -> flood -> food security,B ; A ; A+B ; B,1
+desertification,ghg emission,desertification -> ghg emission,4,desertification -> migration -> heat stress -> livestock production -> ghg emission,A ; A ; B ; B,1
+extreme precipitation,runoff,extreme precipitation -> runoff,3,extreme precipitation -> wildfire -> land use change -> runoff,B ; B ; A,1
+extreme precipitation,wildfire,extreme precipitation -> wildfire,2,extreme precipitation -> drought -> wildfire,A+B ; B,1
+irrigation,water resource,irrigation -> water resource,3,irrigation -> extreme precipitation -> water quality -> water resource,A ; A ; A,1
+higher temperature,extinction,higher temperature -> extinction,4,higher temperature -> storm -> extreme precipitation -> fresh groundwater -> extinction,B ; B ; A ; A,1
+sea-level rise,coastal flooding,sea-level rise -> coastal flooding,6,sea-level rise -> migration -> heat stress -> livestock production -> ghg emission -> extreme precipitation -> coastal flooding,A+B ; A ; B ; B ; A ; A,1
+snow,drought,snow -> drought,7,snow -> runoff -> flood -> transportation -> energy demand -> ghg emission -> extreme precipitation -> drought,B ; B ; B ; B ; B ; A ; A+B,1
+snow,runoff,snow -> runoff,4,snow -> drought -> wildfire -> land use change -> runoff,B ; B ; B ; A,1
+storm,extreme precipitation,storm -> extreme precipitation,5,storm -> flood -> transportation -> energy demand -> ghg emission -> extreme precipitation,B ; B ; B ; B ; A,1
+storm,flood,storm -> flood,2,storm -> extreme precipitation -> flood,B ; A+B,1
+air conditioning,morbidity,air conditioning -> morbidity,7,air conditioning -> heat stress -> livestock production -> ghg emission -> extreme precipitation -> flood -> vector-borne diseas -> morbidity,B ; B ; B ; A ; A+B ; B ; B,1
+aridity,drought,aridity -> drought,4,aridity -> wildfire -> ghg emission -> extreme precipitation -> drought,B ; B ; A ; A+B,1
+groundwater,irrigation,groundwater -> irrigation,12,groundwater -> water resource -> armed conflict -> poverty -> food security -> livelihood -> migration -> heat stress -> livestock production -> ghg emission -> extreme precipitation -> fresh groundwater -> irrigation,B ; A ; B ; B ; B ; B ; A ; B ; B ; A ; A ; A,1

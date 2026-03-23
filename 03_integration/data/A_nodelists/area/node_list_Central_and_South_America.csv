@@ -1,0 +1,116 @@
+node_id,canonical_text,aliases,freq,degree_in,degree_out,node_category,label_confidence
+n_000000,higher temperature,higher temperature,10,0,0,other,0.7
+n_000001,landslides,landslides,10,0,0,damage,0.7
+n_000002,extreme precipitation,extreme precipitation,34,0,0,damage,0.52
+n_000003,reproduction potential,reproduction potential,2,0,0,adaptation,0.58
+n_000004,flood,flood,18,0,0,damage,0.7
+n_000005,land use change,land use change,8,0,0,adaptation,0.55
+n_000006,deforestation,deforestation,12,0,0,loss,0.7
+n_000007,land degradation,land degradation,2,0,0,loss,0.7
+n_000008,heat stress,heat stress,16,0,0,loss,0.7
+n_000009,wildfire,wildfire,8,0,0,damage,0.7
+n_000010,fisheries,fisheries,12,0,0,loss,0.6
+n_000011,food security,food security,16,0,0,loss,0.7
+n_000012,emissions) scenarios,emissions) scenarios,2,0,0,adaptation,0.13
+n_000013,water resource,water resource,18,0,0,adaptation,0.52
+n_000014,snow,snow,4,0,0,damage,0.25
+n_000015,drainage,drainage,6,0,0,adaptation,0.55
+n_000016,increased sst,increased sst,2,0,0,other,0.86
+n_000017,altitudinal distribution,altitudinal distribution,2,0,0,adaptation,0.34
+n_000018,tree mortality,tree mortality,2,0,0,loss,0.86
+n_000019,late retreat,late retreat,2,0,0,adaptation,0.52
+n_000020,drought,drought,26,0,0,damage,0.55
+n_000021,economic access,economic access,2,0,0,adaptation,0.35
+n_000022,extreme drought,extreme drought,2,0,0,damage,0.6
+n_000023,forest ecosystem dynamics,forest ecosystem dynamics,2,0,0,adaptation,0.34
+n_000024,savannisation,savannisation,2,0,0,loss,0.66
+n_000025,carbon storage,carbon storage,2,0,0,adaptation,0.52
+n_000026,atmospheric pollution,atmospheric pollution,2,0,0,damage,0.32
+n_000027,drier conditions,drier conditions,4,0,0,adaptation,0.34
+n_000028,plant stress,plant stress,2,0,0,loss,0.62
+n_000029,food production,food production,4,0,0,loss,0.62
+n_000030,local precipitation,local precipitation,2,0,0,adaptation,0.32
+n_000031,sea-level rise,sea-level rise,16,0,0,damage,0.6
+n_000032,brazilian shrimp production,brazilian shrimp production,2,0,0,loss,0.66
+n_000033,desertification,desertification,2,0,0,loss,0.7
+n_000034,gastroenteritis,gastroenteritis,2,0,0,loss,0.55
+n_000035,water security,water security,6,0,0,adaptation,0.66
+n_000036,storm surge floods,storm surge floods,2,0,0,damage,0.7
+n_000037,storm,storm,10,0,0,damage,0.38
+n_000038,urbanised coastline,urbanised coastline,2,0,0,adaptation,0.22
+n_000039,water crisis,water crisis,2,0,0,damage,0.55
+n_000040,dengue,dengue,6,0,0,loss,0.6
+n_000041,months suitable,months suitable,2,0,0,adaptation,0.32
+n_000042,biodiversity,biodiversity,8,0,0,loss,0.95
+n_000043,habitat,habitat,4,0,0,loss,0.7
+n_000044,agricultural expansion,agricultural expansion,2,0,0,adaptation,0.55
+n_000045,profound social inequalities,profound social inequalities,2,0,0,loss,0.58
+n_000046,fire weather,fire weather,2,0,0,damage,0.55
+n_000047,glacier retreat,glacier retreat,6,0,0,loss,0.8
+n_000048,ice sheets,ice sheets,2,0,0,damage,0.55
+n_000049,above-ground net primary production,above-ground net primary production,2,0,0,other,0.72
+n_000050,vegetation changes,vegetation changes,2,0,0,adaptation,0.55
+n_000051,survival,survival,2,0,0,loss,0.7
+n_000052,native forests,native forests,2,0,0,adaptation,0.32
+n_000053,cold spell,cold spell,2,0,0,damage,0.55
+n_000054,extreme droughts,extreme droughts,2,0,0,damage,0.62
+n_000055,frequent/extreme droughts,frequent/extreme droughts,2,0,0,damage,0.55
+n_000056,rainy season,rainy season,2,0,0,adaptation,0.32
+n_000057,extensive drought,extensive drought,2,0,0,damage,0.6
+n_000058,dry periods,dry periods,2,0,0,other,0.7
+n_000059,geographical range,geographical range,2,0,0,adaptation,0.42
+n_000060,annual rainfall,annual rainfall,4,0,0,adaptation,0.35
+n_000061,coastal flooding,coastal flooding,2,0,0,damage,0.7
+n_000062,net primary productivity,net primary productivity,2,0,0,other,0.7
+n_000063,severe health effects,severe health effects,2,0,0,loss,0.74
+n_000064,climate-change mitigation,climate-change mitigation,2,0,0,adaptation,0.3
+n_000065,livelihood,livelihood,6,0,0,loss,0.7
+n_000066,hydrological monitoring,hydrological monitoring,2,0,0,adaptation,0.62
+n_000067,fish size,fish size,2,0,0,other,0.7
+n_000068,coastal erosion,coastal erosion,8,0,0,damage,0.7
+n_000069,fisheries agreements,fisheries agreements,2,0,0,adaptation,0.55
+n_000070,water governance,water governance,4,0,0,adaptation,0.66
+n_000071,smart water management,smart water management,2,0,0,adaptation,0.86
+n_000072,livestock production,livestock production,4,0,0,adaptation,0.34
+n_000073,emissions,emissions,2,0,0,adaptation,0.02
+n_000074,agricultural management systems,agricultural management systems,2,0,0,adaptation,0.62
+n_000075,urban water,urban water,2,0,0,adaptation,0.32
+n_000076,grey infrastructure,grey infrastructure,2,0,0,adaptation,0.66
+n_000077,multi-functional landscape,multi-functional landscape,2,0,0,adaptation,0.58
+n_000078,cold: deaths,cold: deaths,2,0,0,loss,0.93
+n_000079,swamp coolers,swamp coolers,2,0,0,adaptation,0.55
+n_000080,housing programmes,housing programmes,2,0,0,adaptation,0.52
+n_000081,migration,migration,10,0,0,adaptation,0.7
+n_000082,long-term recovery,long-term recovery,2,0,0,adaptation,0.58
+n_000083,drought-resistant crops,drought-resistant crops,2,0,0,adaptation,0.9
+n_000084,collective insurance,collective insurance,2,0,0,adaptation,0.62
+n_000085,better income,better income,2,0,0,other,0.7
+n_000086,rainfed agriculture,rainfed agriculture,2,0,0,adaptation,0.55
+n_000087,population mobility,population mobility,2,0,0,adaptation,0.6
+n_000088,coastal socioecological systems,coastal socioecological systems,2,0,0,adaptation,0.34
+n_000089,mean air temperature,mean air temperature,2,0,0,adaptation,0.05
+n_000090,water stress,water stress,2,0,0,loss,0.7
+n_000091,water scarcity,water scarcity,2,0,0,loss,0.7
+n_000092,water resources,water resources,4,0,0,adaptation,0.52
+n_000093,coral bleaching,coral bleaching,2,0,0,loss,0.8
+n_000094,lake acidification,lake acidification,2,0,0,damage,0.66
+n_000095,leczs,leczs,2,0,0,adaptation,0.34
+n_000096,saltwater intrusion,saltwater intrusion,2,0,0,damage,0.7
+n_000097,rural-to-urban migration,rural-to-urban migration,2,0,0,adaptation,0.72
+n_000098,moderate temperature increase,moderate temperature increase,2,0,0,adaptation,0.3
+n_000099,global-mean temperature increase,global-mean temperature increase,2,0,0,adaptation,0.2
+n_000100,kidney function,kidney function,2,0,0,loss,0.6
+n_000101,climate and land cover changes,climate and land cover changes,2,0,0,other,0.78
+n_000102,urban tourist,urban tourist,2,0,0,adaptation,0.02
+n_000103,glacial retreat,glacial retreat,2,0,0,loss,0.8
+n_000104,aquaculture,aquaculture,2,0,0,adaptation,0.52
+n_000105,aquaculture synthesis,aquaculture synthesis,2,0,0,adaptation,0.32
+n_000106,respiratory health,respiratory health,2,0,0,loss,0.74
+n_000107,land-cover change,land-cover change,2,0,0,adaptation,0.55
+n_000108,leishmaniasis,leishmaniasis,2,0,0,loss,0.62
+n_000109,forest decline,forest decline,2,0,0,loss,0.7
+n_000110,agroforestry,agroforestry,2,0,0,adaptation,0.86
+n_000111,water use efficiency,water use efficiency,2,0,0,adaptation,0.62
+n_000112,coastal hazards,coastal hazards,2,0,0,damage,0.52
+n_000113,radial growth,radial growth,2,0,0,other,0.7
+n_000114,stratospheric ozone depletion,stratospheric ozone depletion,2,0,0,damage,0.55

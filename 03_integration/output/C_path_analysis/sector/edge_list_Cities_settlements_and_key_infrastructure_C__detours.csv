@@ -1,0 +1,9 @@
+u,v,b_edge,alt_path_len,alt_path_nodes,alt_path_edge_origins,alt_uses_nonB_edge
+sea-level rise,inundation,sea-level rise -> inundation,2,sea-level rise -> flood -> inundation,A+B ; B,1
+flood,vector-borne diseas,flood -> vector-borne diseas,5,flood -> land use change -> wildfire -> biodiversity -> resilience -> vector-borne diseas,A ; B ; B ; B ; B,1
+drought,mortality,drought -> mortality,2,drought -> heat stress -> mortality,B ; A+B,1
+higher temperature,labour productivity,higher temperature -> labour productivity,2,higher temperature -> heat stress -> labour productivity,B ; A,1
+higher temperature,mortality,higher temperature -> mortality,2,higher temperature -> heat stress -> mortality,B ; A+B,1
+higher temperature,vector-borne diseas,higher temperature -> vector-borne diseas,3,higher temperature -> sea-level rise -> flood -> vector-borne diseas,B ; A+B ; B,1
+air conditioning,morbidity,air conditioning -> morbidity,2,air conditioning -> heat stress -> morbidity,B ; A,1
+air conditioning,mortality,air conditioning -> mortality,2,air conditioning -> heat stress -> mortality,B ; A+B,1

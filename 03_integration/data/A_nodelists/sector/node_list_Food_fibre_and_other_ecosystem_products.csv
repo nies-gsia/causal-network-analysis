@@ -1,0 +1,172 @@
+node_id,canonical_text,aliases,freq,degree_in,degree_out,node_category,label_confidence
+n_000000,drought,drought,36,0,0,damage,0.55
+n_000001,food availability,food availability,6,0,0,loss,0.7
+n_000002,food security,food security,44,0,0,loss,0.7
+n_000003,sea-level rise,sea-level rise,16,0,0,damage,0.6
+n_000004,food provisioning,food provisioning,2,0,0,adaptation,0.52
+n_000005,coastal inundation,coastal inundation,4,0,0,damage,0.74
+n_000006,insect pests,insect pests,4,0,0,damage,0.52
+n_000007,biotic stress,biotic stress,2,0,0,damage,0.55
+n_000008,disease vectors,disease vectors,2,0,0,adaptation,0.55
+n_000009,biodiversity,biodiversity,22,0,0,loss,0.95
+n_000010,livestock production,livestock production,14,0,0,adaptation,0.34
+n_000011,ecosystem degradation,ecosystem degradation,2,0,0,loss,0.74
+n_000012,higher temperature,higher temperature,16,0,0,other,0.7
+n_000013,global crop production losses,global crop production losses,2,0,0,loss,0.86
+n_000014,mountain runoff,mountain runoff,2,0,0,adaptation,0.34
+n_000015,fisheries,fisheries,26,0,0,loss,0.6
+n_000016,land restoration,land restoration,4,0,0,adaptation,0.7
+n_000017,livelihood,livelihood,10,0,0,loss,0.7
+n_000018,floods food,floods food,2,0,0,damage,0.32
+n_000019,tree mortality,tree mortality,4,0,0,loss,0.86
+n_000020,secure tenure arrangements,secure tenure arrangements,2,0,0,adaptation,0.62
+n_000021,food production,food production,18,0,0,loss,0.62
+n_000022,aquaculture,aquaculture,14,0,0,adaptation,0.6
+n_000023,diversification practices,diversification practices,2,0,0,adaptation,0.72
+n_000024,participatory plant breeding,participatory plant breeding,2,0,0,adaptation,0.78
+n_000025,and small-scale fisheries production,and small-scale fisheries production,2,0,0,other,0.72
+n_000026,food system,food system,6,0,0,adaptation,0.35
+n_000027,storage facilities,storage facilities,2,0,0,damage,0.55
+n_000028,trade,trade,8,0,0,adaptation,0.24
+n_000029,nutrition,nutrition,2,0,0,loss,0.62
+n_000030,fishing areas,fishing areas,2,0,0,adaptation,0.34
+n_000031,heat stress,heat stress,22,0,0,loss,0.7
+n_000032,grassland quality,grassland quality,2,0,0,loss,0.6
+n_000033,labour capacity,labour capacity,4,0,0,loss,0.7
+n_000034,quality losses,quality losses,2,0,0,loss,0.7
+n_000035,infectious diseases,infectious diseases,2,0,0,loss,0.66
+n_000036,pollinators,pollinators,6,0,0,loss,0.6
+n_000037,scarce land,scarce land,2,0,0,loss,0.6
+n_000038,livestock systems,livestock systems,8,0,0,adaptation,0.32
+n_000039,plant productivity,plant productivity,2,0,0,loss,0.62
+n_000040,drought impacts,drought impacts,2,0,0,damage,0.6
+n_000041,yield projections,yield projections,4,0,0,adaptation,0.35
+n_000042,crop yield,crop yield,24,0,0,loss,0.78
+n_000043,oscillations,oscillations,2,0,0,adaptation,0.05
+n_000044,ozone,ozone,6,0,0,adaptation,0.02
+n_000045,air quality,air quality,2,0,0,damage,0.55
+n_000046,current yield losses,current yield losses,2,0,0,loss,0.83
+n_000047,yield constraint score pests,yield constraint score pests,2,0,0,other,0.58
+n_000048,aridity,aridity,2,0,0,damage,0.55
+n_000049,land tenure,land tenure,2,0,0,adaptation,0.52
+n_000050,gender inequities,gender inequities,4,0,0,adaptation,0.42
+n_000051,methane,methane,2,0,0,adaptation,0.02
+n_000052,leafy crops,leafy crops,2,0,0,adaptation,0.34
+n_000053,grape quality,grape quality,2,0,0,loss,0.66
+n_000054,pollinator activity,pollinator activity,2,0,0,adaptation,0.34
+n_000055,global fruit supply,global fruit supply,2,0,0,loss,0.6
+n_000056,soil microbial populations,soil microbial populations,2,0,0,adaptation,0.55
+n_000057,yield losses,yield losses,4,0,0,loss,0.93
+n_000058,organic amendments,organic amendments,4,0,0,adaptation,0.6
+n_000059,resilience,resilience,12,0,0,adaptation,0.7
+n_000060,storm,storm,4,0,0,damage,0.38
+n_000061,extreme precipitation,extreme precipitation,6,0,0,damage,0.52
+n_000062,stocking rate,stocking rate,2,0,0,adaptation,0.58
+n_000063,livestock water,livestock water,2,0,0,adaptation,0.32
+n_000064,milk production,milk production,2,0,0,loss,0.7
+n_000065,beef production,beef production,2,0,0,other,0.7
+n_000066,herders’ vulnerability,herders’ vulnerability,2,0,0,adaptation,0.66
+n_000067,wildfire,wildfire,2,0,0,damage,0.7
+n_000068,redd+,redd+,4,0,0,adaptation,0.6
+n_000069,agroforestry,agroforestry,10,0,0,adaptation,0.86
+n_000070,green grabbing,green grabbing,2,0,0,adaptation,0.32
+n_000071,carbon payments,carbon payments,2,0,0,adaptation,0.32
+n_000072,seafood,seafood,6,0,0,other,0.7
+n_000073,lc-pufas,lc-pufas,2,0,0,adaptation,0.05
+n_000074,zinc,zinc,2,0,0,adaptation,0.02
+n_000075,water resource,water resource,6,0,0,adaptation,0.52
+n_000076,fish stocks,fish stocks,2,0,0,loss,0.7
+n_000077,local dietary changes,local dietary changes,2,0,0,adaptation,0.62
+n_000078,illegal fishing activities,illegal fishing activities,2,0,0,damage,0.32
+n_000079,coastal aquaculture,coastal aquaculture,4,0,0,adaptation,0.55
+n_000080,animal escapees,animal escapees,2,0,0,damage,0.32
+n_000081,brackish aquaculture,brackish aquaculture,4,0,0,adaptation,0.62
+n_000082,near-shore fishpond productivity,near-shore fishpond productivity,2,0,0,loss,0.62
+n_000083,ocean acidification,ocean acidification,10,0,0,damage,0.62
+n_000084,hab toxicity,hab toxicity,2,0,0,damage,0.62
+n_000085,freshwater availablility,freshwater availablility,2,0,0,loss,0.72
+n_000086,algal blooms,algal blooms,2,0,0,damage,0.6
+n_000087,aquaculture feed,aquaculture feed,2,0,0,adaptation,0.32
+n_000088,extreme wave,extreme wave,2,0,0,damage,0.32
+n_000089,primary productivity,primary productivity,2,0,0,other,0.7
+n_000090,deforestation,deforestation,2,0,0,loss,0.7
+n_000091,forage resources,forage resources,2,0,0,loss,0.6
+n_000092,agricultural outputs,agricultural outputs,2,0,0,loss,0.62
+n_000093,fisheries landings,fisheries landings,2,0,0,loss,0.66
+n_000094,agricultural productivity,agricultural productivity,4,0,0,loss,0.74
+n_000095,emissions reductions,emissions reductions,2,0,0,adaptation,0.05
+n_000096,post-harvest loss,post-harvest loss,2,0,0,loss,0.78
+n_000097,chalky grains,chalky grains,2,0,0,damage,0.52
+n_000098,inequity,inequity,2,0,0,adaptation,0.34
+n_000099,higher post-harvest losses,higher post-harvest losses,2,0,0,loss,0.78
+n_000100,crop damage,crop damage,2,0,0,damage,0.86
+n_000101,transpiration,transpiration,2,0,0,adaptation,0.32
+n_000102,atmospheric co,atmospheric co,2,0,0,adaptation,0.13
+n_000103,lower dietary diversity,lower dietary diversity,2,0,0,loss,0.74
+n_000104,tropospheric ozone concentrations,tropospheric ozone concentrations,2,0,0,other,0.72
+n_000105,food supply,food supply,2,0,0,loss,0.62
+n_000106,migration,migration,10,0,0,adaptation,0.7
+n_000107,reduced frost days,reduced frost days,2,0,0,adaptation,0.55
+n_000108,outdoor labour,outdoor labour,2,0,0,adaptation,0.32
+n_000109,warm temperatures,warm temperatures,2,0,0,adaptation,0.35
+n_000110,armed conflict,armed conflict,4,0,0,loss,0.55
+n_000111,crop species,crop species,2,0,0,adaptation,0.35
+n_000112,food quality,food quality,4,0,0,loss,0.7
+n_000113,aflatoxin contamination,aflatoxin contamination,4,0,0,damage,0.62
+n_000114,gm traits,gm traits,2,0,0,adaptation,0.32
+n_000115,gm crops,gm crops,6,0,0,adaptation,0.6
+n_000116,workload,workload,2,0,0,adaptation,0.32
+n_000117,– green garden spaces,– green garden spaces,2,0,0,adaptation,0.55
+n_000118,racial inequities,racial inequities,2,0,0,adaptation,0.34
+n_000119,soil and water quality,soil and water quality,2,0,0,adaptation,0.55
+n_000120,rainfed agriculture,rainfed agriculture,2,0,0,adaptation,0.55
+n_000121,agricultural land deals,agricultural land deals,2,0,0,adaptation,0.2
+n_000122,land use change,land use change,6,0,0,adaptation,0.55
+n_000123,agricultural intensification,agricultural intensification,18,0,0,adaptation,0.62
+n_000124,available freshwater,available freshwater,2,0,0,adaptation,0.52
+n_000125,water pollution,water pollution,2,0,0,damage,0.62
+n_000126,flood management,flood management,4,0,0,adaptation,0.86
+n_000127,reforestation,reforestation,4,0,0,adaptation,0.86
+n_000128,safety nets,safety nets,4,0,0,adaptation,0.62
+n_000129,agroecological practices,agroecological practices,4,0,0,adaptation,0.83
+n_000130,nutritional needs,nutritional needs,2,0,0,adaptation,0.34
+n_000131,employment,employment,4,0,0,loss,0.55
+n_000132,sedentarisation,sedentarisation,2,0,0,adaptation,0.62
+n_000133,alternative crops/species/harvest,alternative crops/species/harvest,2,0,0,adaptation,0.78
+n_000134,fund r&d,fund r&d,2,0,0,adaptation,0.55
+n_000135,low-income households,low-income households,2,0,0,adaptation,0.25
+n_000136,food price spikes,food price spikes,4,0,0,loss,0.66
+n_000137,ecological restoration,ecological restoration,4,0,0,adaptation,0.74
+n_000138,resource depletion,resource depletion,2,0,0,loss,0.7
+n_000139,population growth,population growth,4,0,0,adaptation,0.35
+n_000140,agricultural land,agricultural land,2,0,0,loss,0.55
+n_000141,biomass use,biomass use,2,0,0,adaptation,0.34
+n_000142,occupational pesticide exposure,occupational pesticide exposure,2,0,0,other,0.86
+n_000143,price volatility,price volatility,2,0,0,loss,0.55
+n_000144,food shocks,food shocks,2,0,0,loss,0.7
+n_000145,quality and quantity losses,quality and quantity losses,2,0,0,loss,0.86
+n_000146,cold storage,cold storage,2,0,0,adaptation,0.52
+n_000147,land competition,land competition,6,0,0,adaptation,0.52
+n_000148,coastal flooding,coastal flooding,2,0,0,damage,0.7
+n_000149,sustainable land management,sustainable land management,2,0,0,adaptation,0.84
+n_000150,low-emission agriculture,low-emission agriculture,2,0,0,adaptation,0.55
+n_000151,land acquisitions,land acquisitions,2,0,0,adaptation,0.52
+n_000152,microbial network complexity,microbial network complexity,2,0,0,adaptation,0.34
+n_000153,marine ecosystem production,marine ecosystem production,2,0,0,other,0.6
+n_000154,fisheries management,fisheries management,2,0,0,adaptation,0.72
+n_000155,fish growth,fish growth,2,0,0,adaptation,0.52
+n_000156,ecosystem service provision,ecosystem service provision,4,0,0,adaptation,0.55
+n_000157,water constraints,water constraints,2,0,0,adaptation,0.52
+n_000158,sperm motility,sperm motility,2,0,0,damage,0.55
+n_000159,corporate land grabs,corporate land grabs,2,0,0,damage,0.32
+n_000160,livelihood resilience,livelihood resilience,4,0,0,adaptation,0.86
+n_000161,bird communities,bird communities,2,0,0,adaptation,0.32
+n_000162,yield quality,yield quality,2,0,0,loss,0.7
+n_000163,labour productivity,labour productivity,2,0,0,loss,0.66
+n_000164,forest structure variability,forest structure variability,2,0,0,adaptation,0.34
+n_000165,local terrestrial biodiversity,local terrestrial biodiversity,2,0,0,loss,0.74
+n_000166,cotton bollworms,cotton bollworms,2,0,0,damage,0.32
+n_000167,"farmer’s income, poverty","farmer’s income, poverty",2,0,0,loss,0.78
+n_000168,water resources,water resources,2,0,0,adaptation,0.52
+n_000169,cadmium accumulation,cadmium accumulation,2,0,0,damage,0.52
+n_000170,rural-urban migration,rural-urban migration,2,0,0,adaptation,0.62

@@ -1,0 +1,16 @@
+u,v,b_edge,alt_path_len,alt_path_nodes,alt_path_edge_origins,alt_uses_nonB_edge
+flood,livelihood,flood -> livelihood,2,flood -> migration -> livelihood,B ; A+B,1
+flood,vector-borne diseas,flood -> vector-borne diseas,6,flood -> inundation -> ocean acidification -> fishery -> biodiversity -> resilience -> vector-borne diseas,B ; A ; B ; B ; B ; B,1
+migration,human well-being,migration -> human well-being,2,migration -> livelihood -> human well-being,A+B ; B,1
+income,livelihood,income -> livelihood,2,income -> migration -> livelihood,B ; A+B,1
+higher temperature,labour productivity,higher temperature -> labour productivity,2,higher temperature -> heat stress -> labour productivity,B ; A,1
+higher temperature,sea-level rise,higher temperature -> sea-level rise,2,higher temperature -> heat stress -> sea-level rise,B ; A,1
+higher temperature,biodiversity,higher temperature -> biodiversity,2,higher temperature -> fishery -> biodiversity,A+B ; B,1
+air conditioning,morbidity,air conditioning -> morbidity,5,air conditioning -> heat stress -> sea-level rise -> flood -> vector-borne diseas -> morbidity,B ; A ; B ; B ; B,1
+air conditioning,mortality,air conditioning -> mortality,2,air conditioning -> heat stress -> mortality,B ; A+B,1
+drought,food security,drought -> food security,2,drought -> crop yield -> food security,A+B ; B,1
+drought,livestock production,drought -> livestock production,2,drought -> heat stress -> livestock production,A+B ; B,1
+drought,mortality,drought -> mortality,2,drought -> heat stress -> mortality,A+B ; A+B,1
+drought,wildfire,drought -> wildfire,7,drought -> heat stress -> sea-level rise -> inundation -> ocean acidification -> fishery -> biodiversity -> wildfire,A+B ; A ; B ; A ; B ; B ; B,1
+employment,livelihood,employment -> livelihood,2,employment -> migration -> livelihood,A ; A+B,1
+green infrastructure,flood,green infrastructure -> flood,3,green infrastructure -> higher temperature -> sea-level rise -> flood,A ; B ; B,1

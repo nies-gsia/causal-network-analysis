@@ -1,0 +1,247 @@
+source,target,origin,conflict_reverse,resolved_by
+higher temperature,landslides,A,0,B
+higher temperature,labour productivity,B,0,B
+higher temperature,livestock production,B,0,B
+higher temperature,malaria,B,0,B
+higher temperature,mortality,B,0,B
+higher temperature,oxygen,B,0,B
+higher temperature,phytoplankton,B,0,B
+higher temperature,sea-level rise,B,0,B
+higher temperature,snow,B,0,B
+higher temperature,storm,B,0,B
+higher temperature,vector-borne diseas,B,0,B
+higher temperature,water temperature,B,0,B
+higher temperature,wildfire,B,0,B
+higher temperature,air conditioning,B,0,B
+higher temperature,aridity,B,0,B
+higher temperature,biodiversity,B,0,B
+higher temperature,dengue,B,0,B
+higher temperature,drought,A+B,0,B
+higher temperature,extinction,B,0,B
+higher temperature,fishery,B,0,B
+higher temperature,heat stress,B,0,B
+livestock production,food security,A+B,0,B
+livestock production,gdp,B,0,B
+livestock production,ghg emission,B,0,B
+sea-level rise,storm surge,A+B,0,B
+sea-level rise,coastal flooding,B,0,B
+sea-level rise,flood,B,0,B
+sea-level rise,inundation,B,0,B
+sea-level rise,migration,B,0,B
+snow,drought,B,0,B
+snow,glacier,B,0,B
+snow,runoff,B,0,B
+storm,extreme precipitation,B,0,B
+storm,flood,B,0,B
+vector-borne diseas,morbidity,B,0,B
+vector-borne diseas,mortality,B,0,B
+wildfire,ghg emission,B,0,B
+wildfire,mortality,B,0,B
+wildfire,smoke,B,0,B
+wildfire,tree mortality,B,0,B
+wildfire,biodiversity,B,0,B
+wildfire,land use change,B,0,B
+air conditioning,electricity,B,0,B
+air conditioning,heat stress,B,0,B
+air conditioning,morbidity,B,0,B
+air conditioning,mortality,B,0,B
+aridity,drought,B,0,B
+aridity,wildfire,B,0,B
+biodiversity,food security,B,0,B
+biodiversity,resilience,B,0,B
+biodiversity,tourism,B,0,B
+biodiversity,fishery,B,0,B
+biodiversity,wildfire,B,0,B
+drought,food production,A+B,0,B
+drought,food security,B,0,B
+drought,heat stress,A+B,1,B
+drought,livestock production,B,0,B
+drought,migration,B,0,B
+drought,mortality,B,0,B
+drought,scarcity,B,0,B
+drought,soil moisture,B,0,B
+drought,tree mortality,B,0,B
+drought,wildfire,B,0,B
+drought,crop yield,B,0,B
+fishery,food security,A+B,0,B
+fishery,income,B,0,B
+fishery,livelihood,A+B,0,B
+fishery,biodiversity,B,0,B
+heat stress,livestock production,B,0,B
+heat stress,mortality,B,0,B
+food security,livelihood,B,0,B
+food security,malnutrition,B,0,B
+food security,armed conflict,B,0,B
+gdp,income,B,0,B
+storm surge,flood,B,0,B
+flood,food security,B,0,B
+flood,housing,B,0,B
+flood,inundation,B,0,B
+flood,livelihood,B,0,B
+flood,migration,A+B,0,B
+flood,mortality,B,0,B
+flood,sanitation,B,0,B
+flood,transportation,B,0,B
+flood,vector-borne diseas,B,0,B
+flood,water quality,B,0,B
+flood,crop yield,B,0,B
+migration,human well-being,B,0,B
+migration,livelihood,B,0,B
+runoff,flood,B,0,B
+extreme precipitation,flood,A+B,0,B
+extreme precipitation,runoff,B,0,B
+extreme precipitation,wildfire,B,0,B
+extreme precipitation,drought,A+B,1,B
+extreme precipitation,evapotranspiration,B,0,B
+land use change,ghg emission,B,0,B
+land use change,wildfire,B,0,B
+resilience,vector-borne diseas,B,0,B
+resilience,food security,B,0,B
+resilience,human well-being,B,0,B
+resilience,livelihood,B,0,B
+resilience,poverty,B,0,B
+tourism,livelihood,B,0,B
+crop yield,food security,B,0,B
+income,inequality,B,0,B
+income,inequity,B,0,B
+income,livelihood,B,0,B
+income,malnutrition,B,0,B
+income,migration,B,0,B
+income,poverty,B,0,B
+income,food security,B,0,B
+livelihood,human well-being,B,0,B
+livelihood,migration,B,0,B
+extreme precipitation,reproduction potential,A,0,B
+transportation,energy demand,B,0,B
+transportation,tourism,B,0,B
+transportation,trade,B,0,B
+armed conflict,poverty,B,0,B
+energy demand,ghg emission,B,0,B
+trade,food security,B,0,B
+trade,livelihood,B,0,B
+deforestation,land use change,A+B,1,B
+deforestation,ghg emission,B,0,B
+deforestation,land degradation,A,0,B
+land degradation,food security,B,0,B
+land degradation,ghg emission,B,0,B
+heat stress,wildfire,A,0,B
+poverty,sanitation,B,0,B
+poverty,social vulnerability,B,0,B
+poverty,food security,B,0,B
+poverty,hunger,B,0,B
+poverty,malnutrition,B,0,B
+poverty,armed conflict,B,0,B
+inequality,livelihood,B,0,B
+inequality,poverty,B,0,B
+inequality,social vulnerability,B,0,B
+inequity,poverty,B,0,B
+emissions) scenarios,water resource,A,0,B
+water resource,scarcity,B,0,B
+heat stress,snow,A,0,B
+drainage,flood,A+B,1,B
+increased sst,fishery,A,0,B
+extreme precipitation,altitudinal distribution,A,0,B
+water resource,tree mortality,A,0,B
+late retreat,extreme precipitation,A,0,B
+flood,economic access,A,0,B
+extreme drought,wildfire,A,0,B
+higher temperature,forest ecosystem dynamics,A,0,B
+deforestation,savannisation,A,0,B
+deforestation,carbon storage,A,0,B
+atmospheric pollution,drier conditions,A,0,B
+heat stress,plant stress,A,0,B
+deforestation,local precipitation,A,0,B
+sea-level rise,brazilian shrimp production,A,0,B
+water resource,food security,A,0,B
+drought,desertification,A,0,B
+desertification,food security,B,0,B
+desertification,ghg emission,B,0,B
+gastroenteritis,water security,A,0,B
+extreme precipitation,heat stress,A,0,B
+storm,urbanised coastline,A,0,B
+extreme precipitation,water crisis,A,0,B
+dengue,months suitable,A,0,B
+sea-level rise,biodiversity,A,0,B
+habitat,biodiversity,A,0,B
+agricultural expansion,biodiversity,A,0,B
+extreme precipitation,snow,A,0,B
+profound social inequalities,landslides,A,0,B
+extreme precipitation,fire weather,A,0,B
+fire weather,wildfire,B,0,B
+glacier retreat,ice sheets,A,0,B
+extreme precipitation,above-ground net primary production,A,0,B
+extreme precipitation,vegetation changes,A,0,B
+drought,survival,A,0,B
+wildfire,native forests,A,0,B
+cold spell,landslides,A,0,B
+sea-level rise,heat stress,A,0,B
+extreme droughts,food security,A,0,B
+frequent/extreme droughts,food security,A,0,B
+extreme precipitation,rainy season,A,0,B
+extensive drought,food security,A,0,B
+dry periods,water resource,A,0,B
+higher temperature,geographical range,A,0,B
+landslides,dengue,A,0,B
+higher temperature,annual rainfall,A,0,B
+storm,coastal flooding,A,0,B
+glacier retreat,net primary productivity,A,0,B
+flood,water security,A,0,B
+sea-level rise,severe health effects,A,0,B
+climate-change mitigation,livelihood,A,0,B
+hydrological monitoring,water security,A,0,B
+drought,fish size,A,0,B
+sea-level rise,coastal erosion,A,0,B
+fisheries agreements,fishery,A,0,B
+water governance,habitat,A,0,B
+smart water management,water resource,A,0,B
+emissions,land use change,A,0,B
+agricultural management systems,livestock production,A,0,B
+drainage,urban water,A,0,B
+extreme precipitation,grey infrastructure,A,0,B
+land use change,multi-functional landscape,A,0,B
+heat stress,cold: deaths,A,0,B
+swamp coolers,landslides,A,0,B
+extreme precipitation,housing programmes,A,0,B
+wildfire,migration,A,0,B
+drought,long-term recovery,A,0,B
+drought-resistant crops,flood,A,0,B
+sea-level rise,storm,A,0,B
+collective insurance,livelihood,A,0,B
+drought,better income,A,0,B
+extreme precipitation,food security,A,0,B
+rainfed agriculture,migration,A,0,B
+drought,population mobility,A,0,B
+sea-level rise,coastal socioecological systems,A,0,B
+mean air temperature,annual rainfall,A,0,B
+flood,water stress,A,0,B
+extreme precipitation,water scarcity,A,0,B
+water governance,drier conditions,A,0,B
+water resource,water resource,A,0,B
+coastal erosion,coral bleaching,A,0,B
+lake acidification,food production,A,0,B
+coastal erosion,leczs,A,0,B
+storm,saltwater intrusion,A,0,B
+rural-to-urban migration,migration,A,0,B
+moderate temperature increase,water resource,A,0,B
+global-mean temperature increase,dengue,A,0,B
+heat stress,kidney function,A,0,B
+climate and land cover changes,water resource,A,0,B
+storm,urban tourist,A,0,B
+glacial retreat,migration,A,0,B
+fishery,aquaculture,A,0,B
+aquaculture,livelihood,B,0,B
+fishery,aquaculture synthesis,A,0,B
+drought,respiratory health,A,0,B
+land use change,biodiversity,A,0,B
+land use change,flood,A,0,B
+deforestation,leishmaniasis,A,0,B
+drought,forest decline,A,0,B
+glacier retreat,water resource,A,0,B
+agroforestry,food security,A+B,0,B
+agroforestry,biodiversity,B,0,B
+agroforestry,land use change,B,0,B
+agroforestry,livelihood,B,0,B
+water resource,water use efficiency,A,0,B
+coastal flooding,coastal erosion,A,0,B
+drought,radial growth,A,0,B
+stratospheric ozone depletion,extreme precipitation,A,0,B

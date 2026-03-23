@@ -1,0 +1,22 @@
+u,v,b_edge,alt_path_len,alt_path_nodes,alt_path_edge_origins,alt_uses_nonB_edge
+sea-level rise,inundation,sea-level rise -> inundation,2,sea-level rise -> flood -> inundation,A+B ; B,1
+flood,vector-borne diseas,flood -> vector-borne diseas,4,flood -> migration -> biodiversity -> resilience -> vector-borne diseas,B ; A ; B ; B,1
+flood,water quality,flood -> water quality,5,flood -> migration -> biodiversity -> wildfire -> land use change -> water quality,B ; A ; B ; B ; A,1
+food security,armed conflict,food security -> armed conflict,6,food security -> livelihood -> migration -> biodiversity -> resilience -> poverty -> armed conflict,B ; B ; A ; B ; B ; B,1
+migration,livelihood,migration -> livelihood,3,migration -> biodiversity -> food security -> livelihood,A ; B ; B,1
+transportation,tourism,transportation -> tourism,5,transportation -> trade -> livelihood -> migration -> biodiversity -> tourism,B ; B ; B ; A ; B,1
+trade,food security,trade -> food security,4,trade -> livelihood -> migration -> biodiversity -> food security,B ; B ; A ; B,1
+poverty,sanitation,poverty -> sanitation,8,poverty -> food security -> livelihood -> migration -> biodiversity -> wildfire -> land use change -> flood -> sanitation,B ; B ; B ; A ; B ; B ; A ; B,1
+poverty,social vulnerability,poverty -> social vulnerability,8,poverty -> food security -> livelihood -> migration -> biodiversity -> fishery -> income -> inequality -> social vulnerability,B ; B ; B ; A ; B ; B ; B ; B,1
+biodiversity,tourism,biodiversity -> tourism,5,biodiversity -> wildfire -> land use change -> flood -> transportation -> tourism,B ; B ; A ; B ; B,1
+resilience,vector-borne diseas,resilience -> vector-borne diseas,7,resilience -> livelihood -> migration -> biodiversity -> wildfire -> land use change -> flood -> vector-borne diseas,B ; B ; A ; B ; B ; A ; B,1
+fishery,biodiversity,fishery -> biodiversity,3,fishery -> income -> migration -> biodiversity,B ; B ; A,1
+wildfire,mortality,wildfire -> mortality,3,wildfire -> land use change -> flood -> mortality,B ; A ; B,1
+wildfire,biodiversity,wildfire -> biodiversity,4,wildfire -> land use change -> flood -> migration -> biodiversity,B ; A ; B ; A,1
+land use change,wildfire,land use change -> wildfire,4,land use change -> flood -> migration -> biodiversity -> wildfire,A ; B ; A ; B,1
+inequality,poverty,inequality -> poverty,5,inequality -> livelihood -> migration -> biodiversity -> resilience -> poverty,B ; B ; A ; B ; B,1
+drought,wildfire,drought -> wildfire,3,drought -> migration -> biodiversity -> wildfire,B ; A ; B,1
+drought,crop yield,drought -> crop yield,4,drought -> wildfire -> land use change -> flood -> crop yield,B ; B ; A ; B,1
+heat stress,mortality,heat stress -> mortality,7,heat stress -> livestock production -> food security -> livelihood -> migration -> biodiversity -> wildfire -> mortality,B ; B ; B ; B ; A ; B ; B,1
+livestock production,ghg emission,livestock production -> ghg emission,6,livestock production -> food security -> livelihood -> migration -> biodiversity -> wildfire -> ghg emission,B ; B ; B ; A ; B ; B,1
+deforestation,land use change,deforestation -> land use change,5,deforestation -> terrestrial biodiversity -> water security -> biodiversity -> wildfire -> land use change,A ; A ; A ; B ; B,1

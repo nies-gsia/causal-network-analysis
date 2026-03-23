@@ -1,0 +1,18 @@
+u,v,b_edge,alt_path_len,alt_path_nodes,alt_path_edge_origins,alt_uses_nonB_edge
+poverty,food security,poverty -> food security,2,poverty -> sanitation -> food security,B ; A,1
+food security,armed conflict,food security -> armed conflict,3,food security -> livelihood -> migration -> armed conflict,B ; B ; A,1
+migration,human well-being,migration -> human well-being,2,migration -> livelihood -> human well-being,A+B ; B,1
+snow,drought,snow -> drought,3,snow -> runoff -> flood -> drought,B ; B ; A,1
+air conditioning,mortality,air conditioning -> mortality,2,air conditioning -> heat stress -> mortality,B ; A+B,1
+drought,mortality,drought -> mortality,2,drought -> heat stress -> mortality,B ; A+B,1
+flood,food security,flood -> food security,2,flood -> drought -> food security,A ; A+B,1
+flood,livelihood,flood -> livelihood,2,flood -> migration -> livelihood,A+B ; A+B,1
+flood,sanitation,flood -> sanitation,3,flood -> resilience -> poverty -> sanitation,A ; B ; B,1
+flood,vector-borne diseas,flood -> vector-borne diseas,2,flood -> resilience -> vector-borne diseas,A ; B,1
+flood,crop yield,flood -> crop yield,2,flood -> drought -> crop yield,A ; B,1
+extreme precipitation,runoff,extreme precipitation -> runoff,3,extreme precipitation -> higher temperature -> snow -> runoff,A ; B ; B,1
+extreme precipitation,wildfire,extreme precipitation -> wildfire,2,extreme precipitation -> flood -> wildfire,B ; A,1
+extreme precipitation,drought,extreme precipitation -> drought,2,extreme precipitation -> flood -> drought,B ; A,1
+income,livelihood,income -> livelihood,2,income -> migration -> livelihood,B ; A+B,1
+inequality,poverty,inequality -> poverty,2,inequality -> armed conflict -> poverty,A ; B,1
+trade,food security,trade -> food security,5,trade -> livelihood -> migration -> armed conflict -> poverty -> food security,B ; B ; A ; B ; B,1

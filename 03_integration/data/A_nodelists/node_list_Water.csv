@@ -1,0 +1,198 @@
+node_id,canonical_text,aliases,freq,degree_in,degree_out,node_category,label_confidence
+n_000000,drought,drought,38,0,0,damage,0.55
+n_000001,yield losses,yield losses,2,0,0,loss,0.93
+n_000002,plant utilisation rates,plant utilisation rates,2,0,0,adaptation,0.32
+n_000003,hydropower production,hydropower production,14,0,0,adaptation,0.55
+n_000004,flood,flood,24,0,0,damage,0.7
+n_000005,gdp,gdp,2,0,0,loss,0.7
+n_000006,"irrigation, rainwater","irrigation, rainwater",2,0,0,adaptation,0.66
+n_000007,soil moisture,soil moisture,24,0,0,adaptation,0.52
+n_000008,large- scale irrigation,large- scale irrigation,2,0,0,adaptation,0.72
+n_000009,precipitation change,precipitation change,4,0,0,adaptation,0.55
+n_000010,moderate population growth,moderate population growth,2,0,0,adaptation,0.3
+n_000011,population growth,population growth,12,0,0,adaptation,0.12
+n_000012,hydrological cycle,hydrological cycle,6,0,0,adaptation,0.25
+n_000013,conflicts,conflicts,4,0,0,other,0.7
+n_000014,water security,water security,16,0,0,adaptation,0.66
+n_000015,cryosphere runoff,cryosphere runoff,2,0,0,adaptation,0.32
+n_000016,water quality,water quality,30,0,0,adaptation,0.52
+n_000017,droughts groundwater,droughts groundwater,2,0,0,damage,0.58
+n_000018,sediment load,sediment load,8,0,0,adaptation,0.32
+n_000019,soil erosion,soil erosion,14,0,0,damage,0.7
+n_000020,water resource,water resource,20,0,0,adaptation,0.52
+n_000021,water scarcity,water scarcity,2,0,0,loss,0.7
+n_000022,water services,water services,2,0,0,adaptation,0.52
+n_000023,carbon capture,carbon capture,2,0,0,adaptation,0.35
+n_000024,reforestation,reforestation,2,0,0,adaptation,0.86
+n_000025,precipitation changes,precipitation changes,2,0,0,adaptation,0.55
+n_000026,desertification,desertification,4,0,0,loss,0.7
+n_000027,water cycle,water cycle,6,0,0,adaptation,0.32
+n_000028,ghg emission,ghg emission,10,0,0,adaptation,0.05
+n_000029,extreme precipitation,extreme precipitation,60,0,0,damage,0.52
+n_000030,irrigation,irrigation,24,0,0,adaptation,0.86
+n_000031,groundwater levels,groundwater levels,4,0,0,adaptation,0.55
+n_000032,stomatal opening,stomatal opening,2,0,0,adaptation,0.55
+n_000033,global water cycle,global water cycle,2,0,0,adaptation,0.25
+n_000034,dry seasons,dry seasons,2,0,0,other,0.7
+n_000035,weather regimes,weather regimes,2,0,0,adaptation,0.12
+n_000036,particular ghg emissions,particular ghg emissions,2,0,0,adaptation,0.02
+n_000037,surface soil moisture,surface soil moisture,2,0,0,adaptation,0.55
+n_000038,cryospheric changes,cryospheric changes,2,0,0,damage,0.42
+n_000039,land use changes,land use changes,2,0,0,adaptation,0.58
+n_000040,runoff,runoff,4,0,0,other,0.7
+n_000041,river flooding,river flooding,6,0,0,damage,0.7
+n_000042,situ streamflow,situ streamflow,2,0,0,adaptation,0.32
+n_000043,landslides,landslides,2,0,0,damage,0.7
+n_000044,pluvial floods,pluvial floods,2,0,0,damage,0.66
+n_000045,coastal flooding,coastal flooding,4,0,0,damage,0.7
+n_000046,fresh groundwater,fresh groundwater,26,0,0,adaptation,0.52
+n_000047,spring boxes,spring boxes,2,0,0,adaptation,0.6
+n_000048,long-term warming,long-term warming,2,0,0,adaptation,0.34
+n_000049,heat stress,heat stress,8,0,0,loss,0.7
+n_000050,wildfire,wildfire,6,0,0,damage,0.7
+n_000051,water resources,water resources,6,0,0,adaptation,0.52
+n_000052,food production,food production,8,0,0,loss,0.62
+n_000053,persistent drought,persistent drought,2,0,0,damage,0.7
+n_000054,pacific,pacific,2,0,0,adaptation,0.02
+n_000055,natural recharge,natural recharge,2,0,0,adaptation,0.52
+n_000056,higher temperature,higher temperature,12,0,0,adaptation,0.35
+n_000057,glacier retreat,glacier retreat,8,0,0,loss,0.8
+n_000058,algal blooms,algal blooms,6,0,0,damage,0.6
+n_000059,gastrointestinal illness,gastrointestinal illness,2,0,0,loss,0.62
+n_000060,river dilution capacities,river dilution capacities,2,0,0,adaptation,0.58
+n_000061,water and surface temperatures,water and surface temperatures,2,0,0,adaptation,0.13
+n_000062,sediment loads,sediment loads,2,0,0,other,0.6
+n_000063,agro-climatic conditions,agro-climatic conditions,2,0,0,adaptation,0.6
+n_000064,forage,forage,2,0,0,other,0.7
+n_000065,livestock production,livestock production,4,0,0,adaptation,0.32
+n_000066,crop yield,crop yield,12,0,0,loss,0.78
+n_000067,hydropower plants,hydropower plants,2,0,0,damage,0.34
+n_000068,water inputs,water inputs,4,0,0,other,0.7
+n_000069,hydropower reservoirs,hydropower reservoirs,2,0,0,adaptation,0.55
+n_000070,hydropower generation,hydropower generation,2,0,0,adaptation,0.34
+n_000071,extreme temperature days,extreme temperature days,2,0,0,adaptation,0.34
+n_000072,energy production,energy production,8,0,0,adaptation,0.35
+n_000073,diarrhoea,diarrhoea,2,0,0,loss,0.62
+n_000074,urbanization,urbanization,6,0,0,adaptation,0.35
+n_000075,peak discharge,peak discharge,2,0,0,other,0.7
+n_000076,storm,storm,4,0,0,damage,0.38
+n_000077,catchment response,catchment response,2,0,0,adaptation,0.32
+n_000078,land use change,land use change,12,0,0,adaptation,0.56
+n_000079,informal settlements,informal settlements,2,0,0,adaptation,0.25
+n_000080,disabled populations,disabled populations,2,0,0,loss,0.55
+n_000081,“coastal niño,“coastal niño,2,0,0,adaptation,0.13
+n_000082,river discharge,river discharge,4,0,0,adaptation,0.52
+n_000083,wildfire weather conditions,wildfire weather conditions,2,0,0,damage,0.58
+n_000084,vegetation changes,vegetation changes,2,0,0,adaptation,0.55
+n_000085,thermal extremes,thermal extremes,2,0,0,damage,0.55
+n_000086,eutrophic coastal wetlands,eutrophic coastal wetlands,2,0,0,damage,0.55
+n_000087,armed conflict,armed conflict,4,0,0,loss,0.24
+n_000088,migration,migration,12,0,0,adaptation,0.7
+n_000089,pasture management,pasture management,2,0,0,adaptation,0.86
+n_000090,water trail access,water trail access,2,0,0,adaptation,0.32
+n_000091,sea-level rise,sea-level rise,12,0,0,damage,0.6
+n_000092,salt-water intrusion,salt-water intrusion,2,0,0,damage,0.7
+n_000093,terrestrial hydrological cycle,terrestrial hydrological cycle,2,0,0,adaptation,0.2
+n_000094,snow,snow,6,0,0,damage,0.25
+n_000095,et,et,2,0,0,adaptation,0.0
+n_000096,annual mean soil,annual mean soil,2,0,0,other,0.7
+n_000097,plant transpiration,plant transpiration,2,0,0,adaptation,0.32
+n_000098,glacier runoff,glacier runoff,4,0,0,adaptation,0.34
+n_000099,water shortages,water shortages,4,0,0,loss,0.7
+n_000100,annual mean frozen volume,annual mean frozen volume,2,0,0,other,0.86
+n_000101,agricultural drought,agricultural drought,4,0,0,damage,0.62
+n_000102,global land area,global land area,2,0,0,adaptation,0.25
+n_000103,drought severity,drought severity,2,0,0,damage,0.6
+n_000104,precipitation intensity,precipitation intensity,2,0,0,adaptation,0.55
+n_000105,doc concentrations,doc concentrations,2,0,0,adaptation,0.02
+n_000106,groundwater systems,groundwater systems,2,0,0,adaptation,0.34
+n_000107,lake levels,lake levels,2,0,0,other,0.7
+n_000108,water pollution,water pollution,2,0,0,damage,0.62
+n_000109,eutrophication,eutrophication,2,0,0,damage,0.62
+n_000110,overall drought,overall drought,2,0,0,damage,0.55
+n_000111,full irrigation,full irrigation,2,0,0,adaptation,0.7
+n_000112,yields,yields,4,0,0,loss,0.7
+n_000113,bio-energy crops,bio-energy crops,2,0,0,adaptation,0.32
+n_000114,irrigation water demand,irrigation water demand,2,0,0,adaptation,0.62
+n_000115,industrial water,industrial water,2,0,0,other,0.7
+n_000116,seasonality,seasonality,2,0,0,adaptation,0.35
+n_000117,dry and wet scenarios,dry and wet scenarios,2,0,0,adaptation,0.34
+n_000118,flood loads,flood loads,2,0,0,damage,0.66
+n_000119,thermoelectric production capacity,thermoelectric production capacity,2,0,0,adaptation,0.36
+n_000120,mining operations,mining operations,2,0,0,adaptation,0.05
+n_000121,saltwater intrusion,saltwater intrusion,2,0,0,damage,0.7
+n_000122,rapid urbanisation,rapid urbanisation,2,0,0,adaptation,0.25
+n_000123,lowest ghg emission,lowest ghg emission,4,0,0,adaptation,0.13
+n_000124,biodiversity,biodiversity,4,0,0,loss,0.95
+n_000125,warming and precipitation alteration,warming and precipitation alteration,2,0,0,other,0.86
+n_000126,high endemism,high endemism,2,0,0,loss,0.62
+n_000127,habitat modification,habitat modification,2,0,0,adaptation,0.58
+n_000128,extinction,extinction,4,0,0,loss,0.99
+n_000129,invasive species,invasive species,2,0,0,damage,0.6
+n_000130,asylum applications,asylum applications,2,0,0,adaptation,0.42
+n_000131,future wet season rainfall,future wet season rainfall,2,0,0,adaptation,0.34
+n_000132,saltwater inundation,saltwater inundation,2,0,0,damage,0.74
+n_000133,precipitation variability,precipitation variability,4,0,0,adaptation,0.55
+n_000134,freshwater wetlands,freshwater wetlands,2,0,0,adaptation,0.34
+n_000135,urban water,urban water,6,0,0,adaptation,0.32
+n_000136,population pressure,population pressure,2,0,0,adaptation,0.32
+n_000137,et demand,et demand,2,0,0,adaptation,0.02
+n_000138,canopy temperatures,canopy temperatures,2,0,0,other,0.6
+n_000139,humid heat extremes,humid heat extremes,2,0,0,damage,0.52
+n_000140,irrigation expansion,irrigation expansion,2,0,0,adaptation,0.86
+n_000141,drainage,drainage,2,0,0,adaptation,0.55
+n_000142,water reservoirs,water reservoirs,2,0,0,adaptation,0.6
+n_000143,droughts,droughts,8,0,0,damage,0.6
+n_000144,water withdrawals,water withdrawals,4,0,0,adaptation,0.6
+n_000145,improved cultivars,improved cultivars,12,0,0,adaptation,0.78
+n_000146,crop systems,crop systems,8,0,0,adaptation,0.52
+n_000147,agronomic practices,agronomic practices,16,0,0,adaptation,0.72
+n_000148,water management,water management,16,0,0,adaptation,0.7
+n_000149,cropping pattern,cropping pattern,16,0,0,adaptation,0.62
+n_000150,financial incentives,financial incentives,2,0,0,adaptation,0.6
+n_000151,farm irrigation,farm irrigation,18,0,0,adaptation,0.7
+n_000152,capacity building,capacity building,2,0,0,adaptation,0.83
+n_000153,agro-forestry,agro-forestry,16,0,0,adaptation,0.74
+n_000154,riverine floods,riverine floods,2,0,0,damage,0.66
+n_000155,forestry interventions,forestry interventions,2,0,0,adaptation,0.62
+n_000156,availability change,availability change,2,0,0,other,0.7
+n_000157,coastal hazards,coastal hazards,2,0,0,damage,0.6
+n_000158,wheat yield,wheat yield,2,0,0,loss,0.7
+n_000159,cyclonic storms,cyclonic storms,2,0,0,damage,0.52
+n_000160,soil moisture conservation water,soil moisture conservation water,4,0,0,adaptation,0.62
+n_000161,soil moisture conservation,soil moisture conservation,6,0,0,adaptation,0.86
+n_000162,harvest failure,harvest failure,2,0,0,loss,0.8
+n_000163,maladaptive outcomes,maladaptive outcomes,2,0,0,adaptation,0.86
+n_000164,mitigation technologies,mitigation technologies,2,0,0,adaptation,0.05
+n_000165,intensive groundwater pumping,intensive groundwater pumping,2,0,0,adaptation,0.66
+n_000166,sufficient clean water,sufficient clean water,2,0,0,adaptation,0.62
+n_000167,higher sea levels,higher sea levels,2,0,0,damage,0.6
+n_000168,river water,river water,2,0,0,adaptation,0.32
+n_000169,evaporation,evaporation,2,0,0,adaptation,0.25
+n_000170,warmer atmosphere,warmer atmosphere,2,0,0,adaptation,0.05
+n_000171,infrastructural damage,infrastructural damage,2,0,0,damage,0.98
+n_000172,global production,global production,2,0,0,other,0.7
+n_000173,wetter soils,wetter soils,2,0,0,adaptation,0.32
+n_000174,glacier water,glacier water,2,0,0,other,0.7
+n_000175,water application rates,water application rates,2,0,0,adaptation,0.62
+n_000176,flood-resistant seed varieties,flood-resistant seed varieties,2,0,0,adaptation,0.93
+n_000177,efficient irrigation,efficient irrigation,2,0,0,adaptation,0.83
+n_000178,local knowledge,local knowledge,2,0,0,adaptation,0.6
+n_000179,dietary change,dietary change,2,0,0,adaptation,0.62
+n_000180,groundwater resources,groundwater resources,2,0,0,adaptation,0.55
+n_000181,direct air capture,direct air capture,2,0,0,adaptation,0.25
+n_000182,green water anomalies,green water anomalies,2,0,0,other,0.7
+n_000183,malaria,malaria,2,0,0,loss,0.7
+n_000184,water tankers market,water tankers market,2,0,0,adaptation,0.34
+n_000185,inter-ethnic trust,inter-ethnic trust,2,0,0,adaptation,0.38
+n_000186,insurance adoption,insurance adoption,2,0,0,adaptation,0.7
+n_000187,indian summer monsoon,indian summer monsoon,2,0,0,adaptation,0.07
+n_000188,organic carbon yields,organic carbon yields,2,0,0,other,0.6
+n_000189,freshwater macroinvertebrates,freshwater macroinvertebrates,2,0,0,loss,0.55
+n_000190,thermal stratification,thermal stratification,2,0,0,adaptation,0.25
+n_000191,agricultural productivity loss,agricultural productivity loss,2,0,0,loss,0.9
+n_000192,poverty,poverty,2,0,0,loss,0.7
+n_000193,chemical emissions,chemical emissions,2,0,0,adaptation,0.02
+n_000194,soil infiltration capacity,soil infiltration capacity,2,0,0,adaptation,0.62
+n_000195,socio-economic scenarios,socio-economic scenarios,2,0,0,adaptation,0.3
+n_000196,wheat yields,wheat yields,2,0,0,loss,0.74

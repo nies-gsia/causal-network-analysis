@@ -1,0 +1,8 @@
+file,n_edges_total,n_edges_B,n_edges_A,n_edges_AplusB,n_detours,n_new_connections_paths,detours_csv,newconn_csv
+edge_list_Africa_C.csv,255,124,116,15,51,0,..\output\C_path_analysis\edge_list_Africa_C__detours.csv,..\output\C_path_analysis\edge_list_Africa_C__new_connections.csv
+edge_list_Asia_C.csv,219,129,79,11,15,0,..\output\C_path_analysis\edge_list_Asia_C__detours.csv,..\output\C_path_analysis\edge_list_Asia_C__new_connections.csv
+edge_list_Australasia_C.csv,189,94,87,8,13,0,..\output\C_path_analysis\edge_list_Australasia_C__detours.csv,..\output\C_path_analysis\edge_list_Australasia_C__new_connections.csv
+edge_list_Central_and_South_America_C.csv,246,129,104,13,26,0,..\output\C_path_analysis\edge_list_Central_and_South_America_C__detours.csv,..\output\C_path_analysis\edge_list_Central_and_South_America_C__new_connections.csv
+edge_list_Europe_C.csv,234,125,96,13,27,0,..\output\C_path_analysis\edge_list_Europe_C__detours.csv,..\output\C_path_analysis\edge_list_Europe_C__new_connections.csv
+edge_list_North_America_C.csv,210,128,75,7,18,0,..\output\C_path_analysis\edge_list_North_America_C__detours.csv,..\output\C_path_analysis\edge_list_North_America_C__new_connections.csv
+edge_list_Small_Islands_C.csv,156,96,56,4,21,0,..\output\C_path_analysis\edge_list_Small_Islands_C__detours.csv,..\output\C_path_analysis\edge_list_Small_Islands_C__new_connections.csv

@@ -1,0 +1,23 @@
+u,v,b_edge,alt_path_len,alt_path_nodes,alt_path_edge_origins,alt_uses_nonB_edge
+wildfire,biodiversity,wildfire -> biodiversity,2,wildfire -> habitat -> biodiversity,A ; A,1
+biodiversity,tourism,biodiversity -> tourism,4,biodiversity -> flood risk management -> flood -> transportation -> tourism,A ; B ; B ; B,1
+land use change,ghg emission,land use change -> ghg emission,2,land use change -> wildfire -> ghg emission,A+B ; B,1
+fishery,income,fishery -> income,7,fishery -> biodiversity -> wildfire -> carbon storage -> heat stress -> livestock production -> gdp -> income,B ; B ; A ; A ; B ; B ; B,1
+drought,livestock production,drought -> livestock production,2,drought -> heat stress -> livestock production,A+B ; B,1
+drought,scarcity,drought -> scarcity,2,drought -> water resource -> scarcity,A ; B,1
+drought,wildfire,drought -> wildfire,3,drought -> heat stress -> aridity -> wildfire,A+B ; A ; B,1
+drought,crop yield,drought -> crop yield,5,drought -> wildfire -> biodiversity -> flood risk management -> flood -> crop yield,B ; B ; A ; B ; B,1
+heat stress,livestock production,heat stress -> livestock production,3,heat stress -> aridity -> drought -> livestock production,A ; A+B ; B,1
+deforestation,ghg emission,deforestation -> ghg emission,2,deforestation -> wildfire -> ghg emission,A ; B,1
+deforestation,land use change,deforestation -> land use change,2,deforestation -> wildfire -> land use change,A ; B,1
+higher temperature,mortality,higher temperature -> mortality,2,higher temperature -> wildfire -> mortality,A+B ; A+B,1
+higher temperature,water temperature,higher temperature -> water temperature,2,higher temperature -> extreme precipitation -> water temperature,A ; A,1
+higher temperature,biodiversity,higher temperature -> biodiversity,2,higher temperature -> habitat -> biodiversity,A ; A,1
+air conditioning,morbidity,air conditioning -> morbidity,7,air conditioning -> heat stress -> aridity -> wildfire -> biodiversity -> resilience -> vector-borne diseas -> morbidity,B ; A ; B ; B ; B ; B ; B,1
+air conditioning,mortality,air conditioning -> mortality,2,air conditioning -> heat stress -> mortality,B ; A+B,1
+extreme precipitation,runoff,extreme precipitation -> runoff,3,extreme precipitation -> higher temperature -> snow -> runoff,A ; B ; B,1
+extreme precipitation,wildfire,extreme precipitation -> wildfire,2,extreme precipitation -> higher temperature -> wildfire,A ; A+B,1
+extreme precipitation,drought,extreme precipitation -> drought,2,extreme precipitation -> higher temperature -> drought,A ; B,1
+aridity,wildfire,aridity -> wildfire,2,aridity -> drought -> wildfire,A+B ; B,1
+humidity,livestock production,humidity -> livestock production,3,humidity -> extreme precipitation -> drought -> livestock production,A ; B ; B,1
+ozone,mortality,ozone -> mortality,4,ozone -> air pollution -> carbon storage -> heat stress -> mortality,A ; A ; A ; A+B,1

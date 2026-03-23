@@ -1,0 +1,759 @@
+﻿source,target,Africa,Asia,Australasia,Central_and_South_America,Europe,North_America,Small_Islands,support
+armed conflict,poverty,1,1,1,1,1,1,1,7
+biodiversity,fishery,1,1,1,1,1,1,1,7
+biodiversity,food security,1,1,1,1,1,1,1,7
+biodiversity,resilience,1,1,1,1,1,1,1,7
+biodiversity,tourism,1,1,1,1,1,1,1,7
+biodiversity,wildfire,1,1,1,1,1,1,1,7
+crop yield,food security,1,1,1,1,1,1,1,7
+drought,crop yield,1,1,1,1,1,1,1,7
+drought,food production,1,1,1,1,1,1,1,7
+drought,food security,1,1,1,1,1,1,1,7
+drought,heat stress,1,1,1,1,1,1,1,7
+drought,livestock production,1,1,1,1,1,1,1,7
+drought,migration,1,1,1,1,1,1,1,7
+drought,mortality,1,1,1,1,1,1,1,7
+drought,scarcity,1,1,1,1,1,1,1,7
+drought,soil moisture,1,1,1,1,1,1,1,7
+drought,tree mortality,1,1,1,1,1,1,1,7
+drought,wildfire,1,1,1,1,1,1,1,7
+extreme precipitation,drought,1,1,1,1,1,1,1,7
+extreme precipitation,evapotranspiration,1,1,1,1,1,1,1,7
+extreme precipitation,flood,1,1,1,1,1,1,1,7
+extreme precipitation,runoff,1,1,1,1,1,1,1,7
+extreme precipitation,wildfire,1,1,1,1,1,1,1,7
+fishery,biodiversity,1,1,1,1,1,1,1,7
+fishery,food security,1,1,1,1,1,1,1,7
+fishery,income,1,1,1,1,1,1,1,7
+fishery,livelihood,1,1,1,1,1,1,1,7
+flood,crop yield,1,1,1,1,1,1,1,7
+flood,food security,1,1,1,1,1,1,1,7
+flood,housing,1,1,1,1,1,1,1,7
+flood,inundation,1,1,1,1,1,1,1,7
+flood,livelihood,1,1,1,1,1,1,1,7
+flood,migration,1,1,1,1,1,1,1,7
+flood,mortality,1,1,1,1,1,1,1,7
+flood,sanitation,1,1,1,1,1,1,1,7
+flood,transportation,1,1,1,1,1,1,1,7
+flood,vector-borne diseas,1,1,1,1,1,1,1,7
+flood,water quality,1,1,1,1,1,1,1,7
+food security,armed conflict,1,1,1,1,1,1,1,7
+food security,livelihood,1,1,1,1,1,1,1,7
+food security,malnutrition,1,1,1,1,1,1,1,7
+heat stress,livestock production,1,1,1,1,1,1,1,7
+heat stress,mortality,1,1,1,1,1,1,1,7
+income,food security,1,1,1,1,1,1,1,7
+income,inequality,1,1,1,1,1,1,1,7
+income,inequity,1,1,1,1,1,1,1,7
+income,livelihood,1,1,1,1,1,1,1,7
+income,malnutrition,1,1,1,1,1,1,1,7
+income,migration,1,1,1,1,1,1,1,7
+income,poverty,1,1,1,1,1,1,1,7
+land use change,ghg emission,1,1,1,1,1,1,1,7
+land use change,wildfire,1,1,1,1,1,1,1,7
+livelihood,human well-being,1,1,1,1,1,1,1,7
+livelihood,migration,1,1,1,1,1,1,1,7
+livestock production,food security,1,1,1,1,1,1,1,7
+livestock production,gdp,1,1,1,1,1,1,1,7
+livestock production,ghg emission,1,1,1,1,1,1,1,7
+migration,human well-being,1,1,1,1,1,1,1,7
+migration,livelihood,1,1,1,1,1,1,1,7
+poverty,armed conflict,1,1,1,1,1,1,1,7
+poverty,food security,1,1,1,1,1,1,1,7
+poverty,hunger,1,1,1,1,1,1,1,7
+poverty,malnutrition,1,1,1,1,1,1,1,7
+poverty,sanitation,1,1,1,1,1,1,1,7
+poverty,social vulnerability,1,1,1,1,1,1,1,7
+resilience,food security,1,1,1,1,1,1,1,7
+resilience,human well-being,1,1,1,1,1,1,1,7
+resilience,livelihood,1,1,1,1,1,1,1,7
+resilience,poverty,1,1,1,1,1,1,1,7
+resilience,vector-borne diseas,1,1,1,1,1,1,1,7
+runoff,flood,1,1,1,1,1,1,1,7
+sea-level rise,coastal flooding,1,1,1,1,1,1,1,7
+sea-level rise,flood,1,1,1,1,1,1,1,7
+sea-level rise,inundation,1,1,1,1,1,1,1,7
+sea-level rise,migration,1,1,1,1,1,1,1,7
+sea-level rise,storm surge,1,1,1,1,1,1,1,7
+storm surge,flood,1,1,1,1,1,1,1,7
+tourism,livelihood,1,1,1,1,1,1,1,7
+transportation,energy demand,1,1,1,1,1,1,1,7
+transportation,tourism,1,1,1,1,1,1,1,7
+transportation,trade,1,1,1,1,1,1,1,7
+vector-borne diseas,morbidity,1,1,1,1,1,1,1,7
+vector-borne diseas,mortality,1,1,1,1,1,1,1,7
+wildfire,biodiversity,1,1,1,1,1,1,1,7
+wildfire,ghg emission,1,1,1,1,1,1,1,7
+wildfire,land use change,1,1,1,1,1,1,1,7
+wildfire,mortality,1,1,1,1,1,1,1,7
+wildfire,smoke,1,1,1,1,1,1,1,7
+wildfire,tree mortality,1,1,1,1,1,1,1,7
+air conditioning,electricity,1,1,1,1,1,1,0,6
+air conditioning,heat stress,1,1,1,1,1,1,0,6
+air conditioning,morbidity,1,1,1,1,1,1,0,6
+air conditioning,mortality,1,1,1,1,1,1,0,6
+energy demand,ghg emission,1,0,1,1,1,1,1,6
+gdp,income,1,1,1,1,1,1,0,6
+inequality,livelihood,1,1,0,1,1,1,1,6
+inequality,poverty,1,1,0,1,1,1,1,6
+inequality,social vulnerability,1,1,0,1,1,1,1,6
+inequity,poverty,1,1,0,1,1,1,1,6
+storm,extreme precipitation,1,1,1,1,1,1,0,6
+storm,flood,1,1,1,1,1,1,0,6
+trade,food security,1,0,1,1,1,1,1,6
+trade,livelihood,1,0,1,1,1,1,1,6
+water resource,scarcity,1,1,1,1,1,1,0,6
+aquaculture,livelihood,0,1,0,1,1,1,1,5
+aridity,drought,1,1,0,1,1,1,0,5
+aridity,wildfire,1,1,0,1,1,1,0,5
+higher temperature,air conditioning,1,1,0,1,1,1,0,5
+higher temperature,aridity,1,1,0,1,1,1,0,5
+higher temperature,biodiversity,1,1,0,1,1,1,0,5
+higher temperature,dengue,1,1,0,1,1,1,0,5
+higher temperature,drought,1,1,0,1,1,1,0,5
+higher temperature,extinction,1,1,0,1,1,1,0,5
+higher temperature,fishery,1,1,0,1,1,1,0,5
+higher temperature,heat stress,1,1,0,1,1,1,0,5
+higher temperature,labour productivity,1,1,0,1,1,1,0,5
+higher temperature,livestock production,1,1,0,1,1,1,0,5
+higher temperature,malaria,1,1,0,1,1,1,0,5
+higher temperature,mortality,1,1,0,1,1,1,0,5
+higher temperature,oxygen,1,1,0,1,1,1,0,5
+higher temperature,phytoplankton,1,1,0,1,1,1,0,5
+higher temperature,sea-level rise,1,1,0,1,1,1,0,5
+higher temperature,snow,1,1,0,1,1,1,0,5
+higher temperature,storm,1,1,0,1,1,1,0,5
+higher temperature,vector-borne diseas,1,1,0,1,1,1,0,5
+higher temperature,water temperature,1,1,0,1,1,1,0,5
+higher temperature,wildfire,1,1,0,1,1,1,0,5
+snow,drought,1,1,0,1,1,1,0,5
+snow,glacier,1,1,0,1,1,1,0,5
+snow,runoff,1,1,0,1,1,1,0,5
+fishery,aquaculture,0,0,0,1,1,1,1,4
+sea-level rise,coastal erosion,0,0,1,1,1,0,1,4
+economic growth,income,1,1,0,0,0,1,0,3
+economic growth,inequality,1,1,0,0,0,1,0,3
+economic growth,livelihood,1,1,0,0,0,1,0,3
+economic growth,poverty,1,1,0,0,0,1,0,3
+fire weather,wildfire,0,0,1,1,1,0,0,3
+mental health,human well-being,0,1,1,0,1,0,0,3
+deforestation,ghg emission,0,0,0,1,0,0,1,2
+deforestation,land use change,0,0,0,1,0,0,1,2
+drainage,flood,0,0,0,1,1,0,0,2
+drought,water resource,1,0,1,0,0,0,0,2
+economic activity,livelihood,0,1,0,0,0,0,1,2
+extreme precipitation,food security,1,0,0,1,0,0,0,2
+extreme precipitation,heat stress,0,0,0,1,0,1,0,2
+fishery,marine ecosystem production,0,1,0,0,1,0,0,2
+green infrastructure,flood,0,1,0,0,0,1,0,2
+heat stress,flood,0,0,1,0,1,0,0,2
+heat stress,sea-level rise,0,1,1,0,0,0,0,2
+heat stress,wildfire,0,0,0,1,0,1,0,2
+higher temperature,suicide rates,1,0,0,0,0,1,0,2
+irrigation,drought,0,1,0,0,1,0,0,2
+irrigation,water resource,0,1,0,0,1,0,0,2
+land use change,flood,0,0,0,1,0,0,1,2
+ocean acidification,aquaculture,0,1,0,0,1,0,0,2
+ocean acidification,fishery,0,1,0,0,1,0,0,2
+sea-level rise,storm,0,0,0,1,0,1,0,2
+storm,coastal flooding,0,1,0,1,0,0,0,2
+additional hospitalisations,excess deaths,0,0,1,0,0,0,0,1
+agricultural diversification,drought-tolerant crop varieties,1,0,0,0,0,0,0,1
+agricultural expansion,biodiversity,0,0,0,1,0,0,0,1
+agricultural management systems,livestock production,0,0,0,1,0,0,0,1
+agroforestry,biodiversity,0,0,0,1,0,0,0,1
+agroforestry,food security,0,0,0,1,0,0,0,1
+agroforestry,land use change,0,0,0,1,0,0,0,1
+agroforestry,livelihood,0,0,0,1,0,0,0,1
+air pollution,asthma exacerbation,0,1,0,0,0,0,0,1
+air pollution,children’s primary care visits,0,1,0,0,0,0,0,1
+air pollution,mortality,0,1,0,0,0,0,0,1
+anopheles vectors,malaria,0,0,0,0,1,0,0,1
+anthropogenic warming,river flooding,1,0,0,0,0,0,0,1
+artificial fertilizers,water quality,0,0,0,0,0,0,1,1
+assistance programmes,resilience,1,0,0,0,0,0,0,1
+atmospheric co,african biomes,1,0,0,0,0,0,0,1
+atmospheric co,nutritional quality,1,0,0,0,0,0,0,1
+atmospheric co,woody plant cover encroachment,1,0,0,0,0,0,0,1
+atmospheric pollution,drier conditions,0,0,0,1,0,0,0,1
+australian current,coastal habitats,0,0,1,0,0,0,0,1
+battery/generator systems,heat stress,0,0,1,0,0,0,0,1
+biodiversity,biome distribution,1,0,0,0,0,0,0,1
+biodiversity,suitable climate,0,0,0,0,1,0,0,1
+biodiversity,transboundary service benefits,0,0,0,0,0,0,1,1
+breakwaters,coastal erosion,0,0,0,0,1,0,0,1
+building heating,energy demand,0,0,0,0,0,1,0,1
+bull kelp,extinction,0,0,1,0,0,0,0,1
+carbon fertilisation,food production,0,1,0,0,0,0,0,1
+climate and land cover changes,water resource,0,0,0,1,0,0,0,1
+climate hazards,migration,0,0,0,0,0,1,0,1
+climate zones,mortality,0,0,1,0,0,0,0,1
+climate-change mitigation,livelihood,0,0,0,1,0,0,0,1
+climatic suitability,malaria,0,0,0,0,1,0,0,1
+co,irrigation,0,0,0,0,1,0,0,1
+coastal development,storm,0,0,0,0,0,1,0,1
+coastal erosion,biodiversity,0,0,0,0,1,0,0,1
+coastal erosion,coral bleaching,0,0,0,1,0,0,0,1
+coastal erosion,leczs,0,0,0,1,0,0,0,1
+coastal flooding,coastal erosion,0,0,0,1,0,0,0,1
+coastal flooding,flood,0,0,1,0,0,0,0,1
+coastal flooding,flood damages,0,0,0,0,1,0,0,1
+coastal flooding,property damage,0,0,1,0,0,0,0,1
+coastal habitats,coastal ecosystems,0,1,0,0,0,0,0,1
+coastal habitats,sea-level rise,0,1,0,0,0,0,0,1
+coastal waters,alpine biodiversity,0,0,1,0,0,0,0,1
+cold season,higher temperature,0,1,0,0,0,0,0,1
+cold spell,landslides,0,0,0,1,0,0,0,1
+cold temperatures,mortality,0,0,0,0,0,1,0,1
+cold waves,mortality,0,0,0,0,0,1,0,1
+cold weather,mortality,0,0,0,0,0,1,0,1
+collective insurance,livelihood,0,0,0,1,0,0,0,1
+commodity crops,food crops,1,0,0,0,0,0,0,1
+cool-season rainfall,ph levels,0,0,1,0,0,0,0,1
+coral bleaching,fishery,0,0,0,0,0,0,1,1
+crop diseases,crop yield,0,1,0,0,0,0,0,1
+crop failure,migration,1,0,0,0,0,0,0,1
+crop insurance,farmers’ income,0,1,0,0,0,0,0,1
+crop pests,food security,0,0,0,0,0,0,1,1
+crop yield,agriculture productivity,0,0,0,0,1,0,0,1
+cultural burning,carbon storage,0,0,0,0,0,1,0,1
+cultural resources,water security,0,0,0,0,0,0,1,1
+debt relief,resilience,1,0,0,0,0,0,0,1
+deforestation,carbon storage,0,0,0,1,0,0,0,1
+deforestation,land degradation,0,0,0,1,0,0,0,1
+deforestation,leishmaniasis,0,0,0,1,0,0,0,1
+deforestation,local precipitation,0,0,0,1,0,0,0,1
+deforestation,savannisation,0,0,0,1,0,0,0,1
+deforestation,terrestrial biodiversity,0,0,0,0,0,0,1,1
+dengue,months suitable,0,0,0,1,0,0,0,1
+desertification,food security,0,0,0,1,0,0,0,1
+desertification,ghg emission,0,0,0,1,0,0,0,1
+diarrhoea,heat stress,0,1,0,0,0,0,0,1
+drainage,urban water,0,0,0,1,0,0,0,1
+drought,agricultural output losses,0,0,1,0,0,0,0,1
+drought,better income,0,0,0,1,0,0,0,1
+drought,biodiversity,1,0,0,0,0,0,0,1
+drought,carbon storage,0,0,1,0,0,0,0,1
+drought,crop diversity,1,0,0,0,0,0,0,1
+drought,desertification,0,0,0,1,0,0,0,1
+drought,dust storms,0,1,0,0,0,0,0,1
+drought,"ecosystem services, heat",0,0,0,0,1,0,0,1
+drought,environmental flows,0,0,0,0,0,1,0,1
+drought,extinction,0,0,1,0,0,0,0,1
+drought,feed conversion,0,0,0,0,0,1,0,1
+drought,fish size,0,0,0,1,0,0,0,1
+drought,flood,0,0,0,0,1,0,0,1
+drought,floodwaters,0,0,1,0,0,0,0,1
+drought,forest area,0,0,0,0,1,0,0,1
+drought,forest decline,0,0,0,1,0,0,0,1
+drought,freshwater resources,0,0,0,0,0,1,0,1
+drought,fuel loadings,0,0,1,0,0,0,0,1
+drought,ghg emission,1,0,0,0,0,0,0,1
+drought,habitat,1,0,0,0,0,0,0,1
+drought,habitat connectivity,0,0,0,0,1,0,0,1
+drought,infrastructure damage,0,0,1,0,0,0,0,1
+drought,livelihood,0,0,1,0,0,0,0,1
+drought,long-term recovery,0,0,0,1,0,0,0,1
+drought,population mobility,0,0,0,1,0,0,0,1
+drought,profit,0,0,1,0,0,0,0,1
+drought,profitability,0,0,0,0,1,0,0,1
+drought,radial growth,0,0,0,1,0,0,0,1
+drought,respiratory health,0,0,0,1,0,0,0,1
+drought,river flow,0,0,1,0,0,0,0,1
+drought,rural jobs,0,0,0,0,1,0,0,1
+drought,sea-level rise,0,0,1,0,0,0,0,1
+drought,season precipitation,0,0,0,0,0,1,0,1
+drought,survival,0,0,0,1,0,0,0,1
+drought,thermal comfort,0,0,0,0,1,0,0,1
+drought,urban extent,0,1,0,0,0,0,0,1
+drought,water security,0,0,0,0,0,1,0,1
+drought,wild foods,1,0,0,0,0,0,0,1
+drought risk,drought,0,1,0,0,0,0,0,1
+drought warming,biodiversity,0,0,0,0,1,0,0,1
+drought warming,endemic species,0,0,0,0,1,0,0,1
+drought warming,habitat fragmentation,0,0,0,0,1,0,0,1
+drought-resistant crops,flood,0,0,0,1,0,0,0,1
+drought-tolerant crop varieties,resilience,1,0,0,0,0,0,0,1
+dry periods,water resource,0,0,0,1,0,0,0,1
+dry spells,extreme precipitation,1,0,0,0,0,0,0,1
+dust storm,extreme precipitation,1,0,0,0,0,0,0,1
+dust storms,open-desert land,0,1,0,0,0,0,0,1
+ecosystem degradation,biodiversity,0,0,0,0,1,0,0,1
+ecosystem impacts,biodiversity,0,0,0,0,1,0,0,1
+el niño,drought,1,0,0,0,0,0,0,1
+el niño,el niño,1,0,0,0,0,0,0,1
+el niño,higher temperature,1,0,0,0,0,0,0,1
+electricity,urban population,1,0,0,0,0,0,0,1
+elevation/climatic gradients,terrestrial biodiversity,0,0,0,0,0,0,1,1
+emission pathway,excess deaths,0,0,1,0,0,0,0,1
+emission scenarios,heat stress,0,1,0,0,0,0,0,1
+emissions,land use change,0,0,0,1,0,0,0,1
+emissions) scenarios,water resource,0,0,0,1,0,0,0,1
+employment,income,0,1,0,0,0,0,0,1
+employment,livelihood,0,1,0,0,0,0,0,1
+employment,migration,0,1,0,0,0,0,0,1
+enso,drought,1,0,0,0,0,0,0,1
+enso,higher temperature,1,0,0,0,0,0,0,1
+environmental policy,water resource,1,0,0,0,0,0,0,1
+etc waves,coastal erosion,0,0,0,0,0,0,1,1
+eucalyptus forests,wildfire,0,0,1,0,0,0,0,1
+excessive groundwater extraction,land subsidence,0,1,0,0,0,0,0,1
+excessive warming,fishery,0,0,0,0,0,1,0,1
+extensive drought,food security,0,0,0,1,0,0,0,1
+extreme cold events,mortality,0,0,0,0,0,1,0,1
+extreme drought,wildfire,0,0,0,1,0,0,0,1
+extreme droughts,food security,0,0,0,1,0,0,0,1
+extreme ocean waves,coastal flooding,0,0,0,0,0,0,1,1
+extreme precipitation,above-ground net primary production,0,0,0,1,0,0,0,1
+extreme precipitation,air quality,0,0,0,0,1,0,0,1
+extreme precipitation,algal blooms,0,0,1,0,0,0,0,1
+extreme precipitation,altitudinal distribution,0,0,0,1,0,0,0,1
+extreme precipitation,annual flood events,0,0,0,0,0,0,1,1
+extreme precipitation,anoxic conditions,0,0,1,0,0,0,0,1
+extreme precipitation,atmospheric co,1,0,0,0,0,0,0,1
+extreme precipitation,climatic suitability,0,0,0,0,1,0,0,1
+extreme precipitation,coastal erosion,0,0,1,0,0,0,0,1
+extreme precipitation,direct flood damages,0,0,0,0,1,0,0,1
+extreme precipitation,economic activity,0,0,0,0,0,0,1,1
+extreme precipitation,economic growth,1,0,0,0,0,0,0,1
+extreme precipitation,extinction,0,0,1,0,0,0,0,1
+extreme precipitation,fire weather,0,0,0,1,0,0,0,1
+extreme precipitation,grey infrastructure,0,0,0,1,0,0,0,1
+extreme precipitation,higher temperature,1,0,0,0,0,0,0,1
+extreme precipitation,housing programmes,0,0,0,1,0,0,0,1
+extreme precipitation,migration,1,0,0,0,0,0,0,1
+extreme precipitation,nutrient loading,0,0,0,0,0,1,0,1
+extreme precipitation,paediatric hospital admissions,0,0,1,0,0,0,0,1
+extreme precipitation,ph levels,0,0,1,0,0,0,0,1
+extreme precipitation,pollution episodes,0,0,0,0,1,0,0,1
+extreme precipitation,population-wide reproductive failure,0,0,1,0,0,0,0,1
+extreme precipitation,property damage,0,0,1,0,0,0,0,1
+extreme precipitation,protozoal diarrhoeal disease agents,1,0,0,0,0,0,0,1
+extreme precipitation,rainy season,0,0,0,1,0,0,0,1
+extreme precipitation,removal strategies,0,0,1,0,0,0,0,1
+extreme precipitation,reproduction potential,0,0,0,1,0,0,0,1
+extreme precipitation,resilience,1,0,0,0,0,0,0,1
+extreme precipitation,snow,0,0,0,1,0,0,0,1
+extreme precipitation,soil losses,0,0,0,0,1,0,0,1
+extreme precipitation,vegetation changes,0,0,0,1,0,0,0,1
+extreme precipitation,water crisis,0,0,0,1,0,0,0,1
+extreme precipitation,water resource,0,0,0,0,0,1,0,1
+extreme precipitation,water scarcity,0,0,0,1,0,0,0,1
+extreme precipitation,water security,0,0,0,0,0,0,1,1
+extreme sea level,coastal area habitability,0,0,0,0,0,0,1,1
+extreme sea level,flood,0,0,0,0,0,0,1,1
+extreme wind,water resource,0,0,1,0,0,0,0,1
+fire impacts,biodiversity,0,0,1,0,0,0,0,1
+fire intensity,extinction,0,0,1,0,0,0,0,1
+fire patterns,nutrient availability,0,0,1,0,0,0,0,1
+fire season,higher temperature,0,1,0,0,0,0,0,1
+fire weather,extreme fire seasons,0,0,0,0,1,0,0,1
+fire weather,flood,0,0,0,0,1,0,0,1
+fire weather,lightning,0,0,1,0,0,0,0,1
+fire weather,sea-level rise,0,0,1,0,0,0,0,1
+fisheries agreements,fishery,0,0,0,1,0,0,0,1
+fisheries management,livelihood,1,0,0,0,0,0,0,1
+fishery,aquaculture synthesis,0,0,0,1,0,0,0,1
+fishery,coastal erosion,0,0,0,0,0,0,1,1
+fishery,marine ecosystem health,0,0,0,0,0,0,1,1
+fishery,maximum catch potential,0,0,0,0,0,0,1,1
+fishery,resilience,0,0,0,0,0,1,0,1
+fishery,tropicalization,0,0,0,0,1,0,0,1
+fishing grounds,aquaculture,0,0,0,0,0,0,1,1
+flood,coastal erosion,0,0,0,0,0,0,1,1
+flood,drought,0,0,0,0,1,0,0,1
+flood,economic access,0,0,0,1,0,0,0,1
+flood,heat stress,1,0,0,0,0,0,0,1
+flood,indigenous plants,1,0,0,0,0,0,0,1
+flood,lake levels,1,0,0,0,0,0,0,1
+flood,poverty,1,0,0,0,0,0,0,1
+flood,river flow,1,0,0,0,0,0,0,1
+flood,secondary education,1,0,0,0,0,0,0,1
+flood,social capital,0,0,0,0,1,0,0,1
+flood,transportation infrastructure,0,0,0,0,1,0,0,1
+flood,urban land extent,1,0,0,0,0,0,0,1
+flood,water security,0,0,0,1,0,0,0,1
+flood,water stress,0,0,0,1,0,0,0,1
+flood risk management,flood,0,0,0,0,1,0,0,1
+food production,energy consumption,0,1,0,0,0,0,0,1
+food security,future epidemics,1,0,0,0,0,0,0,1
+food system,and livelihoods,1,0,0,0,0,0,0,1
+food system,food security,1,0,0,0,0,0,0,1
+food system,livelihood,1,0,0,0,0,0,0,1
+food system,resilience,1,0,0,0,0,0,0,1
+forest restoration,water resource,1,0,0,0,0,0,0,1
+frequent/extreme droughts,food security,0,0,0,1,0,0,0,1
+freshwater ecosystems eba,flood,1,0,0,0,0,0,0,1
+future heat waves,mortality,0,0,0,0,0,1,0,1
+gastroenteritis,water security,0,0,0,1,0,0,0,1
+gdp,mortality,0,0,0,0,1,0,0,1
+ghg emission,higher temperature,1,0,0,0,0,0,0,1
+glacial mass,water resource,0,0,0,0,0,1,0,1
+glacial retreat,migration,0,0,0,1,0,0,0,1
+glacier retreat,ice sheets,0,0,0,1,0,0,0,1
+glacier retreat,net primary productivity,0,0,0,1,0,0,0,1
+glacier retreat,water resource,0,0,0,1,0,0,0,1
+global-mean temperature increase,dengue,0,0,0,1,0,0,0,1
+green infrastructure,asset management programmes,0,0,0,0,0,1,0,1
+green infrastructure,higher temperature,0,1,0,0,0,0,0,1
+green infrastructure,resilience,0,0,0,0,0,1,0,1
+green infrastructure,urban flooding,0,0,0,0,0,1,0,1
+habitat,biodiversity,0,0,0,1,0,0,0,1
+habitat,livelihood,0,0,0,0,0,0,1,1
+habitat fragmentation,range shifts,0,0,0,0,1,0,0,1
+habitat fragmentation,resilience,0,0,0,0,1,0,0,1
+habs,fishery,0,0,0,0,0,1,0,1
+habs,freshwater resources,0,0,0,0,0,1,0,1
+health action plans,heat stress,0,0,0,0,1,0,0,1
+healthcare access,resilience,1,0,0,0,0,0,0,1
+heat island,population growth,1,0,0,0,0,0,0,1
+heat island effects,heat stress,0,1,0,0,0,0,0,1
+heat stress,anxiety disorders,1,0,0,0,0,0,0,1
+heat stress,aquatic species,0,0,0,0,1,0,0,1
+heat stress,atmospheric stagnations,0,1,0,0,0,0,0,1
+heat stress,cold spells,0,0,0,0,1,0,0,1
+heat stress,cold: deaths,0,0,0,1,0,0,0,1
+heat stress,cotton yields,0,0,0,0,0,1,0,1
+heat stress,crop diseases,0,1,0,0,0,0,0,1
+heat stress,cropping areas,0,1,0,0,0,0,0,1
+heat stress,dispersal capacity groups,0,0,0,0,1,0,0,1
+heat stress,ecological functions,0,0,1,0,0,0,0,1
+heat stress,electricity spot markets,0,0,0,0,1,0,0,1
+heat stress,emotional control,1,0,0,0,0,0,0,1
+heat stress,energy demand,0,0,0,0,0,1,0,1
+heat stress,excess deaths,0,0,1,0,0,0,0,1
+heat stress,grey infrastructure,0,0,0,0,1,0,0,1
+heat stress,habitat,0,0,0,0,1,0,0,1
+heat stress,habitat fragmentation,0,0,0,0,1,0,0,1
+heat stress,informal settlements,1,0,0,0,0,0,0,1
+heat stress,kidney function,0,0,0,1,0,0,0,1
+heat stress,labour productivity,0,1,0,0,0,0,0,1
+heat stress,mental health,0,0,1,0,0,0,0,1
+heat stress,migration,0,0,0,0,0,1,0,1
+heat stress,morbidity,0,0,1,0,0,0,0,1
+heat stress,negative health effects,0,0,1,0,0,0,0,1
+heat stress,perennial crop development,0,0,0,0,0,1,0,1
+heat stress,planned relocation,0,0,0,0,1,0,0,1
+heat stress,plant stress,0,0,0,1,0,0,0,1
+heat stress,pollination services,0,0,0,0,1,0,0,1
+heat stress,population growth,1,0,0,0,0,0,0,1
+heat stress,range shifts,0,0,0,0,1,0,0,1
+heat stress,reproductive performance,0,0,1,0,0,0,0,1
+heat stress,snow,0,0,0,1,0,0,0,1
+heat stress,soil deterioration,0,0,0,0,0,1,0,1
+heat stress,uhi effects,0,0,0,0,1,0,0,1
+heat stress,urban population exposure,1,0,0,0,0,0,0,1
+heat stress,vegetation health,0,0,1,0,0,0,0,1
+heat stress,vulnerable infrastructure,0,0,0,0,1,0,0,1
+heat stress,water withdrawals,0,0,0,0,1,0,0,1
+heavy metals,water resource,0,1,0,0,0,0,0,1
+high-intensity rainfall events,water resource,0,0,0,0,0,1,0,1
+higher evaporation rates,fire weather,0,0,1,0,0,0,0,1
+higher temperature,air quality,0,0,0,0,1,0,0,1
+higher temperature,allergic rhinosinusitis,0,1,0,0,0,0,0,1
+higher temperature,annual rainfall,0,0,0,1,0,0,0,1
+higher temperature,carbon sinks,1,0,0,0,0,0,0,1
+higher temperature,crop yield,0,0,0,0,0,1,0,1
+higher temperature,diarrhoeal diseases,0,1,0,0,0,0,0,1
+higher temperature,drier surface,0,0,0,0,0,1,0,1
+higher temperature,economic growth,0,0,0,0,0,1,0,1
+higher temperature,evaporation,1,0,0,0,0,0,0,1
+higher temperature,farmers’ income,0,1,0,0,0,0,0,1
+higher temperature,food production,0,1,0,0,0,0,0,1
+higher temperature,forest ecosystem dynamics,0,0,0,1,0,0,0,1
+higher temperature,freshwater projects,1,0,0,0,0,0,0,1
+higher temperature,geographical range,0,0,0,1,0,0,0,1
+higher temperature,heat illness,0,0,0,0,1,0,0,1
+higher temperature,hospital admissions,1,0,0,0,0,0,0,1
+higher temperature,interpersonal violent crime,1,0,0,0,0,0,0,1
+higher temperature,landslides,0,0,0,1,0,0,0,1
+higher temperature,livestock heat stress,0,0,0,0,0,1,0,1
+higher temperature,maize yield,0,0,0,0,1,0,0,1
+higher temperature,mental health,0,1,0,0,0,0,0,1
+higher temperature,migration,0,0,0,0,1,0,0,1
+higher temperature,mosquito thermal biology,1,0,0,0,0,0,0,1
+higher temperature,net primary production,0,0,0,0,1,0,0,1
+higher temperature,outdoor workers,1,0,0,0,0,0,0,1
+higher temperature,property crime,0,0,0,0,0,1,0,1
+higher temperature,rice production,0,1,0,0,0,0,0,1
+higher temperature,treatment costs,0,0,0,0,0,1,0,1
+higher temperature,urban heat island,0,1,0,0,0,0,0,1
+higher temperature,water resource,0,1,0,0,0,0,0,1
+hot days,water resource,1,0,0,0,0,0,0,1
+"hot, dry weather",biodiversity,1,0,0,0,0,0,0,1
+hydrological monitoring,water security,0,0,0,1,0,0,0,1
+hydrological regime,water resource,0,1,0,0,0,0,0,1
+increased sst,fishery,0,0,0,1,0,0,0,1
+indigenous knowledge,water resource,0,0,1,0,0,0,0,1
+informal sector,informal settlements,1,0,0,0,0,0,0,1
+informal settlements,migration,1,0,0,0,0,0,0,1
+informal settlements,urban land use planning,1,0,0,0,0,0,0,1
+informal settlements,urban population,1,0,0,0,0,0,0,1
+inland flooding,flood,0,0,0,0,1,0,0,1
+inland flooding,river flooding,0,0,0,0,1,0,0,1
+insect pests,crop yield,0,0,0,0,0,1,0,1
+insufficient ventilation,thermal comfort,0,0,0,0,1,0,0,1
+intense rainfall,flood,0,0,0,0,1,0,0,1
+inundation,migration,0,1,0,0,0,0,0,1
+inundation,ocean acidification,0,1,0,0,0,0,0,1
+invasive animals,biodiversity,0,0,1,0,0,0,0,1
+invasive plants,male hatches,0,0,1,0,0,0,0,1
+invasive plants,river flow,0,0,1,0,0,0,0,1
+irrigation,crop yield,0,0,0,0,1,0,0,1
+irrigation,freshwater use,0,0,0,0,1,0,0,1
+irrigation infrastructure,resilience,0,0,1,0,0,0,0,1
+irrigation smallholder farmers,resilience,1,0,0,0,0,0,0,1
+irrigation technologies,resilience,1,0,0,0,0,0,0,1
+kelp forests,alpine biodiversity,0,0,1,0,0,0,0,1
+kelp forests,coastal habitats,0,0,1,0,0,0,0,1
+lake acidification,food production,0,0,0,1,0,0,0,1
+land degradation,food security,0,0,0,1,0,0,0,1
+land degradation,ghg emission,0,0,0,1,0,0,0,1
+land subsidence control,sea-level rise,0,1,0,0,0,0,0,1
+land use change,biodiversity,0,0,0,1,0,0,0,1
+land use change,coastal erosion,0,0,0,0,1,0,0,1
+land use change,different wind grades,0,1,0,0,0,0,0,1
+land use change,dispersal capacity groups,0,0,0,0,1,0,0,1
+land use change,dust storms,0,1,0,0,0,0,0,1
+land use change,ecosystem management,0,0,0,0,0,0,1,1
+land use change,multi-functional landscape,0,0,0,1,0,0,0,1
+land use change,range size,0,1,0,0,0,0,0,1
+land use change,reindeer herding,0,0,0,0,1,0,0,1
+land use change,soil organic carbon,0,1,0,0,0,0,0,1
+land use change,streamflow,0,1,0,0,0,0,0,1
+land use change,surface wind speed,0,1,0,0,0,0,0,1
+land use change,water quality,0,0,0,0,0,0,1,1
+land-use projections,food production,0,1,0,0,0,0,0,1
+landscape composition,heat stress,0,1,0,0,0,0,0,1
+landslides,dengue,0,0,0,1,0,0,0,1
+late retreat,extreme precipitation,0,0,0,1,0,0,0,1
+less snow,alpine biodiversity,0,0,1,0,0,0,0,1
+lightning,frequent wildfires,0,0,1,0,0,0,0,1
+literacy,indigenous languages,1,0,0,0,0,0,0,1
+literacy,poverty,1,0,0,0,0,0,0,1
+livelihood,productivity gap,1,0,0,0,0,0,0,1
+livestock production,net revenues,1,0,0,0,0,0,0,1
+long-term funding,biodiversity,0,0,0,0,0,0,1,1
+long-term warming,crop yield,0,0,0,0,0,1,0,1
+low-agency migration,migration,0,0,0,0,0,0,1,1
+mangrove,coastal erosion,0,0,0,0,0,0,1,1
+marine species,migration,0,0,0,0,1,0,0,1
+maximum temperature,flood,0,0,0,0,1,0,0,1
+mean air temperature,annual rainfall,0,0,0,1,0,0,0,1
+migration,biodiversity,0,0,0,0,0,0,1,1
+migration,food security,1,0,0,0,0,0,0,1
+migration,mental health,0,0,0,0,1,0,0,1
+migration,remittance,0,0,0,0,0,0,1,1
+migration,settlement,0,0,0,0,0,1,0,1
+migration,transactional sex,1,0,0,0,0,0,0,1
+moderate temperature increase,water resource,0,0,0,1,0,0,0,1
+morbidity high temperatures,mortality,0,0,0,0,0,1,0,1
+mortality,community composition,0,1,0,0,0,0,0,1
+mortality,respiratory infections,0,0,0,0,0,1,0,1
+mose system,flood,0,0,0,0,1,0,0,1
+mountain endemics,habitat,1,0,0,0,0,0,0,1
+native plants,flood,0,0,0,0,0,0,1,1
+new pas,biodiversity,0,0,0,0,0,0,1,1
+non-farm activities,livelihood,1,0,0,0,0,0,0,1
+non-farm activities,migration,1,0,0,0,0,0,0,1
+"non-native, species",range shifts,0,0,0,0,1,0,0,1
+nutrient enrichment,resilience,0,0,0,0,1,0,0,1
+nutritional deficiencies,food security,1,0,0,0,0,0,0,1
+ocean acidification,calcification,0,1,0,0,0,0,0,1
+ocean acidification,"growth, fitness",0,0,0,0,1,0,0,1
+ocean acidification,livelihood,0,1,0,0,0,0,0,1
+ocean acidification,marine shellfish production,0,0,0,0,1,0,0,1
+ocean acidification,photosynthetic performance,0,0,0,0,1,0,0,1
+ocean circulation,sea-level rise,0,1,0,0,0,0,0,1
+ocean temperature,fishery,0,0,0,0,0,0,1,1
+ocean warming,biodiversity,0,0,1,0,0,0,0,1
+ocean warming,coral bleaching,0,0,0,0,0,0,1,1
+ocean warming,ecosystem service values,0,0,1,0,0,0,0,1
+ocean warming,estuaries,0,0,1,0,0,0,0,1
+ocean warming,fisheries’ productivity,0,0,1,0,0,0,0,1
+ocean warming,heat stress,0,0,1,0,0,0,0,1
+ocean warming,kelp forests,0,0,1,0,0,0,0,1
+ocean warming,life-history traits,0,0,1,0,0,0,0,1
+ocean warming,long-term island persistence,0,0,0,0,0,0,1,1
+ocean warming,nutrient availability,0,0,1,0,0,0,0,1
+ocean warming,seagrass decomposition,0,0,0,0,0,0,1,1
+ocean warming,species composition,0,0,1,0,0,0,0,1
+open ocean oxygen,extreme precipitation,0,0,0,0,0,1,0,1
+ozone exposure,crop yield,0,0,0,0,0,1,0,1
+pandemics,food security,1,0,0,0,0,0,0,1
+paris agreement,poverty,1,0,0,0,0,0,0,1
+ph levels,shell integrity,0,0,1,0,0,0,0,1
+physical fitness,resilience,0,0,0,0,1,0,0,1
+planned relocation,flood preparedness,0,0,0,0,1,0,0,1
+population growth,excess deaths,0,0,1,0,0,0,0,1
+population growth,gdp,0,0,0,0,1,0,0,1
+population growth,saltwater intrusion,1,0,0,0,0,0,0,1
+population growth,sea-level rise,1,0,0,0,0,0,0,1
+population increase,water resource,0,1,0,0,0,0,0,1
+potable water,habitat,0,0,0,0,0,0,1,1
+potable water,migration,0,0,0,0,0,0,1,1
+poverty,and livelihoods,1,0,0,0,0,0,0,1
+precipitation projections,hydrological response,0,1,0,0,0,0,0,1
+precipitation projections,water resource,0,1,0,0,0,0,0,1
+profound social inequalities,landslides,0,0,0,1,0,0,0,1
+rainfed agriculture,migration,0,0,0,1,0,0,0,1
+rainy seasons,food production,0,1,0,0,0,0,0,1
+reindeer herding,land use change,0,0,0,0,1,0,0,1
+relative risks,select tourism activities,0,0,0,0,0,1,0,1
+resilience,energy mix,0,0,1,0,0,0,0,1
+resilience,prosperity,0,0,0,0,0,1,0,1
+retail,property value,0,0,1,0,0,0,0,1
+riparian buffers,water quality,0,0,0,0,0,1,0,1
+rural electrification,poverty,1,0,0,0,0,0,0,1
+rural-to-urban migration,migration,0,0,0,1,0,0,0,1
+saline habitat conditions,sea-level rise,0,0,1,0,0,0,0,1
+salt marshes,flood,0,0,0,0,1,0,0,1
+saltwater intrusion,water resource,1,0,0,0,0,0,0,1
+sanitation,water resource,1,0,0,0,0,0,0,1
+sanitation networks,resilience,1,0,0,0,0,0,0,1
+sea ice conditions,fishery,0,0,0,0,0,1,0,1
+sea wall,storm,0,1,0,0,0,0,0,1
+sea-level rise,alongshore sediment transport,0,0,0,0,0,0,1,1
+sea-level rise,area loss,0,1,0,0,0,0,0,1
+sea-level rise,atoll shoreline,0,0,0,0,0,0,1,1
+sea-level rise,biodiversity,0,0,0,1,0,0,0,1
+sea-level rise,brazilian shrimp production,0,0,0,1,0,0,0,1
+sea-level rise,build,0,0,1,0,0,0,0,1
+sea-level rise,carbon storage,0,0,0,0,0,1,0,1
+sea-level rise,coastal landfills,0,0,0,0,1,0,0,1
+sea-level rise,coastal socioecological systems,0,0,0,1,0,0,0,1
+sea-level rise,coastal squeeze,0,0,0,0,0,1,0,1
+sea-level rise,coastal systems,0,0,0,0,0,0,1,1
+sea-level rise,coastal wetland plant communities,0,1,0,0,0,0,0,1
+sea-level rise,cross-shore sediment transport,0,0,0,0,0,0,1,1
+sea-level rise,economic growth,0,1,0,0,0,0,0,1
+sea-level rise,exceedance probability,0,0,1,0,0,0,0,1
+sea-level rise,flood risk management,0,0,0,0,1,0,0,1
+sea-level rise,fluvial sediment,0,1,0,0,0,0,0,1
+sea-level rise,fresh groundwater,0,0,0,0,0,0,1,1
+sea-level rise,gdp,0,0,0,0,0,1,0,1
+sea-level rise,global gridded population,0,0,0,0,0,0,1,1
+sea-level rise,global macroeconomic impacts,0,1,0,0,0,0,0,1
+sea-level rise,gravitational changes,0,0,0,0,0,0,1,1
+sea-level rise,heat stress,0,0,0,1,0,0,0,1
+sea-level rise,human disturbances,0,0,0,0,0,0,1,1
+sea-level rise,hypertension,0,1,0,0,0,0,0,1
+sea-level rise,labour productivity,0,0,0,0,0,1,0,1
+sea-level rise,land subsidence,0,1,0,0,0,0,0,1
+sea-level rise,natural heritage sites,1,0,0,0,0,0,0,1
+sea-level rise,nesting habitat,0,0,0,0,0,0,1,1
+sea-level rise,ocean acidification,0,0,0,0,1,0,0,1
+sea-level rise,port operations,0,0,0,0,1,0,0,1
+sea-level rise,property value,0,0,1,0,0,0,0,1
+sea-level rise,reef islands,0,0,0,0,0,0,1,1
+sea-level rise,river flooding,1,0,0,0,0,0,0,1
+sea-level rise,salinity,0,0,0,0,0,0,1,1
+sea-level rise,saltwater intrusion,0,0,0,0,1,0,0,1
+sea-level rise,sea turtle,0,0,0,0,0,0,1,1
+sea-level rise,seawater intrusion,0,0,0,0,0,1,0,1
+sea-level rise,severe health effects,0,0,0,1,0,0,0,1
+sea-level rise,tides,0,0,0,0,1,0,0,1
+sea-level rise,tourism,1,0,0,0,0,0,0,1
+sea-level rise,wildfire,0,0,1,0,0,0,0,1
+sedimentation,resilience,1,0,0,0,0,0,0,1
+sedimentation,sea-level rise,1,0,0,0,0,0,0,1
+seed planting,sanitation,1,0,0,0,0,0,0,1
+sendai framework,poverty,1,0,0,0,0,0,0,1
+sewer,flood,0,0,0,0,1,0,0,1
+small-scale irrigation,food security,1,0,0,0,0,0,0,1
+smart water management,water resource,0,0,0,1,0,0,0,1
+snow,water quality,0,0,0,0,0,1,0,1
+snow,water resource,0,1,0,0,0,0,0,1
+social protection,food security,1,0,0,0,0,0,0,1
+social protection,public works,1,0,0,0,0,0,0,1
+social protection,resilience,1,0,0,0,0,0,0,1
+soil erosion,carbon storage,0,0,0,0,0,1,0,1
+soil respiration,nutrient availability,0,0,1,0,0,0,0,1
+soil warming and nitrogen addition,soil respiration,0,0,1,0,0,0,0,1
+species composition,biodiversity,0,0,0,0,1,0,0,1
+stagnant economies,migration,1,0,0,0,0,0,0,1
+stepping stones,migration,0,0,0,0,0,0,1,1
+storm,attributable risk,0,0,0,0,0,1,0,1
+storm,coast lows,0,0,1,0,0,0,0,1
+storm,crop destruction,0,1,0,0,0,0,0,1
+storm,differential chlorophyll,0,1,0,0,0,0,0,1
+storm,drought,0,1,0,0,0,0,0,1
+storm,economic activity,0,1,0,0,0,0,0,1
+storm,forest preservation,0,0,0,0,0,1,0,1
+storm,infectious diarrhea,0,1,0,0,0,0,0,1
+storm,mental health,0,1,0,0,0,0,0,1
+storm,mortality,0,0,1,0,0,0,0,1
+storm,net economic losses,0,0,0,0,0,1,0,1
+storm,power outages,0,1,0,0,0,0,0,1
+storm,saltwater intrusion,0,0,0,1,0,0,0,1
+storm,sea-level rise,0,0,0,0,0,1,0,1
+storm,urban tourist,0,0,0,1,0,0,0,1
+storm,urbanised coastline,0,0,0,1,0,0,0,1
+storm,wildfire,0,0,0,0,0,1,0,1
+stratospheric ozone depletion,extreme precipitation,0,0,0,1,0,0,0,1
+swamp coolers,landslides,0,0,0,1,0,0,0,1
+temperature increases,sea-level rise,0,1,0,0,0,0,0,1
+terrestrial biodiversity,water security,0,0,0,0,0,0,1,1
+thaw,crop yield,0,0,0,0,1,0,0,1
+to aridification,water resource,0,0,0,0,0,1,0,1
+tourism,fishery,0,0,0,0,0,1,0,1
+tourism,national park management,1,0,0,0,0,0,0,1
+tourism,relative risks,0,0,0,0,0,1,0,1
+tourism,river flow,1,0,0,0,0,0,0,1
+tourism markets,livelihood,0,0,0,0,0,0,1,1
+transnational investments,water resource,1,0,0,0,0,0,0,1
+transplanting date,rice production,0,1,0,0,0,0,0,1
+trypanosomiasis,food security,1,0,0,0,0,0,0,1
+underground water pumping,water resource,0,1,0,0,0,0,0,1
+urban flooding,coastal ecosystems,0,0,0,0,0,1,0,1
+urban heat island,heat stress,1,0,0,0,0,0,0,1
+urban heat island effects,heat stress,1,0,0,0,0,0,0,1
+urban informal settlements,heat stress,1,0,0,0,0,0,0,1
+urbanization,climatic suitability,0,0,0,0,1,0,0,1
+vegetation cover,biodiversity,1,0,0,0,0,0,0,1
+virulence,community composition,0,1,0,0,0,0,0,1
+waimakariri irrigation scheme,resilience,0,0,1,0,0,0,0,1
+wastewater urban water,water resource,0,0,0,0,1,0,0,1
+water abstraction,habitat,0,0,0,0,1,0,0,1
+water governance,drier conditions,0,0,0,1,0,0,0,1
+water governance,habitat,0,0,0,1,0,0,0,1
+water reservoirs,informal settlements,1,0,0,0,0,0,0,1
+water resource,disease transmission,1,0,0,0,0,0,0,1
+water resource,disposal infrastructure,0,1,0,0,0,0,0,1
+water resource,farmer mental health,0,0,1,0,0,0,0,1
+water resource,food security,0,0,0,1,0,0,0,1
+water resource,hygiene practices,1,0,0,0,0,0,0,1
+water resource,inland flooding,0,0,0,0,1,0,0,1
+water resource,labour productivity,0,0,0,0,1,0,0,1
+water resource,sanitation,1,0,0,0,0,0,0,1
+water resource,transboundary aquifers,0,1,0,0,0,0,0,1
+water resource,tree mortality,0,0,0,1,0,0,0,1
+water resource,vulnerable residents,1,0,0,0,0,0,0,1
+water resource,water exploitation,0,0,0,0,1,0,0,1
+water resource,water resource,0,0,0,1,0,0,0,1
+water resource,water use efficiency,0,0,0,1,0,0,0,1
+water reuse,drought,0,0,0,0,1,0,0,1
+water security,biodiversity,0,0,0,0,0,0,1,1
+watershed management,coastal erosion,0,0,0,0,0,0,1,1
+wave climate,flood,0,0,0,0,0,0,1,1
+weather anomalies,migration,1,0,0,0,0,0,0,1
+wild foods,food crops,1,0,0,0,0,0,0,1
+wildfire,carbon sink,0,0,1,0,0,0,0,1
+wildfire,ecosystem transformation,0,0,0,0,0,1,0,1
+wildfire,migration,0,0,0,1,0,0,0,1
+wildfire,native forests,0,0,0,1,0,0,0,1
+wildfire,new vegetation types,0,0,0,0,0,1,0,1
+wildfire,property losses,0,0,1,0,0,0,0,1
+wildfire,recreation,0,0,0,0,0,1,0,1
+wildfire,resilience,0,0,1,0,0,0,0,1
+wildfire,supply chains,0,0,1,0,0,0,0,1
+wildfire,synchronous fire danger,0,0,0,0,0,1,0,1
+wildfire,timber production,0,0,0,0,0,1,0,1
+wildfire,vegetation changes,0,0,1,0,0,0,0,1
+wildfire,water resource,0,0,0,0,0,1,0,1
+wildfire,wildland fires,0,0,0,0,0,1,0,1
+wind storm,heat stress,1,0,0,0,0,0,0,1
+winter chill,supply chains,0,0,1,0,0,0,0,1
+woody- plant encroachment,livestock production,1,0,0,0,0,0,0,1
+works programmes,resilience,1,0,0,0,0,0,0,1
+works programmes,social protection,1,0,0,0,0,0,0,1

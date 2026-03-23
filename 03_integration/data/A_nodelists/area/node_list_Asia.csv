@@ -1,0 +1,88 @@
+node_id,canonical_text,aliases,freq,degree_in,degree_out,node_category,label_confidence
+n_000000,underground water pumping,underground water pumping,2,0,0,adaptation,0.66
+n_000001,water resource,water resource,20,0,0,adaptation,0.52
+n_000002,coastal habitats,coastal habitats,4,0,0,loss,0.6
+n_000003,sea-level rise,sea-level rise,30,0,0,damage,0.6
+n_000004,ocean acidification,ocean acidification,6,0,0,damage,0.62
+n_000005,livelihood,livelihood,4,0,0,loss,0.7
+n_000006,higher temperature,higher temperature,26,0,0,other,0.7
+n_000007,rice production,rice production,4,0,0,loss,0.7
+n_000008,diarrhoeal diseases,diarrhoeal diseases,2,0,0,loss,0.74
+n_000009,emission scenarios,emission scenarios,2,0,0,adaptation,0.05
+n_000010,heat stress,heat stress,22,0,0,loss,0.7
+n_000011,land use change,land use change,12,0,0,adaptation,0.55
+n_000012,dust storms,dust storms,6,0,0,damage,0.55
+n_000013,ocean circulation,ocean circulation,2,0,0,adaptation,0.25
+n_000014,coastal hazards,coastal hazards,4,0,0,damage,0.6
+n_000015,employment,employment,2,0,0,loss,0.55
+n_000016,migration,migration,10,0,0,adaptation,0.7
+n_000017,drought,drought,16,0,0,damage,0.55
+n_000018,open-desert land,open-desert land,2,0,0,damage,0.34
+n_000019,tree mortality,tree mortality,2,0,0,loss,0.86
+n_000020,fire season,fire season,2,0,0,damage,0.55
+n_000021,range size,range size,2,0,0,loss,0.7
+n_000022,coastal ecosystems,coastal ecosystems,2,0,0,loss,0.6
+n_000023,mortality,mortality,8,0,0,loss,0.99
+n_000024,community composition,community composition,4,0,0,adaptation,0.32
+n_000025,virulence,virulence,2,0,0,damage,0.24
+n_000026,fluvial sediment,fluvial sediment,2,0,0,adaptation,0.05
+n_000027,inundation,inundation,4,0,0,damage,0.7
+n_000028,storm,storm,18,0,0,damage,0.38
+n_000029,irrigation,irrigation,2,0,0,adaptation,0.86
+n_000030,population increase,population increase,2,0,0,adaptation,0.12
+n_000031,snow,snow,2,0,0,damage,0.25
+n_000032,streamflow,streamflow,2,0,0,adaptation,0.52
+n_000033,hydrological regime,hydrological regime,2,0,0,adaptation,0.42
+n_000034,heavy metals,heavy metals,2,0,0,damage,0.24
+n_000035,precipitation projections,precipitation projections,4,0,0,adaptation,0.55
+n_000036,hydrological response,hydrological response,2,0,0,adaptation,0.32
+n_000037,transboundary aquifers,transboundary aquifers,2,0,0,adaptation,0.34
+n_000038,land-use projections,land-use projections,2,0,0,adaptation,0.58
+n_000039,food production,food production,10,0,0,loss,0.62
+n_000040,crop yield,crop yield,4,0,0,loss,0.78
+n_000041,crop diseases,crop diseases,4,0,0,damage,0.55
+n_000042,fisheries,fisheries,4,0,0,loss,0.6
+n_000043,carbon fertilisation,carbon fertilisation,2,0,0,adaptation,0.32
+n_000044,area loss,area loss,2,0,0,loss,0.7
+n_000045,cropping areas,cropping areas,2,0,0,adaptation,0.34
+n_000046,farmers’ income,farmers’ income,4,0,0,loss,0.86
+n_000047,drought risk,drought risk,2,0,0,damage,0.6
+n_000048,rainy seasons,rainy seasons,2,0,0,adaptation,0.25
+n_000049,urban heat island,urban heat island,2,0,0,adaptation,0.55
+n_000050,urban extent,urban extent,2,0,0,adaptation,0.32
+n_000051,land subsidence,land subsidence,4,0,0,damage,0.66
+n_000052,excessive groundwater extraction,excessive groundwater extraction,2,0,0,adaptation,0.55
+n_000053,economic growth,economic growth,2,0,0,adaptation,0.35
+n_000054,sea wall,sea wall,2,0,0,adaptation,0.83
+n_000055,power outages,power outages,2,0,0,damage,0.7
+n_000056,disposal infrastructure,disposal infrastructure,2,0,0,adaptation,0.55
+n_000057,land subsidence control,land subsidence control,2,0,0,adaptation,0.72
+n_000058,crop destruction,crop destruction,2,0,0,damage,0.7
+n_000059,hypertension,hypertension,2,0,0,loss,0.7
+n_000060,mental health,mental health,4,0,0,loss,0.7
+n_000061,allergic rhinosinusitis,allergic rhinosinusitis,2,0,0,loss,0.55
+n_000062,diarrhoea,diarrhoea,2,0,0,loss,0.86
+n_000063,cold season,cold season,2,0,0,adaptation,0.02
+n_000064,atmospheric stagnations,atmospheric stagnations,2,0,0,damage,0.34
+n_000065,green infrastructure,green infrastructure,2,0,0,adaptation,0.7
+n_000066,coastal flooding,coastal flooding,2,0,0,damage,0.7
+n_000067,energy consumption,energy consumption,2,0,0,adaptation,0.35
+n_000068,heat island effects,heat island effects,2,0,0,damage,0.6
+n_000069,marine ecosystem production,marine ecosystem production,2,0,0,other,0.66
+n_000070,differential chlorophyll,differential chlorophyll,2,0,0,other,0.72
+n_000071,infectious diarrhea,infectious diarrhea,2,0,0,loss,0.66
+n_000072,economic activity,economic activity,2,0,0,loss,0.55
+n_000073,landscape composition,landscape composition,2,0,0,adaptation,0.32
+n_000074,transplanting date,transplanting date,2,0,0,adaptation,0.72
+n_000075,temperature increases,temperature increases,2,0,0,adaptation,0.35
+n_000076,air pollution,air pollution,6,0,0,other,0.7
+n_000077,asthma exacerbation,asthma exacerbation,2,0,0,loss,0.74
+n_000078,labor productivity,labor productivity,2,0,0,loss,0.74
+n_000079,global macroeconomic impacts,global macroeconomic impacts,2,0,0,loss,0.62
+n_000080,soil organic carbon,soil organic carbon,2,0,0,adaptation,0.58
+n_000081,coastal wetland plant communities,coastal wetland plant communities,2,0,0,adaptation,0.34
+n_000082,surface wind speed,surface wind speed,2,0,0,adaptation,0.05
+n_000083,children’s primary care visits,children’s primary care visits,2,0,0,other,0.72
+n_000084,different wind grades,different wind grades,2,0,0,adaptation,0.08
+n_000085,calcification,calcification,2,0,0,other,0.7
+n_000086,crop insurance,crop insurance,2,0,0,adaptation,0.7

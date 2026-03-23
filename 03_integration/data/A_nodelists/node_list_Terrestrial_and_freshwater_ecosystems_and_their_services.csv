@@ -1,0 +1,173 @@
+node_id,canonical_text,aliases,freq,degree_in,degree_out,node_category,label_confidence
+n_000000,forest insect pests,forest insect pests,4,0,0,damage,0.52
+n_000001,mortality,mortality,12,0,0,loss,0.99
+n_000002,wildfire,wildfire,54,0,0,damage,0.7
+n_000003,tree mortality,tree mortality,24,0,0,loss,0.84
+n_000004,drought,drought,52,0,0,damage,0.7
+n_000005,fire seasons,fire seasons,2,0,0,other,0.7
+n_000006,deforestation,deforestation,28,0,0,loss,0.7
+n_000007,inter-decadal cycles,inter-decadal cycles,4,0,0,adaptation,0.0
+n_000008,higher temperature,higher temperature,52,0,0,other,0.7
+n_000009,biome shifts,biome shifts,10,0,0,loss,0.66
+n_000010,water resource,water resource,16,0,0,adaptation,0.52
+n_000011,habitat,habitat,10,0,0,loss,0.7
+n_000012,extinction,extinction,18,0,0,loss,0.99
+n_000013,heat stress,heat stress,24,0,0,loss,0.7
+n_000014,aridity,aridity,8,0,0,adaptation,0.52
+n_000015,evaporation,evaporation,4,0,0,adaptation,0.25
+n_000016,perennial rivers,perennial rivers,2,0,0,adaptation,0.05
+n_000017,intermittent rivers,intermittent rivers,2,0,0,adaptation,0.13
+n_000018,extreme precipitation,extreme precipitation,44,0,0,damage,0.6
+n_000019,water extent,water extent,2,0,0,adaptation,0.35
+n_000020,evapotranspiration,evapotranspiration,6,0,0,adaptation,0.2
+n_000021,river habitat diversity,river habitat diversity,2,0,0,adaptation,0.34
+n_000022,ocean warming,ocean warming,6,0,0,damage,0.6
+n_000023,thermal regime,thermal regime,2,0,0,adaptation,0.32
+n_000024,drought extremes,drought extremes,2,0,0,damage,0.6
+n_000025,biodiversity,biodiversity,30,0,0,loss,0.93
+n_000026,temperature threshold,temperature threshold,2,0,0,adaptation,0.52
+n_000027,freshwater population extinctions,freshwater population extinctions,2,0,0,loss,0.93
+n_000028,lake warming,lake warming,2,0,0,damage,0.55
+n_000029,spring leaf-out,spring leaf-out,2,0,0,adaptation,0.32
+n_000030,greater soil moisture deficit,greater soil moisture deficit,2,0,0,damage,0.62
+n_000031,downslope range shifts,downslope range shifts,2,0,0,adaptation,0.66
+n_000032,population dynamics,population dynamics,2,0,0,adaptation,0.35
+n_000033,food availability,food availability,2,0,0,loss,0.7
+n_000034,humidity,humidity,4,0,0,adaptation,0.24
+n_000035,disease transmission,disease transmission,2,0,0,loss,0.66
+n_000036,poor body condition,poor body condition,2,0,0,loss,0.6
+n_000037,disease incidence,disease incidence,4,0,0,loss,0.74
+n_000038,vector development,vector development,2,0,0,adaptation,0.32
+n_000039,atmospheric co,atmospheric co,10,0,0,adaptation,0.13
+n_000040,shrub growth,shrub growth,2,0,0,adaptation,0.32
+n_000041,fire activity,fire activity,2,0,0,damage,0.55
+n_000042,high-canopy foliage dieback,high-canopy foliage dieback,2,0,0,loss,0.74
+n_000043,fire ignition,fire ignition,2,0,0,damage,0.55
+n_000044,land use change,land use change,12,0,0,adaptation,0.55
+n_000045,woody-cover encroachment,woody-cover encroachment,2,0,0,adaptation,0.42
+n_000046,water-use efficiency,water-use efficiency,2,0,0,adaptation,0.74
+n_000047,canopy cover,canopy cover,2,0,0,adaptation,0.55
+n_000048,surface temperature,surface temperature,4,0,0,adaptation,0.02
+n_000049,livestock grazing,livestock grazing,4,0,0,adaptation,0.32
+n_000050,composition changes,composition changes,2,0,0,adaptation,0.32
+n_000051,soil temperature regime,soil temperature regime,2,0,0,adaptation,0.22
+n_000052,thawing-permafrost peatlands,thawing-permafrost peatlands,2,0,0,damage,0.32
+n_000053,carbon dioxide,carbon dioxide,2,0,0,adaptation,0.02
+n_000054,ecosystem integrity,ecosystem integrity,4,0,0,loss,0.66
+n_000055,vegetation changes,vegetation changes,12,0,0,adaptation,0.55
+n_000056,timber cutting,timber cutting,2,0,0,adaptation,0.32
+n_000057,air pollution,air pollution,6,0,0,damage,0.55
+n_000058,food web interactions,food web interactions,2,0,0,adaptation,0.32
+n_000059,insect pests,insect pests,2,0,0,damage,0.52
+n_000060,range boundary,range boundary,2,0,0,other,0.7
+n_000061,water temperature,water temperature,2,0,0,adaptation,0.32
+n_000062,gsat increase,gsat increase,2,0,0,adaptation,0.25
+n_000063,short-term rapid warming,short-term rapid warming,2,0,0,other,0.86
+n_000064,soil stability,soil stability,2,0,0,adaptation,0.52
+n_000065,extensive tree-planting,extensive tree-planting,4,0,0,adaptation,0.83
+n_000066,carbon losses,carbon losses,8,0,0,loss,0.7
+n_000067,forest restoration,forest restoration,4,0,0,adaptation,0.74
+n_000068,peatland area,peatland area,2,0,0,adaptation,0.34
+n_000069,temperature increases,temperature increases,8,0,0,adaptation,0.32
+n_000070,ignition sources,ignition sources,2,0,0,adaptation,0.25
+n_000071,precipitation patterns,precipitation patterns,2,0,0,adaptation,0.3
+n_000072,canopy structure,canopy structure,2,0,0,adaptation,0.34
+n_000073,plant functional types,plant functional types,2,0,0,adaptation,0.32
+n_000074,range contractions,range contractions,2,0,0,loss,0.74
+n_000075,protected areas,protected areas,2,0,0,adaptation,0.6
+n_000076,national parks,national parks,2,0,0,adaptation,0.32
+n_000077,carbon storage,carbon storage,12,0,0,adaptation,0.52
+n_000078,potential refugia,potential refugia,4,0,0,adaptation,0.62
+n_000079,global population exposure,global population exposure,2,0,0,damage,0.6
+n_000080,extensive forest dieback,extensive forest dieback,4,0,0,loss,0.84
+n_000081,severe fire,severe fire,2,0,0,damage,0.6
+n_000082,high-emission scenario,high-emission scenario,2,0,0,adaptation,0.13
+n_000083,lower emissions,lower emissions,2,0,0,adaptation,0.12
+n_000084,bark beetles,bark beetles,2,0,0,damage,0.55
+n_000085,plant moisture,plant moisture,2,0,0,adaptation,0.52
+n_000086,timber productivity,timber productivity,2,0,0,loss,0.66
+n_000087,terrestrial-ecosystem carbon stocks,terrestrial-ecosystem carbon stocks,2,0,0,adaptation,0.32
+n_000088,global land carbon sink,global land carbon sink,2,0,0,adaptation,0.22
+n_000089,lateral carbon,lateral carbon,2,0,0,other,0.7
+n_000090,coastal erosion,coastal erosion,6,0,0,damage,0.7
+n_000091,total permafrost area extent,total permafrost area extent,2,0,0,loss,0.74
+n_000092,carbon cycling,carbon cycling,2,0,0,adaptation,0.02
+n_000093,land cover changes,land cover changes,2,0,0,adaptation,0.42
+n_000094,ozone,ozone,2,0,0,adaptation,0.02
+n_000095,reduced production,reduced production,2,0,0,loss,0.7
+n_000096,carbon emissions,carbon emissions,6,0,0,adaptation,0.02
+n_000097,snow albedo,snow albedo,4,0,0,adaptation,0.25
+n_000098,water retention time,water retention time,2,0,0,adaptation,0.55
+n_000099,water quality,water quality,10,0,0,adaptation,0.52
+n_000100,land erosion,land erosion,2,0,0,damage,0.7
+n_000101,post-fire erosion,post-fire erosion,2,0,0,damage,0.7
+n_000102,rubber plantations,rubber plantations,2,0,0,adaptation,0.32
+n_000103,sediment load,sediment load,2,0,0,adaptation,0.34
+n_000104,tipping points,tipping points,2,0,0,loss,0.6
+n_000105,fiber,fiber,2,0,0,adaptation,0.24
+n_000106,fire management,fire management,2,0,0,adaptation,0.7
+n_000107,fire weather,fire weather,2,0,0,other,0.7
+n_000108,ecosystem carbon loss,ecosystem carbon loss,4,0,0,loss,0.86
+n_000109,agricultural expansion losses,agricultural expansion losses,2,0,0,loss,0.72
+n_000110,evaporative cooling,evaporative cooling,2,0,0,adaptation,0.55
+n_000111,herbivorous species,herbivorous species,2,0,0,loss,0.55
+n_000112,infrastructure damage,infrastructure damage,2,0,0,damage,0.98
+n_000113,green spaces,green spaces,4,0,0,adaptation,0.6
+n_000114,seasonal range suitability,seasonal range suitability,2,0,0,adaptation,0.55
+n_000115,anthropogenic disturbance,anthropogenic disturbance,2,0,0,adaptation,0.13
+n_000116,cholera dengue,cholera dengue,2,0,0,damage,0.52
+n_000117,malaria control,malaria control,2,0,0,adaptation,0.86
+n_000118,storm,storm,2,0,0,damage,0.38
+n_000119,cholera,cholera,2,0,0,loss,0.55
+n_000120,non-cholera diarrhoea,non-cholera diarrhoea,2,0,0,loss,0.62
+n_000121,sporadic outbreaks,sporadic outbreaks,2,0,0,damage,0.52
+n_000122,focal outbreaks,focal outbreaks,2,0,0,damage,0.32
+n_000123,disease geography,disease geography,2,0,0,other,0.66
+n_000124,fresh groundwater,fresh groundwater,2,0,0,adaptation,0.52
+n_000125,reforestation,reforestation,2,0,0,adaptation,0.86
+n_000126,insect/pathogen outbreaks,insect/pathogen outbreaks,2,0,0,damage,0.55
+n_000127,urban forests,urban forests,2,0,0,adaptation,0.6
+n_000128,selective logging,selective logging,2,0,0,adaptation,0.32
+n_000129,palm oil,palm oil,2,0,0,adaptation,0.05
+n_000130,industrial sewage,industrial sewage,2,0,0,damage,0.24
+n_000131,planting trees,planting trees,12,0,0,adaptation,0.86
+n_000132,water temperatures,water temperatures,2,0,0,other,0.7
+n_000133,transpiration,transpiration,2,0,0,adaptation,0.55
+n_000134,afforestation strategies,afforestation strategies,2,0,0,adaptation,0.86
+n_000135,stream flow,stream flow,2,0,0,other,0.7
+n_000136,carbon gains,carbon gains,2,0,0,adaptation,0.32
+n_000137,natural tree cover,natural tree cover,2,0,0,adaptation,0.42
+n_000138,widespread ecosystem loss,widespread ecosystem loss,2,0,0,loss,0.95
+n_000139,tree planting,tree planting,2,0,0,adaptation,0.7
+n_000140,peoples’ livelihoods,peoples’ livelihoods,2,0,0,loss,0.86
+n_000141,displace people,displace people,2,0,0,damage,0.66
+n_000142,large burns,large burns,2,0,0,damage,0.55
+n_000143,tree cover,tree cover,2,0,0,adaptation,0.52
+n_000144,evolutionary rescue,evolutionary rescue,2,0,0,adaptation,0.72
+n_000145,timber volumes,timber volumes,2,0,0,loss,0.6
+n_000146,tree growth,tree growth,2,0,0,adaptation,0.52
+n_000147,soil nutrients,soil nutrients,2,0,0,adaptation,0.52
+n_000148,hemorrhagic disease,hemorrhagic disease,2,0,0,loss,0.55
+n_000149,forest fires,forest fires,2,0,0,damage,0.7
+n_000150,water yield,water yield,4,0,0,adaptation,0.52
+n_000151,megafires,megafires,2,0,0,damage,0.66
+n_000152,forest disturbance,forest disturbance,4,0,0,damage,0.62
+n_000153,landscape temperature,landscape temperature,2,0,0,adaptation,0.32
+n_000154,plant productivity,plant productivity,2,0,0,loss,0.62
+n_000155,flood management,flood management,2,0,0,adaptation,0.86
+n_000156,stream temperatures,stream temperatures,2,0,0,other,0.7
+n_000157,human population density,human population density,2,0,0,adaptation,0.32
+n_000158,forest insects,forest insects,2,0,0,damage,0.42
+n_000159,land cover,land cover,6,0,0,adaptation,0.52
+n_000160,boreal streams,boreal streams,2,0,0,adaptation,0.13
+n_000161,carbon dioxide dynamics,carbon dioxide dynamics,2,0,0,adaptation,0.05
+n_000162,respiratory health,respiratory health,2,0,0,loss,0.74
+n_000163,human-induced water stress,human-induced water stress,2,0,0,loss,0.62
+n_000164,rainforest soil biogeochemistry,rainforest soil biogeochemistry,2,0,0,adaptation,0.05
+n_000165,dry season river runoff,dry season river runoff,2,0,0,other,0.86
+n_000166,amphibian fungal panzootic,amphibian fungal panzootic,2,0,0,loss,0.6
+n_000167,unaccounted carbon losses,unaccounted carbon losses,2,0,0,loss,0.72
+n_000168,coastal hazards,coastal hazards,2,0,0,damage,0.6
+n_000169,forest management systems,forest management systems,2,0,0,adaptation,0.62
+n_000170,summer fires,summer fires,2,0,0,damage,0.62
+n_000171,emission-reduction schemes,emission-reduction schemes,2,0,0,adaptation,0.2

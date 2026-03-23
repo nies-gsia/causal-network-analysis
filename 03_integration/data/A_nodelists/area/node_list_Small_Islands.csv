@@ -1,0 +1,61 @@
+node_id,canonical_text,aliases,freq,degree_in,degree_out,node_category,label_confidence
+n_000000,sea-level rise,sea-level rise,32,0,0,damage,0.6
+n_000001,fresh groundwater,fresh groundwater,2,0,0,adaptation,0.52
+n_000002,coastal flooding,coastal flooding,4,0,0,damage,0.7
+n_000003,wave climate,wave climate,2,0,0,adaptation,0.32
+n_000004,flood,flood,12,0,0,damage,0.7
+n_000005,potable water,potable water,4,0,0,adaptation,0.55
+n_000006,migration,migration,12,0,0,adaptation,0.7
+n_000007,extreme sea level,extreme sea level,4,0,0,damage,0.62
+n_000008,coastal area habitability,coastal area habitability,2,0,0,loss,0.66
+n_000009,global gridded population,global gridded population,2,0,0,adaptation,0.2
+n_000010,coastal erosion,coastal erosion,12,0,0,damage,0.7
+n_000011,human disturbances,human disturbances,2,0,0,adaptation,0.32
+n_000012,etc waves,etc waves,2,0,0,adaptation,0.02
+n_000013,reef islands,reef islands,2,0,0,loss,0.55
+n_000014,ocean warming,ocean warming,6,0,0,damage,0.6
+n_000015,coral bleaching,coral bleaching,4,0,0,loss,0.8
+n_000016,mangrove,mangrove,2,0,0,adaptation,0.55
+n_000017,artificial fertilizers,artificial fertilizers,2,0,0,adaptation,0.32
+n_000018,water quality,water quality,4,0,0,adaptation,0.52
+n_000019,salinity,salinity,2,0,0,damage,0.55
+n_000020,biodiversity,biodiversity,10,0,0,loss,0.93
+n_000021,extreme precipitation,extreme precipitation,6,0,0,damage,0.6
+n_000022,annual flood events,annual flood events,2,0,0,damage,0.6
+n_000023,fisheries,fisheries,14,0,0,loss,0.6
+n_000024,maximum catch potential,maximum catch potential,2,0,0,loss,0.66
+n_000025,gravitational changes,gravitational changes,2,0,0,adaptation,0.0
+n_000026,habitat,habitat,4,0,0,loss,0.7
+n_000027,water security,water security,8,0,0,adaptation,0.66
+n_000028,crop pests,crop pests,2,0,0,damage,0.55
+n_000029,food security,food security,4,0,0,adaptation,0.52
+n_000030,long-term island persistence,long-term island persistence,2,0,0,adaptation,0.55
+n_000031,cultural resources,cultural resources,2,0,0,loss,0.66
+n_000032,terrestrial biodiversity,terrestrial biodiversity,6,0,0,loss,0.8
+n_000033,remittance,remittance,2,0,0,adaptation,0.32
+n_000034,low-agency migration,low-agency migration,2,0,0,adaptation,0.66
+n_000035,tourism markets,tourism markets,2,0,0,adaptation,0.34
+n_000036,livelihood,livelihood,4,0,0,loss,0.7
+n_000037,native plants,native plants,2,0,0,adaptation,0.32
+n_000038,fishing grounds,fishing grounds,2,0,0,loss,0.6
+n_000039,aquaculture,aquaculture,4,0,0,adaptation,0.6
+n_000040,marine ecosystem health,marine ecosystem health,2,0,0,loss,0.66
+n_000041,land use change,land use change,6,0,0,adaptation,0.55
+n_000042,deforestation,deforestation,2,0,0,loss,0.7
+n_000043,long-term funding,long-term funding,2,0,0,adaptation,0.32
+n_000044,ecosystem management,ecosystem management,2,0,0,adaptation,0.62
+n_000045,elevation/climatic gradients,elevation/climatic gradients,2,0,0,adaptation,0.2
+n_000046,new pas,new pas,2,0,0,adaptation,0.02
+n_000047,stepping stones,stepping stones,2,0,0,adaptation,0.32
+n_000048,coastal systems,coastal systems,2,0,0,adaptation,0.34
+n_000049,transboundary service benefits,transboundary service benefits,2,0,0,adaptation,0.34
+n_000050,economic activities,economic activities,2,0,0,adaptation,0.35
+n_000051,extreme ocean waves,extreme ocean waves,2,0,0,damage,0.58
+n_000052,watershed management,watershed management,2,0,0,adaptation,0.86
+n_000053,ocean temperature,ocean temperature,2,0,0,adaptation,0.25
+n_000054,cross-shore sediment transport,cross-shore sediment transport,2,0,0,adaptation,0.38
+n_000055,nesting habitat,nesting habitat,2,0,0,loss,0.6
+n_000056,alongshore sediment transport,alongshore sediment transport,2,0,0,adaptation,0.34
+n_000057,seagrass decomposition,seagrass decomposition,2,0,0,other,0.86
+n_000058,atoll shoreline,atoll shoreline,2,0,0,damage,0.42
+n_000059,sea turtle,sea turtle,2,0,0,loss,0.55

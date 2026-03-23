@@ -1,0 +1,91 @@
+node_id,canonical_text,aliases,freq,degree_in,degree_out,node_category,label_confidence
+n_000000,sea-level rise,sea-level rise,22,0,0,damage,0.6
+n_000001,coastal flooding,coastal flooding,2,0,0,damage,0.74
+n_000002,ocean warming,ocean warming,18,0,0,damage,0.6
+n_000003,ecosystem service values,ecosystem service values,2,0,0,loss,0.74
+n_000004,less snow,less snow,2,0,0,loss,0.7
+n_000005,alpine biodiversity,alpine biodiversity,6,0,0,loss,0.66
+n_000006,kelp forests,kelp forests,6,0,0,adaptation,0.32
+n_000007,flood,flood,8,0,0,damage,0.7
+n_000008,emission pathway,emission pathway,2,0,0,adaptation,0.05
+n_000009,excess deaths,excess deaths,8,0,0,loss,0.93
+n_000010,wildfire,wildfire,14,0,0,damage,0.7
+n_000011,supply chains,supply chains,4,0,0,adaptation,0.34
+n_000012,drought,drought,26,0,0,damage,0.55
+n_000013,higher evaporation rates,higher evaporation rates,2,0,0,other,0.7
+n_000014,fire weather,fire weather,6,0,0,damage,0.55
+n_000015,exceedance probability,exceedance probability,2,0,0,adaptation,0.34
+n_000016,storm,storm,4,0,0,damage,0.38
+n_000017,coast lows,coast lows,2,0,0,damage,0.32
+n_000018,soil respiration,soil respiration,4,0,0,other,0.7
+n_000019,nutrient availability,nutrient availability,6,0,0,adaptation,0.55
+n_000020,saline habitat conditions,saline habitat conditions,2,0,0,damage,0.58
+n_000021,extinction,extinction,8,0,0,loss,0.99
+n_000022,vegetation changes,vegetation changes,2,0,0,adaptation,0.55
+n_000023,river flow,river flow,4,0,0,adaptation,0.52
+n_000024,extreme precipitation,extreme precipitation,20,0,0,damage,0.52
+n_000025,anoxic conditions,anoxic conditions,2,0,0,damage,0.6
+n_000026,mortality,mortality,8,0,0,loss,0.99
+n_000027,carbon storage,carbon storage,2,0,0,adaptation,0.52
+n_000028,fire intensity,fire intensity,2,0,0,damage,0.62
+n_000029,algal blooms,algal blooms,2,0,0,damage,0.6
+n_000030,invasive plants,invasive plants,4,0,0,damage,0.6
+n_000031,male hatches,male hatches,2,0,0,adaptation,0.06
+n_000032,population-wide reproductive failure,population-wide reproductive failure,2,0,0,loss,0.86
+n_000033,eucalyptus forests,eucalyptus forests,2,0,0,adaptation,0.32
+n_000034,lightning,lightning,4,0,0,damage,0.24
+n_000035,property losses,property losses,2,0,0,loss,0.7
+n_000036,biodiversity,biodiversity,6,0,0,loss,0.95
+n_000037,heat stress,heat stress,30,0,0,loss,0.7
+n_000038,ecological functions,ecological functions,2,0,0,loss,0.66
+n_000039,fisheries’ productivity,fisheries’ productivity,2,0,0,loss,0.74
+n_000040,ph levels,ph levels,6,0,0,other,0.7
+n_000041,life-history traits,life-history traits,2,0,0,adaptation,0.32
+n_000042,species composition,species composition,2,0,0,loss,0.7
+n_000043,fire patterns,fire patterns,2,0,0,other,0.7
+n_000044,water resource,water resource,8,0,0,adaptation,0.52
+n_000045,agricultural output losses,agricultural output losses,2,0,0,loss,0.9
+n_000046,winter chill,winter chill,2,0,0,adaptation,0.32
+n_000047,profit,profit,2,0,0,loss,0.7
+n_000048,livelihood,livelihood,2,0,0,loss,0.7
+n_000049,coastal erosion,coastal erosion,4,0,0,damage,0.7
+n_000050,removal strategies,removal strategies,2,0,0,adaptation,0.32
+n_000051,irrigation infrastructure,irrigation infrastructure,2,0,0,adaptation,0.72
+n_000052,resilience,resilience,8,0,0,adaptation,0.7
+n_000053,carbon sink,carbon sink,2,0,0,adaptation,0.35
+n_000054,vegetation health,vegetation health,2,0,0,adaptation,0.55
+n_000055,coastal inundation,coastal inundation,4,0,0,damage,0.74
+n_000056,property damage,property damage,4,0,0,damage,0.99
+n_000057,property value,property value,4,0,0,damage,0.7
+n_000058,air conditioning,air conditioning,6,0,0,adaptation,0.7
+n_000059,extreme wind,extreme wind,2,0,0,damage,0.6
+n_000060,paediatric hospital admissions,paediatric hospital admissions,2,0,0,loss,0.74
+n_000061,population growth,population growth,2,0,0,adaptation,0.22
+n_000062,indigenous knowledge,indigenous knowledge,2,0,0,adaptation,0.62
+n_000063,energy mix,energy mix,2,0,0,adaptation,0.32
+n_000064,australian current,australian current,2,0,0,adaptation,0.02
+n_000065,coastal habitats,coastal habitats,4,0,0,loss,0.66
+n_000066,estuaries,estuaries,2,0,0,adaptation,0.02
+n_000067,cool-season rainfall,cool-season rainfall,2,0,0,adaptation,0.32
+n_000068,fire impacts,fire impacts,2,0,0,damage,0.7
+n_000069,infrastructure damage,infrastructure damage,2,0,0,damage,0.98
+n_000070,floodwaters,floodwaters,2,0,0,damage,0.6
+n_000071,negative health effects,negative health effects,2,0,0,loss,0.7
+n_000072,retail,retail,2,0,0,damage,0.05
+n_000073,frequent wildfires,frequent wildfires,2,0,0,damage,0.62
+n_000074,additional hospitalisations,additional hospitalisations,2,0,0,loss,0.66
+n_000075,battery/generator systems,battery/generator systems,2,0,0,adaptation,0.55
+n_000076,build,build,2,0,0,adaptation,0.24
+n_000077,morbidity,morbidity,2,0,0,loss,0.83
+n_000078,coastal waters,coastal waters,2,0,0,adaptation,0.05
+n_000079,shell integrity,shell integrity,2,0,0,damage,0.62
+n_000080,mental health,mental health,2,0,0,loss,0.7
+n_000081,waimakariri irrigation scheme,waimakariri irrigation scheme,2,0,0,adaptation,0.72
+n_000082,invasive animals,invasive animals,2,0,0,damage,0.52
+n_000083,food security,food security,2,0,0,loss,0.7
+n_000084,soil warming and nitrogen addition,soil warming and nitrogen addition,2,0,0,adaptation,0.2
+n_000085,climate zones,climate zones,2,0,0,adaptation,0.32
+n_000086,fuel loadings,fuel loadings,2,0,0,adaptation,0.58
+n_000087,bull kelp,bull kelp,2,0,0,loss,0.6
+n_000088,reproductive performance,reproductive performance,2,0,0,loss,0.6
+n_000089,farmer mental health,farmer mental health,2,0,0,loss,0.74

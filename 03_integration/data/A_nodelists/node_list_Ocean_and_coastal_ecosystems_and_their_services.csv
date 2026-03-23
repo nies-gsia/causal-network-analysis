@@ -1,0 +1,198 @@
+node_id,canonical_text,aliases,freq,degree_in,degree_out,node_category,label_confidence
+n_000000,coastal eutrophication,coastal eutrophication,4,0,0,damage,0.62
+n_000001,‘dead zones,‘dead zones,4,0,0,damage,0.6
+n_000002,sea-level rise,sea-level rise,54,0,0,damage,0.6
+n_000003,regional extirpations,regional extirpations,2,0,0,loss,0.86
+n_000004,ocean acidification,ocean acidification,86,0,0,damage,0.62
+n_000005,extinction,extinction,8,0,0,loss,0.99
+n_000006,marine heatwaves,marine heatwaves,6,0,0,damage,0.6
+n_000007,coastal ecosystems,coastal ecosystems,18,0,0,loss,0.6
+n_000008,tipping points,tipping points,4,0,0,loss,0.6
+n_000009,species extirpation,species extirpation,2,0,0,loss,0.98
+n_000010,kelp forests,kelp forests,14,0,0,loss,0.6
+n_000011,irreversible phase shifts,irreversible phase shifts,2,0,0,loss,0.86
+n_000012,net erosion,net erosion,2,0,0,damage,0.7
+n_000013,reef growth,reef growth,4,0,0,adaptation,0.52
+n_000014,coastal erosion,coastal erosion,16,0,0,damage,0.7
+n_000015,ghg emission,ghg emission,4,0,0,adaptation,0.05
+n_000016,ocean warming,ocean warming,28,0,0,damage,0.6
+n_000017,fisheries,fisheries,32,0,0,loss,0.6
+n_000018,ecosystem management,ecosystem management,2,0,0,adaptation,0.62
+n_000019,gmsl,gmsl,2,0,0,other,0.7
+n_000020,resilience,resilience,8,0,0,adaptation,0.7
+n_000021,paris agreement,paris agreement,2,0,0,adaptation,0.32
+n_000022,ocean temperature,ocean temperature,6,0,0,adaptation,0.25
+n_000023,ph levels,ph levels,6,0,0,other,0.72
+n_000024,mineral saturation,mineral saturation,2,0,0,adaptation,0.08
+n_000025,saturation states,saturation states,2,0,0,other,0.7
+n_000026,transportation,transportation,2,0,0,adaptation,0.35
+n_000027,anthropogenic co,anthropogenic co,2,0,0,adaptation,0.13
+n_000028,calcification,calcification,4,0,0,other,0.7
+n_000029,upward nutrient supply,upward nutrient supply,2,0,0,adaptation,0.22
+n_000030,primary production,primary production,14,0,0,other,0.7
+n_000031,mixed layer,mixed layer,2,0,0,adaptation,0.02
+n_000032,thermal tolerance,thermal tolerance,6,0,0,adaptation,0.6
+n_000033,metabolic rates,metabolic rates,6,0,0,adaptation,0.25
+n_000034,light levels,light levels,4,0,0,adaptation,0.02
+n_000035,water oxygen,water oxygen,2,0,0,adaptation,0.32
+n_000036,fluctuations,fluctuations,2,0,0,adaptation,0.13
+n_000037,hypoxia tolerance,hypoxia tolerance,2,0,0,adaptation,0.58
+n_000038,environmental oxygen availability,environmental oxygen availability,2,0,0,other,0.86
+n_000039,co-occurring ocean warming ameliorates,co-occurring ocean warming ameliorates,2,0,0,adaptation,0.55
+n_000040,oxygen loss,oxygen loss,6,0,0,loss,0.7
+n_000041,phytoplankton diversity,phytoplankton diversity,8,0,0,loss,0.74
+n_000042,microevolution,microevolution,2,0,0,adaptation,0.58
+n_000043,disease outbreaks,disease outbreaks,2,0,0,loss,0.66
+n_000044,coral response,coral response,2,0,0,adaptation,0.42
+n_000045,reef carbonate production,reef carbonate production,2,0,0,adaptation,0.32
+n_000046,calcification rate,calcification rate,2,0,0,adaptation,0.34
+n_000047,coral bleaching,coral bleaching,10,0,0,loss,0.8
+n_000048,‘coral bleaching,‘coral bleaching,2,0,0,loss,0.86
+n_000049,temperatures,temperatures,2,0,0,adaptation,0.02
+n_000050,long-term summer maximum,long-term summer maximum,2,0,0,adaptation,0.13
+n_000051,mortality,mortality,14,0,0,loss,0.99
+n_000052,reef dissolution,reef dissolution,2,0,0,loss,0.74
+n_000053,severe heat stress,severe heat stress,2,0,0,loss,0.62
+n_000054,and mhws,and mhws,2,0,0,adaptation,0.05
+n_000055,higher temperature,higher temperature,28,0,0,other,0.7
+n_000056,barnacle recruitment,barnacle recruitment,2,0,0,adaptation,0.32
+n_000057,rhodolith beds,rhodolith beds,2,0,0,loss,0.62
+n_000058,marine heatwave,marine heatwave,26,0,0,damage,0.6
+n_000059,fatal disease outbreaks,fatal disease outbreaks,2,0,0,loss,0.83
+n_000060,herbivorous species,herbivorous species,2,0,0,loss,0.55
+n_000061,range shifts,range shifts,10,0,0,adaptation,0.6
+n_000062,species distribution,species distribution,2,0,0,adaptation,0.52
+n_000063,mussel beds,mussel beds,2,0,0,loss,0.62
+n_000064,biogeographic ranges,biogeographic ranges,2,0,0,loss,0.62
+n_000065,ocean temperatures,ocean temperatures,2,0,0,adaptation,0.25
+n_000066,poleward expansion,poleward expansion,2,0,0,adaptation,0.58
+n_000067,marine reserves,marine reserves,2,0,0,adaptation,0.66
+n_000068,community structure,community structure,4,0,0,adaptation,0.32
+n_000069,‘kelp forests,‘kelp forests,2,0,0,loss,0.62
+n_000070,habitat,habitat,6,0,0,loss,0.7
+n_000071,ecosystem structure,ecosystem structure,2,0,0,adaptation,0.42
+n_000072,ocean currents,ocean currents,6,0,0,adaptation,0.05
+n_000073,dispersal ability,dispersal ability,2,0,0,adaptation,0.55
+n_000074,erosion-accretion cycles,erosion-accretion cycles,2,0,0,damage,0.55
+n_000075,shoreline vegetation,shoreline vegetation,2,0,0,adaptation,0.55
+n_000076,estuarine carbon,estuarine carbon,2,0,0,other,0.86
+n_000077,eutrophication,eutrophication,10,0,0,damage,0.62
+n_000078,estuarine oxygen content,estuarine oxygen content,2,0,0,adaptation,0.2
+n_000079,tidal range,tidal range,2,0,0,adaptation,0.05
+n_000080,sediment augmentation,sediment augmentation,2,0,0,adaptation,0.77
+n_000081,oceanic storm,oceanic storm,2,0,0,damage,0.32
+n_000082,marine biotic communities,marine biotic communities,2,0,0,loss,0.62
+n_000083,sediment supply,sediment supply,4,0,0,adaptation,0.32
+n_000084,wetland species,wetland species,2,0,0,loss,0.6
+n_000085,sand dunes,sand dunes,2,0,0,adaptation,0.32
+n_000086,salt marshes,salt marshes,6,0,0,adaptation,0.55
+n_000087,seabirds,seabirds,2,0,0,loss,0.6
+n_000088,storm,storm,12,0,0,damage,0.38
+n_000089,erosive events,erosive events,2,0,0,damage,0.6
+n_000090,beach fauna,beach fauna,6,0,0,loss,0.6
+n_000091,future climate scenarios,future climate scenarios,2,0,0,adaptation,0.58
+n_000092,biodiversity,biodiversity,16,0,0,loss,0.95
+n_000093,average coral-colony size,average coral-colony size,2,0,0,loss,0.74
+n_000094,extirpation,extirpation,2,0,0,loss,0.93
+n_000095,biogeographic changes,biogeographic changes,2,0,0,loss,0.58
+n_000096,macro-organism abundance,macro-organism abundance,2,0,0,other,0.86
+n_000097,ecological resilience,ecological resilience,2,0,0,adaptation,0.74
+n_000098,future spatial distribution,future spatial distribution,2,0,0,adaptation,0.42
+n_000099,upwelling events,upwelling events,2,0,0,adaptation,0.13
+n_000100,hypoxic boundary layer,hypoxic boundary layer,2,0,0,damage,0.58
+n_000101,aquaculture,aquaculture,10,0,0,adaptation,0.52
+n_000102,ecological changes,ecological changes,2,0,0,loss,0.6
+n_000103,biomass production,biomass production,2,0,0,adaptation,0.55
+n_000104,minimum zone,minimum zone,2,0,0,adaptation,0.22
+n_000105,seasonality,seasonality,2,0,0,adaptation,0.35
+n_000106,benthic communities,benthic communities,2,0,0,loss,0.62
+n_000107,migration,migration,4,0,0,adaptation,0.7
+n_000108,distributional shifts,distributional shifts,2,0,0,adaptation,0.34
+n_000109,oxygen availability,oxygen availability,2,0,0,adaptation,0.32
+n_000110,ectotherm survival,ectotherm survival,2,0,0,loss,0.62
+n_000111,ancient extinctions,ancient extinctions,2,0,0,loss,0.72
+n_000112,functional diversity,functional diversity,2,0,0,loss,0.7
+n_000113,poleward range shifts,poleward range shifts,2,0,0,adaptation,0.72
+n_000114,zooplankton taxa,zooplankton taxa,2,0,0,loss,0.34
+n_000115,ecosystem shifts,ecosystem shifts,6,0,0,loss,0.66
+n_000116,ecosystem resilience,ecosystem resilience,4,0,0,adaptation,0.62
+n_000117,cyclones,cyclones,2,0,0,damage,0.55
+n_000118,higher species densities,higher species densities,2,0,0,adaptation,0.32
+n_000119,abrupt environmental transition,abrupt environmental transition,2,0,0,adaptation,0.34
+n_000120,nutrient pollution,nutrient pollution,4,0,0,damage,0.62
+n_000121,emissions,emissions,2,0,0,adaptation,0.02
+n_000122,zooplankton communities,zooplankton communities,2,0,0,loss,0.55
+n_000123,nutrient limitation,nutrient limitation,4,0,0,adaptation,0.34
+n_000124,deep-sea habitat,deep-sea habitat,2,0,0,loss,0.62
+n_000125,cold-water corals,cold-water corals,2,0,0,loss,0.62
+n_000126,income,income,2,0,0,loss,0.7
+n_000127,fishery,fishery,2,0,0,adaptation,0.35
+n_000128,harmful algal blooms,harmful algal blooms,10,0,0,damage,0.66
+n_000129,pathogenic organisms,pathogenic organisms,2,0,0,damage,0.32
+n_000130,marine ecosystem responses,marine ecosystem responses,2,0,0,adaptation,0.42
+n_000131,seawater intrusion,seawater intrusion,2,0,0,damage,0.74
+n_000132,tissue methylmercury concentrations,tissue methylmercury concentrations,2,0,0,damage,0.55
+n_000133,ecosystem carbon-storage,ecosystem carbon-storage,2,0,0,adaptation,0.55
+n_000134,vegetation mortality,vegetation mortality,2,0,0,loss,0.83
+n_000135,cultural ecosystem services,cultural ecosystem services,2,0,0,loss,0.62
+n_000136,food provision,food provision,2,0,0,adaptation,0.52
+n_000137,sea- level rise,sea- level rise,2,0,0,damage,0.62
+n_000138,sea ice loss,sea ice loss,2,0,0,loss,0.93
+n_000139,mariculture,mariculture,4,0,0,adaptation,0.6
+n_000140,lobster fishery,lobster fishery,2,0,0,loss,0.55
+n_000141,coastal wetlands,coastal wetlands,2,0,0,adaptation,0.42
+n_000142,livelihood,livelihood,6,0,0,loss,0.7
+n_000143,adaptive management,adaptive management,2,0,0,adaptation,0.95
+n_000144,marine habitat restoration,marine habitat restoration,2,0,0,adaptation,0.86
+n_000145,climate refugia,climate refugia,2,0,0,adaptation,0.72
+n_000146,wetland restoration,wetland restoration,2,0,0,adaptation,0.86
+n_000147,regime shifts,regime shifts,2,0,0,loss,0.6
+n_000148,coastal defences,coastal defences,2,0,0,adaptation,0.86
+n_000149,global sea level rise,global sea level rise,2,0,0,damage,0.55
+n_000150,fisheries management,fisheries management,6,0,0,adaptation,0.72
+n_000151,revetments,revetments,2,0,0,adaptation,0.66
+n_000152,mpas,mpas,2,0,0,adaptation,0.6
+n_000153,habitat restoration,habitat restoration,2,0,0,adaptation,0.86
+n_000154,responsive mpas,responsive mpas,2,0,0,adaptation,0.62
+n_000155,harmful algae blooms,harmful algae blooms,2,0,0,damage,0.62
+n_000156,coastal ecosystem services,coastal ecosystem services,4,0,0,loss,0.62
+n_000157,vegetative change,vegetative change,2,0,0,adaptation,0.58
+n_000158,seagrass restoration,seagrass restoration,2,0,0,adaptation,0.78
+n_000159,largest seagrass carbon stocks,largest seagrass carbon stocks,2,0,0,loss,0.62
+n_000160,major hurricanes,major hurricanes,2,0,0,damage,0.7
+n_000161,food security,food security,2,0,0,loss,0.7
+n_000162,"growth, fitness","growth, fitness",2,0,0,adaptation,0.58
+n_000163,cold-water coral,cold-water coral,2,0,0,loss,0.6
+n_000164,survival,survival,4,0,0,loss,0.7
+n_000165,food supply,food supply,2,0,0,loss,0.62
+n_000166,juvenile growth,juvenile growth,2,0,0,adaptation,0.34
+n_000167,aquaculture industry,aquaculture industry,2,0,0,adaptation,0.32
+n_000168,sulfur deposition,sulfur deposition,2,0,0,damage,0.32
+n_000169,upper thermal niche boundaries,upper thermal niche boundaries,2,0,0,other,0.86
+n_000170,habitat complexity,habitat complexity,2,0,0,adaptation,0.34
+n_000171,aragonite saturation,aragonite saturation,2,0,0,other,0.86
+n_000172,fish community structure changes,fish community structure changes,2,0,0,loss,0.66
+n_000173,differential mortality,differential mortality,2,0,0,loss,0.86
+n_000174,artificial marsh,artificial marsh,2,0,0,adaptation,0.62
+n_000175,tides,tides,2,0,0,damage,0.24
+n_000176,endolithic coral-reef turf,endolithic coral-reef turf,2,0,0,loss,0.34
+n_000177,massive mortality,massive mortality,2,0,0,loss,0.93
+n_000178,coral community shift,coral community shift,2,0,0,loss,0.74
+n_000179,metabolic traits,metabolic traits,2,0,0,adaptation,0.25
+n_000180,surface temperature rise,surface temperature rise,2,0,0,adaptation,0.25
+n_000181,blue carbon sequestration,blue carbon sequestration,2,0,0,adaptation,0.72
+n_000182,dominant invasive species,dominant invasive species,2,0,0,loss,0.62
+n_000183,wastewater leakage,wastewater leakage,2,0,0,damage,0.62
+n_000184,fisheries closures,fisheries closures,2,0,0,adaptation,0.62
+n_000185,extreme mortality,extreme mortality,2,0,0,loss,0.93
+n_000186,acidification conditions,acidification conditions,2,0,0,damage,0.52
+n_000187,coastal flooding,coastal flooding,2,0,0,damage,0.7
+n_000188,biotic homogenization,biotic homogenization,2,0,0,loss,0.74
+n_000189,unprecedented seagrass death,unprecedented seagrass death,2,0,0,loss,0.86
+n_000190,property damage,property damage,2,0,0,damage,0.99
+n_000191,olfactory sensitivity,olfactory sensitivity,2,0,0,adaptation,0.05
+n_000192,extreme warming event,extreme warming event,2,0,0,damage,0.55
+n_000193,early life history development,early life history development,2,0,0,adaptation,0.13
+n_000194,river diversions,river diversions,2,0,0,adaptation,0.62
+n_000195,skeletal density,skeletal density,2,0,0,other,0.7
+n_000196,saltwater intrusion,saltwater intrusion,2,0,0,damage,0.7

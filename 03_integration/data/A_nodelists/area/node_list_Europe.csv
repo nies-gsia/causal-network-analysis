@@ -1,0 +1,103 @@
+node_id,canonical_text,aliases,freq,degree_in,degree_out,node_category,label_confidence
+n_000000,heat stress,heat stress,34,0,0,loss,0.7
+n_000001,mortality,mortality,4,0,0,loss,0.99
+n_000002,extreme precipitation,extreme precipitation,12,0,0,damage,0.6
+n_000003,flood,flood,36,0,0,damage,0.7
+n_000004,inundation,inundation,4,0,0,damage,0.7
+n_000005,drought,drought,24,0,0,damage,0.55
+n_000006,"ecosystem services, heat","ecosystem services, heat",2,0,0,loss,0.66
+n_000007,cold spells,cold spells,2,0,0,damage,0.42
+n_000008,sea-level rise,sea-level rise,20,0,0,damage,0.6
+n_000009,flood risks,flood risks,2,0,0,damage,0.66
+n_000010,coastal erosion,coastal erosion,8,0,0,damage,0.7
+n_000011,direct flood damages,direct flood damages,2,0,0,damage,0.93
+n_000012,intense rainfall,intense rainfall,2,0,0,damage,0.52
+n_000013,salt marshes,salt marshes,2,0,0,adaptation,0.32
+n_000014,mose system,mose system,2,0,0,adaptation,0.86
+n_000015,coastal flooding,coastal flooding,4,0,0,damage,0.7
+n_000016,flood damages,flood damages,2,0,0,damage,0.95
+n_000017,planned relocation,planned relocation,4,0,0,adaptation,0.83
+n_000018,flood preparedness,flood preparedness,2,0,0,adaptation,0.86
+n_000019,water reuse,water reuse,2,0,0,adaptation,0.83
+n_000020,migration,migration,8,0,0,adaptation,0.62
+n_000021,water abstraction,water abstraction,2,0,0,adaptation,0.6
+n_000022,habitat,habitat,4,0,0,loss,0.7
+n_000023,nutrient enrichment,nutrient enrichment,2,0,0,adaptation,0.34
+n_000024,resilience,resilience,8,0,0,adaptation,0.7
+n_000025,"non-native, species","non-native, species",2,0,0,other,0.86
+n_000026,range shifts,range shifts,6,0,0,adaptation,0.6
+n_000027,biodiversity,biodiversity,12,0,0,loss,0.95
+n_000028,suitable climate,suitable climate,2,0,0,adaptation,0.58
+n_000029,habitat connectivity,habitat connectivity,2,0,0,adaptation,0.62
+n_000030,fire weather,fire weather,4,0,0,damage,0.55
+n_000031,extreme fire seasons,extreme fire seasons,2,0,0,damage,0.58
+n_000032,drought warming,drought warming,6,0,0,other,0.6
+n_000033,pollination services,pollination services,2,0,0,loss,0.66
+n_000034,habitat fragmentation,habitat fragmentation,8,0,0,loss,0.74
+n_000035,endemic species,endemic species,2,0,0,loss,0.7
+n_000036,dispersal capacity groups,dispersal capacity groups,4,0,0,adaptation,0.55
+n_000037,land use change,land use change,8,0,0,adaptation,0.55
+n_000038,soil losses,soil losses,2,0,0,loss,0.74
+n_000039,ecosystem impacts,ecosystem impacts,2,0,0,loss,0.6
+n_000040,livestock farming,livestock farming,2,0,0,adaptation,0.32
+n_000041,irrigation,irrigation,8,0,0,adaptation,0.86
+n_000042,profitability,profitability,2,0,0,loss,0.7
+n_000043,ocean acidification,ocean acidification,10,0,0,damage,0.62
+n_000044,marine shellfish production,marine shellfish production,2,0,0,loss,0.62
+n_000045,crop yield,crop yield,6,0,0,loss,0.78
+n_000046,water withdrawals,water withdrawals,2,0,0,adaptation,0.52
+n_000047,rural jobs,rural jobs,2,0,0,adaptation,0.34
+n_000048,co,co,2,0,0,adaptation,0.0
+n_000049,port operations,port operations,2,0,0,adaptation,0.35
+n_000050,drainage,drainage,4,0,0,adaptation,0.55
+n_000051,maximum temperature,maximum temperature,2,0,0,adaptation,0.02
+n_000052,insufficient ventilation,insufficient ventilation,2,0,0,adaptation,0.34
+n_000053,thermal comfort,thermal comfort,4,0,0,adaptation,0.6
+n_000054,wastewater urban water,wastewater urban water,2,0,0,other,0.72
+n_000055,water resource,water resource,8,0,0,adaptation,0.52
+n_000056,sewer,sewer,2,0,0,damage,0.55
+n_000057,grey infrastructure,grey infrastructure,2,0,0,adaptation,0.66
+n_000058,vulnerable infrastructure,vulnerable infrastructure,2,0,0,damage,0.62
+n_000059,population growth,population growth,2,0,0,adaptation,0.35
+n_000060,gdp,gdp,4,0,0,loss,0.7
+n_000061,uhi effects,uhi effects,2,0,0,damage,0.55
+n_000062,higher temperature,higher temperature,10,0,0,other,0.7
+n_000063,air quality,air quality,4,0,0,damage,0.55
+n_000064,pollution episodes,pollution episodes,2,0,0,damage,0.52
+n_000065,urbanization,urbanization,2,0,0,adaptation,0.35
+n_000066,climatic suitability,climatic suitability,6,0,0,adaptation,0.55
+n_000067,malaria,malaria,4,0,0,loss,0.7
+n_000068,anopheles vectors,anopheles vectors,2,0,0,damage,0.32
+n_000069,physical fitness,physical fitness,2,0,0,adaptation,0.32
+n_000070,freshwater use,freshwater use,2,0,0,adaptation,0.55
+n_000071,reindeer herding,reindeer herding,4,0,0,adaptation,0.55
+n_000072,poverty,poverty,2,0,0,loss,0.7
+n_000073,thaw,thaw,2,0,0,other,0.7
+n_000074,net primary production,net primary production,2,0,0,other,0.7
+n_000075,forest area,forest area,2,0,0,adaptation,0.32
+n_000076,aquatic species,aquatic species,2,0,0,loss,0.6
+n_000077,marine species,marine species,2,0,0,loss,0.7
+n_000078,fisheries,fisheries,8,0,0,loss,0.6
+n_000079,tropicalization,tropicalization,2,0,0,adaptation,0.32
+n_000080,health action plans,health action plans,2,0,0,adaptation,0.86
+n_000081,agriculture productivity,agriculture productivity,2,0,0,loss,0.7
+n_000082,maize yield,maize yield,2,0,0,loss,0.8
+n_000083,water exploitation,water exploitation,2,0,0,other,0.7
+n_000084,inland flooding,inland flooding,6,0,0,damage,0.7
+n_000085,river flooding,river flooding,2,0,0,damage,0.7
+n_000086,labour productivity,labour productivity,2,0,0,loss,0.66
+n_000087,ecosystem degradation,ecosystem degradation,2,0,0,loss,0.74
+n_000088,breakwaters,breakwaters,2,0,0,adaptation,0.7
+n_000089,heat illness,heat illness,2,0,0,loss,0.74
+n_000090,marine ecosystem production,marine ecosystem production,2,0,0,adaptation,0.32
+n_000091,coastal landfills,coastal landfills,2,0,0,damage,0.32
+n_000092,"growth, fitness","growth, fitness",2,0,0,adaptation,0.32
+n_000093,transportation infrastructure,transportation infrastructure,2,0,0,damage,0.66
+n_000094,social capital,social capital,2,0,0,adaptation,0.52
+n_000095,photosynthetic performance,photosynthetic performance,2,0,0,adaptation,0.55
+n_000096,tides,tides,2,0,0,damage,0.24
+n_000097,aquaculture,aquaculture,2,0,0,adaptation,0.52
+n_000098,mental health,mental health,2,0,0,loss,0.7
+n_000099,electricity spot markets,electricity spot markets,2,0,0,adaptation,0.13
+n_000100,species composition,species composition,2,0,0,adaptation,0.52
+n_000101,saltwater intrusion,saltwater intrusion,2,0,0,damage,0.7

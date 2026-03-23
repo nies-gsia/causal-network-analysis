@@ -1,0 +1,94 @@
+node_id,canonical_text,aliases,freq,degree_in,degree_out,node_category,label_confidence
+n_000000,migration,migration,36,0,0,adaptation,0.62
+n_000001,livelihood security,livelihood security,4,0,0,adaptation,0.58
+n_000002,armed conflict,armed conflict,6,0,0,loss,0.55
+n_000003,livelihood,livelihood,36,0,0,loss,0.7
+n_000004,vulnerable livelihoods,vulnerable livelihoods,2,0,0,loss,0.62
+n_000005,large-scale migration,large-scale migration,2,0,0,adaptation,0.62
+n_000006,food security,food security,12,0,0,loss,0.7
+n_000007,labour capacity,labour capacity,2,0,0,loss,0.66
+n_000008,inequality,inequality,12,0,0,other,0.7
+n_000009,flood,flood,16,0,0,damage,0.7
+n_000010,coastal erosion,coastal erosion,8,0,0,damage,0.7
+n_000011,crop yield,crop yield,18,0,0,loss,0.78
+n_000012,housing stock,housing stock,2,0,0,damage,0.7
+n_000013,nine key livelihood resources,nine key livelihood resources,2,0,0,adaptation,0.55
+n_000014,coastal floods,coastal floods,2,0,0,damage,0.7
+n_000015,drought,drought,28,0,0,damage,0.55
+n_000016,income,income,2,0,0,loss,0.74
+n_000017,sea-level rise,sea-level rise,8,0,0,damage,0.6
+n_000018,extreme cold events,extreme cold events,2,0,0,damage,0.55
+n_000019,mortality,mortality,6,0,0,loss,0.99
+n_000020,migration outcomes,migration outcomes,2,0,0,adaptation,0.6
+n_000021,poverty,poverty,24,0,0,loss,0.7
+n_000022,coral bleaching,coral bleaching,2,0,0,loss,0.8
+n_000023,water security,water security,10,0,0,adaptation,0.66
+n_000024,crop failure,crop failure,6,0,0,loss,0.7
+n_000025,water conservation,water conservation,2,0,0,adaptation,0.83
+n_000026,storm,storm,8,0,0,damage,0.38
+n_000027,mobility,mobility,4,0,0,adaptation,0.52
+n_000028,poverty-environment trap,poverty-environment trap,2,0,0,other,0.72
+n_000029,chronic poverty,chronic poverty,4,0,0,loss,0.66
+n_000030,food imports,food imports,2,0,0,adaptation,0.52
+n_000031,imminent food shortage,imminent food shortage,2,0,0,loss,0.72
+n_000032,relocation programmes,relocation programmes,2,0,0,adaptation,0.86
+n_000033,ethnic exclusion,ethnic exclusion,2,0,0,loss,0.32
+n_000034,political violence,political violence,2,0,0,damage,0.32
+n_000035,ghg emission,ghg emission,4,0,0,adaptation,0.05
+n_000036,carbon sequestration,carbon sequestration,2,0,0,adaptation,0.32
+n_000037,"addition, migration","addition, migration",2,0,0,adaptation,0.32
+n_000038,coastal flooding,coastal flooding,2,0,0,damage,0.7
+n_000039,underground water reserves,underground water reserves,2,0,0,adaptation,0.55
+n_000040,undernutrition,undernutrition,4,0,0,loss,0.86
+n_000041,decade-long poverty reduction,decade-long poverty reduction,2,0,0,adaptation,0.55
+n_000042,development setbacks,development setbacks,2,0,0,loss,0.62
+n_000043,total population,total population,2,0,0,adaptation,0.02
+n_000044,higher temperature,higher temperature,20,0,0,other,0.7
+n_000045,societal vulnerability,societal vulnerability,2,0,0,adaptation,0.55
+n_000046,distributional effect,distributional effect,2,0,0,adaptation,0.34
+n_000047,limited migration,limited migration,2,0,0,adaptation,0.6
+n_000048,fisheries’ productivity,fisheries’ productivity,2,0,0,loss,0.74
+n_000049,labour supply,labour supply,2,0,0,other,0.6
+n_000050,cultural heritage sites,cultural heritage sites,2,0,0,loss,0.86
+n_000051,livelihood shifts,livelihood shifts,6,0,0,adaptation,0.62
+n_000052,involuntary migration,involuntary migration,2,0,0,loss,0.66
+n_000053,malnutrition,malnutrition,4,0,0,loss,0.86
+n_000054,droughts,droughts,2,0,0,damage,0.6
+n_000055,crop fertility,crop fertility,2,0,0,loss,0.7
+n_000056,unpredictable climatic patterns,unpredictable climatic patterns,2,0,0,adaptation,0.38
+n_000057,livelihood income,livelihood income,2,0,0,loss,0.74
+n_000058,reindeer herding,reindeer herding,2,0,0,adaptation,0.34
+n_000059,habitat degradation,habitat degradation,2,0,0,loss,0.7
+n_000060,and wildfires,and wildfires,2,0,0,damage,0.52
+n_000061,subsistence agriculture,subsistence agriculture,2,0,0,adaptation,0.32
+n_000062,ecosystem alteration,ecosystem alteration,2,0,0,damage,0.6
+n_000063,food system,food system,4,0,0,adaptation,0.35
+n_000064,labour productivity,labour productivity,2,0,0,loss,0.7
+n_000065,successive crop failures,successive crop failures,2,0,0,loss,0.86
+n_000066,children’s growth,children’s growth,2,0,0,loss,0.66
+n_000067,malaria,malaria,4,0,0,loss,0.7
+n_000068,slums,slums,2,0,0,other,0.7
+n_000069,country’s gdp,country’s gdp,2,0,0,loss,0.62
+n_000070,glacier retreat,glacier retreat,4,0,0,loss,0.8
+n_000071,cultural heritage,cultural heritage,2,0,0,loss,0.83
+n_000072,mental health,mental health,2,0,0,loss,0.7
+n_000073,deforestation,deforestation,6,0,0,loss,0.7
+n_000074,traceability,traceability,2,0,0,adaptation,0.32
+n_000075,severe droughts,severe droughts,2,0,0,damage,0.58
+n_000076,charcoal production,charcoal production,2,0,0,adaptation,0.32
+n_000077,marginalisation,marginalisation,4,0,0,loss,0.55
+n_000078,fish reproduction,fish reproduction,2,0,0,adaptation,0.52
+n_000079,lake discharge,lake discharge,2,0,0,other,0.7
+n_000080,fatalities,fatalities,2,0,0,loss,0.96
+n_000081,exam educational performance,exam educational performance,2,0,0,other,0.6
+n_000082,residue retention,residue retention,2,0,0,adaptation,0.77
+n_000083,irrigation system,irrigation system,2,0,0,adaptation,0.72
+n_000084,resilience,resilience,4,0,0,adaptation,0.7
+n_000085,extreme precipitation,extreme precipitation,4,0,0,damage,0.6
+n_000086,subsidise loans,subsidise loans,2,0,0,adaptation,0.55
+n_000087,ecological tipping points,ecological tipping points,2,0,0,loss,0.86
+n_000088,heat islands,heat islands,2,0,0,damage,0.55
+n_000089,respiratory health,respiratory health,2,0,0,loss,0.74
+n_000090,weather anomalies,weather anomalies,2,0,0,damage,0.55
+n_000091,mining,mining,2,0,0,adaptation,0.02
+n_000092,labor supply,labor supply,2,0,0,adaptation,0.32

@@ -1,0 +1,9 @@
+=== relation_type ===
+Fleiss's kappa (complete only; N=307): 0.34907187355743285
+Krippendorff's alpha (missing allowed): 0.34687201410712065
+Unanimous agreement (complete only; N=307): 0.4234527687296417
+
+=== direction (causal only) ===
+Fleiss's kappa (ALL causal & valid direction; N=109): 0.6857982566628441
+Krippendorff's alpha (>=1 causal; missing allowed): 0.6511111027080048
+Unanimous agreement (ALL causal & valid direction; N=109): 0.7064220183486238

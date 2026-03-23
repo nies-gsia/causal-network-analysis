@@ -1,0 +1,52 @@
+u,v,b_edge,alt_path_len,alt_path_nodes,alt_path_edge_origins,alt_uses_nonB_edge
+resilience,livelihood,resilience -> livelihood,2,resilience -> food security -> livelihood,B ; A+B,1
+poverty,malnutrition,poverty -> malnutrition,2,poverty -> food security -> malnutrition,B ; A+B,1
+migration,livelihood,migration -> livelihood,2,migration -> food security -> livelihood,A ; A+B,1
+drought,food security,drought -> food security,2,drought -> livestock production -> food security,A+B ; B,1
+drought,heat stress,drought -> heat stress,3,drought -> ghg emission -> higher temperature -> heat stress,A ; A ; B,1
+drought,migration,drought -> migration,3,drought -> heat stress -> informal settlements -> migration,B ; A ; A,1
+drought,mortality,drought -> mortality,2,drought -> heat stress -> mortality,B ; A+B,1
+drought,scarcity,drought -> scarcity,2,drought -> water resource -> scarcity,A ; B,1
+drought,wildfire,drought -> wildfire,2,drought -> biodiversity -> wildfire,A ; B,1
+drought,crop yield,drought -> crop yield,5,drought -> heat stress -> population growth -> sea-level rise -> flood -> crop yield,B ; A ; A ; A+B ; B,1
+wildfire,mortality,wildfire -> mortality,3,wildfire -> ghg emission -> higher temperature -> mortality,B ; A ; A+B,1
+wildfire,tree mortality,wildfire -> tree mortality,4,wildfire -> ghg emission -> higher temperature -> drought -> tree mortality,B ; A ; A+B ; B,1
+wildfire,biodiversity,wildfire -> biodiversity,3,wildfire -> ghg emission -> higher temperature -> biodiversity,B ; A ; B,1
+biodiversity,tourism,biodiversity -> tourism,5,biodiversity -> wildfire -> ghg emission -> higher temperature -> sea-level rise -> tourism,B ; B ; A ; B ; A,1
+biodiversity,fishery,biodiversity -> fishery,4,biodiversity -> wildfire -> ghg emission -> higher temperature -> fishery,B ; B ; A ; B,1
+land use change,wildfire,land use change -> wildfire,3,land use change -> ghg emission -> higher temperature -> wildfire,B ; A ; B,1
+income,livelihood,income -> livelihood,2,income -> food security -> livelihood,B ; A+B,1
+income,malnutrition,income -> malnutrition,2,income -> food security -> malnutrition,B ; A+B,1
+income,food security,income -> food security,2,income -> migration -> food security,B ; A,1
+fishery,income,fishery -> income,7,fishery -> biodiversity -> wildfire -> ghg emission -> higher temperature -> livestock production -> gdp -> income,B ; B ; B ; A ; B ; B ; B,1
+fishery,livelihood,fishery -> livelihood,2,fishery -> food security -> livelihood,B ; A+B,1
+extreme precipitation,runoff,extreme precipitation -> runoff,3,extreme precipitation -> higher temperature -> snow -> runoff,A ; B ; B,1
+extreme precipitation,wildfire,extreme precipitation -> wildfire,2,extreme precipitation -> higher temperature -> wildfire,A ; B,1
+extreme precipitation,drought,extreme precipitation -> drought,2,extreme precipitation -> higher temperature -> drought,A ; A+B,1
+flood,food security,flood -> food security,2,flood -> migration -> food security,A+B ; A,1
+flood,inundation,flood -> inundation,4,flood -> heat stress -> population growth -> sea-level rise -> inundation,A ; A ; A ; B,1
+flood,livelihood,flood -> livelihood,2,flood -> food security -> livelihood,B ; A+B,1
+flood,mortality,flood -> mortality,2,flood -> heat stress -> mortality,A ; A+B,1
+flood,sanitation,flood -> sanitation,2,flood -> poverty -> sanitation,A ; B,1
+flood,vector-borne diseas,flood -> vector-borne diseas,5,flood -> transportation -> energy demand -> ghg emission -> higher temperature -> vector-borne diseas,B ; B ; B ; A ; B,1
+flood,crop yield,flood -> crop yield,6,flood -> transportation -> energy demand -> ghg emission -> higher temperature -> drought -> crop yield,B ; B ; B ; A ; A+B ; B,1
+transportation,tourism,transportation -> tourism,5,transportation -> energy demand -> ghg emission -> higher temperature -> sea-level rise -> tourism,B ; B ; A ; B ; A,1
+trade,food security,trade -> food security,3,trade -> livelihood -> migration -> food security,B ; B ; A,1
+trade,livelihood,trade -> livelihood,2,trade -> food security -> livelihood,B ; A+B,1
+sea-level rise,inundation,sea-level rise -> inundation,2,sea-level rise -> flood -> inundation,A+B ; B,1
+sea-level rise,migration,sea-level rise -> migration,2,sea-level rise -> flood -> migration,A+B ; A+B,1
+inequality,livelihood,inequality -> livelihood,3,inequality -> poverty -> food security -> livelihood,B ; B ; A+B,1
+inequality,poverty,inequality -> poverty,5,inequality -> livelihood -> migration -> food security -> armed conflict -> poverty,B ; B ; A ; B ; B,1
+food system,food security,food system -> food security,2,food system -> resilience -> food security,A+B ; B,1
+higher temperature,livestock production,higher temperature -> livestock production,2,higher temperature -> drought -> livestock production,A+B ; A+B,1
+higher temperature,sea-level rise,higher temperature -> sea-level rise,3,higher temperature -> heat stress -> population growth -> sea-level rise,B ; A ; A,1
+higher temperature,vector-borne diseas,higher temperature -> vector-borne diseas,3,higher temperature -> biodiversity -> resilience -> vector-borne diseas,B ; A+B ; B,1
+higher temperature,biodiversity,higher temperature -> biodiversity,2,higher temperature -> drought -> biodiversity,A+B ; A,1
+snow,drought,snow -> drought,7,snow -> runoff -> flood -> heat stress -> livestock production -> ghg emission -> higher temperature -> drought,B ; B ; A ; A+B ; B ; A ; A+B,1
+snow,runoff,snow -> runoff,6,snow -> drought -> ghg emission -> higher temperature -> storm -> extreme precipitation -> runoff,B ; A ; A ; B ; B ; B,1
+storm,flood,storm -> flood,2,storm -> extreme precipitation -> flood,B ; A+B,1
+air conditioning,morbidity,air conditioning -> morbidity,6,air conditioning -> heat stress -> livestock production -> ghg emission -> higher temperature -> vector-borne diseas -> morbidity,B ; A+B ; B ; A ; B ; B,1
+air conditioning,mortality,air conditioning -> mortality,2,air conditioning -> heat stress -> mortality,B ; A+B,1
+aridity,drought,aridity -> drought,4,aridity -> wildfire -> ghg emission -> higher temperature -> drought,B ; B ; A ; A+B,1
+el niño,drought,el niño -> drought,2,el niño -> higher temperature -> drought,A ; A+B,1
+enso,higher temperature,enso -> higher temperature,3,enso -> drought -> ghg emission -> higher temperature,A ; A ; A,1

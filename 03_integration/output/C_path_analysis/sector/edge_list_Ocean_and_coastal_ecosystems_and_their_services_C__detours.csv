@@ -1,0 +1,16 @@
+u,v,b_edge,alt_path_len,alt_path_nodes,alt_path_edge_origins,alt_uses_nonB_edge
+flood,vector-borne diseas,flood -> vector-borne diseas,8,flood -> transportation -> energy demand -> ghg emission -> ocean warming -> ocean acidification -> biodiversity -> resilience -> vector-borne diseas,B ; B ; B ; A ; A ; A ; B ; B,1
+transportation,tourism,transportation -> tourism,6,transportation -> energy demand -> ghg emission -> ocean warming -> ocean acidification -> biodiversity -> tourism,B ; B ; A ; A ; A ; B,1
+ocean acidification,aquaculture,ocean acidification -> aquaculture,2,ocean acidification -> fishery -> aquaculture,A+B ; A,1
+aquaculture,livelihood,aquaculture -> livelihood,2,aquaculture -> fishery -> livelihood,A ; A+B,1
+fishery,income,fishery -> income,2,fishery -> aquaculture -> income,A ; A,1
+biodiversity,tourism,biodiversity -> tourism,7,biodiversity -> wildfire -> ghg emission -> ocean warming -> ocean acidification -> ph levels -> transportation -> tourism,B ; B ; A ; A ; A ; A ; B,1
+biodiversity,fishery,biodiversity -> fishery,4,biodiversity -> wildfire -> ghg emission -> ocean warming -> fishery,B ; B ; A ; A,1
+wildfire,biodiversity,wildfire -> biodiversity,4,wildfire -> ghg emission -> ocean warming -> ocean acidification -> biodiversity,B ; A ; A ; A,1
+heat stress,mortality,heat stress -> mortality,5,heat stress -> livestock production -> ghg emission -> ocean warming -> kelp forests -> mortality,B ; B ; A ; A ; A,1
+land use change,wildfire,land use change -> wildfire,5,land use change -> ghg emission -> ocean warming -> ocean acidification -> biodiversity -> wildfire,B ; A ; A ; A ; B,1
+higher temperature,sea-level rise,higher temperature -> sea-level rise,2,higher temperature -> storm -> sea-level rise,B ; A,1
+higher temperature,storm,higher temperature -> storm,2,higher temperature -> sea-level rise -> storm,B ; A,1
+higher temperature,fishery,higher temperature -> fishery,2,higher temperature -> sea-level rise -> fishery,B ; A,1
+air conditioning,morbidity,air conditioning -> morbidity,9,air conditioning -> heat stress -> livestock production -> ghg emission -> ocean warming -> ocean acidification -> biodiversity -> resilience -> vector-borne diseas -> morbidity,B ; B ; B ; A ; A ; A ; B ; B ; B,1
+drought,wildfire,drought -> wildfire,6,drought -> livestock production -> ghg emission -> ocean warming -> ocean acidification -> biodiversity -> wildfire,B ; B ; A ; A ; A ; B,1

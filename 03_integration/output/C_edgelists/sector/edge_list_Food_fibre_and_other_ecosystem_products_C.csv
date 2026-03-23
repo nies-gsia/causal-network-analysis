@@ -1,0 +1,321 @@
+source,target,origin,conflict_reverse,resolved_by
+drought,food availability,A,0,B
+drought,food production,B,0,B
+drought,food security,A+B,0,B
+drought,heat stress,B,0,B
+drought,livestock production,B,0,B
+drought,migration,B,0,B
+drought,mortality,B,0,B
+drought,scarcity,B,0,B
+drought,soil moisture,B,0,B
+drought,tree mortality,A+B,0,B
+drought,wildfire,B,0,B
+drought,crop yield,A+B,0,B
+food security,livelihood,B,0,B
+food security,malnutrition,B,0,B
+food security,armed conflict,B,0,B
+heat stress,livestock production,B,0,B
+heat stress,mortality,B,0,B
+livestock production,food security,B,0,B
+livestock production,gdp,B,0,B
+livestock production,ghg emission,B,0,B
+migration,human well-being,B,0,B
+migration,livelihood,A+B,0,B
+wildfire,ghg emission,B,0,B
+wildfire,mortality,B,0,B
+wildfire,smoke,B,0,B
+wildfire,tree mortality,A+B,0,B
+wildfire,biodiversity,B,0,B
+wildfire,land use change,B,0,B
+crop yield,food security,B,0,B
+livelihood,human well-being,B,0,B
+livelihood,migration,B,0,B
+armed conflict,poverty,B,0,B
+gdp,income,B,0,B
+biodiversity,food security,A+B,0,B
+biodiversity,resilience,B,0,B
+biodiversity,tourism,B,0,B
+biodiversity,fishery,B,0,B
+biodiversity,wildfire,B,0,B
+land use change,ghg emission,B,0,B
+land use change,wildfire,B,0,B
+poverty,sanitation,B,0,B
+poverty,social vulnerability,B,0,B
+poverty,food security,B,0,B
+poverty,hunger,B,0,B
+poverty,malnutrition,B,0,B
+poverty,armed conflict,B,0,B
+sea-level rise,food provisioning,A,0,B
+sea-level rise,storm surge,B,0,B
+sea-level rise,coastal flooding,A+B,0,B
+sea-level rise,flood,B,0,B
+sea-level rise,inundation,B,0,B
+sea-level rise,migration,A+B,0,B
+storm surge,flood,B,0,B
+flood,food security,B,0,B
+flood,housing,B,0,B
+flood,inundation,B,0,B
+flood,livelihood,B,0,B
+flood,migration,B,0,B
+flood,mortality,B,0,B
+flood,sanitation,B,0,B
+flood,transportation,B,0,B
+flood,vector-borne diseas,B,0,B
+flood,water quality,B,0,B
+flood,crop yield,B,0,B
+transportation,energy demand,B,0,B
+transportation,tourism,B,0,B
+transportation,trade,B,0,B
+vector-borne diseas,morbidity,B,0,B
+vector-borne diseas,mortality,B,0,B
+insect pests,biotic stress,A,0,B
+disease vectors,biodiversity,A,0,B
+resilience,vector-borne diseas,B,0,B
+resilience,food security,A+B,1,B
+resilience,human well-being,B,0,B
+resilience,livelihood,B,0,B
+resilience,poverty,B,0,B
+tourism,livelihood,B,0,B
+fishery,food security,B,0,B
+fishery,income,B,0,B
+fishery,livelihood,B,0,B
+fishery,biodiversity,B,0,B
+income,inequality,B,0,B
+income,inequity,B,0,B
+income,livelihood,B,0,B
+income,malnutrition,B,0,B
+income,migration,B,0,B
+income,poverty,B,0,B
+income,food security,B,0,B
+livestock production,ecosystem degradation,A,0,B
+higher temperature,global crop production losses,A,0,B
+higher temperature,labour productivity,B,0,B
+higher temperature,livestock production,B,0,B
+higher temperature,malaria,B,0,B
+higher temperature,mortality,B,0,B
+higher temperature,oxygen,B,0,B
+higher temperature,phytoplankton,B,0,B
+higher temperature,sea-level rise,B,0,B
+higher temperature,snow,B,0,B
+higher temperature,storm,B,0,B
+higher temperature,vector-borne diseas,B,0,B
+higher temperature,water temperature,B,0,B
+higher temperature,wildfire,B,0,B
+higher temperature,air conditioning,B,0,B
+higher temperature,aridity,B,0,B
+higher temperature,biodiversity,B,0,B
+higher temperature,dengue,B,0,B
+higher temperature,drought,B,0,B
+higher temperature,extinction,B,0,B
+higher temperature,fishery,B,0,B
+higher temperature,heat stress,B,0,B
+snow,drought,B,0,B
+snow,glacier,B,0,B
+snow,runoff,B,0,B
+storm,extreme precipitation,B,0,B
+storm,flood,B,0,B
+air conditioning,electricity,B,0,B
+air conditioning,heat stress,B,0,B
+air conditioning,morbidity,B,0,B
+air conditioning,mortality,B,0,B
+aridity,drought,B,0,B
+aridity,wildfire,B,0,B
+runoff,flood,B,0,B
+extreme precipitation,flood,B,0,B
+extreme precipitation,runoff,B,0,B
+extreme precipitation,wildfire,B,0,B
+extreme precipitation,drought,B,0,B
+extreme precipitation,evapotranspiration,B,0,B
+mountain runoff,fishery,A,0,B
+inequality,livelihood,B,0,B
+inequality,poverty,B,0,B
+inequality,social vulnerability,B,0,B
+inequity,poverty,B,0,B
+land restoration,livelihood,A,0,B
+sea-level rise,floods food,A,0,B
+secure tenure arrangements,food production,A,0,B
+aquaculture,diversification practices,A,0,B
+aquaculture,livelihood,B,0,B
+participatory plant breeding,fishery,A,0,B
+land restoration,and small-scale fisheries production,A,0,B
+livestock production,food system,A,0,B
+food system,livelihood,B,0,B
+food system,resilience,B,0,B
+food system,food security,B,0,B
+storage facilities,food production,A,0,B
+trade,nutrition,A,0,B
+trade,food security,A+B,0,B
+trade,livelihood,B,0,B
+fishing areas,food security,A,0,B
+heat stress,grassland quality,A,0,B
+labour capacity,quality losses,A,0,B
+drought,infectious diseases,A,0,B
+higher temperature,food production,A,0,B
+heat stress,labour capacity,A,0,B
+pollinators,food security,A,0,B
+scarce land,biodiversity,A,0,B
+livestock production,plant productivity,A,0,B
+drought impacts,yield projections,A,0,B
+oscillations,crop yield,A,0,B
+ozone,air quality,A,0,B
+ozone,mortality,B,0,B
+ozone,current yield losses,A,0,B
+yield constraint score pests,heat stress,A,0,B
+crop yield,aridity,A,0,B
+land tenure,gender inequities,A,0,B
+methane,crop yield,A,0,B
+yield projections,crop yield,A,0,B
+leafy crops,higher temperature,A,0,B
+drought,biodiversity,A,0,B
+higher temperature,grape quality,A,0,B
+pollinators,pollinator activity,A,0,B
+pollinators,global fruit supply,A,0,B
+soil microbial populations,crop yield,A,0,B
+livelihood,yield losses,A,0,B
+drought,yield losses,A,0,B
+organic amendments,resilience,A,0,B
+storm,resilience,A,0,B
+extreme precipitation,stocking rate,A,0,B
+livestock production,livestock water,A,0,B
+heat stress,milk production,A,0,B
+heat stress,beef production,A,0,B
+livestock production,herders’ vulnerability,A,0,B
+redd+,food security,A,0,B
+agroforestry,food security,A+B,0,B
+agroforestry,biodiversity,A+B,0,B
+agroforestry,land use change,A+B,0,B
+agroforestry,livelihood,B,0,B
+green grabbing,food security,A,0,B
+carbon payments,redd+,A,0,B
+seafood,food security,A,0,B
+lc-pufas,food security,A,0,B
+zinc,seafood,A,0,B
+water resource,fishery,A,0,B
+water resource,scarcity,B,0,B
+fishery,fish stocks,A,0,B
+trade,local dietary changes,A,0,B
+fishery,illegal fishing activities,A,0,B
+coastal aquaculture,animal escapees,A,0,B
+brackish aquaculture,coastal flooding,A,0,B
+drought,near-shore fishpond productivity,A,0,B
+ocean acidification,hab toxicity,A,0,B
+ocean acidification,aquaculture,B,0,B
+ocean acidification,fishery,A+B,0,B
+brackish aquaculture,freshwater availablility,A,0,B
+aquaculture,drought,A,0,B
+aquaculture,algal blooms,A,0,B
+extreme precipitation,sea-level rise,A,0,B
+extreme precipitation,aquaculture feed,A,0,B
+extreme wave,drought,A,0,B
+ocean acidification,primary productivity,A,0,B
+aquaculture,food security,A,0,B
+deforestation,resilience,A,0,B
+deforestation,ghg emission,B,0,B
+deforestation,land use change,B,0,B
+forage resources,livestock production,A,0,B
+fishery,agricultural outputs,A,0,B
+storm,fisheries landings,A,0,B
+fishery,agricultural productivity,A,0,B
+aquaculture,agroforestry,A,0,B
+livestock production,emissions reductions,A,0,B
+higher temperature,post-harvest loss,A,0,B
+higher temperature,chalky grains,A,0,B
+inequity,food security,A,0,B
+heat stress,crop yield,A,0,B
+drought,higher post-harvest losses,A,0,B
+crop damage,food production,A,0,B
+drought,transpiration,A,0,B
+drought,atmospheric co,A,0,B
+drought,lower dietary diversity,A,0,B
+tropospheric ozone concentrations,crop yield,A,0,B
+heat stress,food supply,A,0,B
+fishery,migration,A,0,B
+reduced frost days,food security,A,0,B
+outdoor labour,heat stress,A,0,B
+warm temperatures,migration,A,0,B
+armed conflict,migration,A,0,B
+crop species,food quality,A,0,B
+seafood,food quality,A,0,B
+drought,aflatoxin contamination,A,0,B
+gm traits,food security,A,0,B
+gm crops,food security,A,0,B
+gm crops,workload,A,0,B
+– green garden spaces,food security,A,0,B
+heat stress,racial inequities,A,0,B
+soil and water quality,crop yield,A,0,B
+rainfed agriculture,food production,A,0,B
+agricultural land deals,land use change,A,0,B
+agricultural intensification,agricultural productivity,A,0,B
+agricultural intensification,food security,A,0,B
+agricultural intensification,livelihood,A,0,B
+sea-level rise,available freshwater,A,0,B
+sea-level rise,biodiversity,A,0,B
+agricultural intensification,water pollution,A,0,B
+fishery,flood risk management,A,0,B
+flood risk management,flood,B,0,B
+reforestation,food production,A,0,B
+safety nets,food production,A,0,B
+drought,armed conflict,A,0,B
+agroecological practices,food security,A,0,B
+agroecological practices,crop yield,A,0,B
+nutritional needs,food system,A,0,B
+employment,gender inequities,A,0,B
+employment,income,B,0,B
+employment,livelihood,B,0,B
+food system,employment,A,0,B
+livestock production,sedentarisation,A,0,B
+alternative crops/species/harvest,food availability,A,0,B
+fund r&d,biodiversity,A,0,B
+low-income households,food price spikes,A,0,B
+ecological restoration,resource depletion,A,0,B
+population growth,agricultural land,A,0,B
+population growth,biodiversity,A,0,B
+water resource,biomass use,A,0,B
+organic amendments,occupational pesticide exposure,A,0,B
+trade,food price spikes,A,0,B
+price volatility,food security,A,0,B
+heat stress,food shocks,A,0,B
+livestock production,food production,A,0,B
+higher temperature,quality and quantity losses,A,0,B
+aflatoxin contamination,cold storage,A,0,B
+reforestation,land competition,A,0,B
+coastal aquaculture,land competition,A,0,B
+sustainable land management,land competition,A,0,B
+sustainable land management,desertification,B,0,B
+sustainable land management,ghg emission,B,0,B
+sustainable land management,land degradation,B,0,B
+desertification,food security,B,0,B
+desertification,ghg emission,B,0,B
+land degradation,food security,B,0,B
+land degradation,ghg emission,B,0,B
+livestock production,resilience,A,0,B
+low-emission agriculture,safety nets,A,0,B
+drought,livelihood,A,0,B
+land acquisitions,food security,A,0,B
+agricultural intensification,microbial network complexity,A,0,B
+fishery,aquaculture,A,0,B
+fishery,marine ecosystem production,A,0,B
+ecological restoration,biodiversity,A,0,B
+fisheries management,food security,A,0,B
+ozone,crop yield,A,0,B
+food availability,fish growth,A,0,B
+drought,ecosystem service provision,A,0,B
+insect pests,crop yield,A,0,B
+agricultural intensification,biodiversity,A,0,B
+water constraints,food production,A,0,B
+ocean acidification,sperm motility,A,0,B
+aquaculture,fishery,A,0,B
+corporate land grabs,livelihood resilience,A,0,B
+biodiversity,flood risk management,A,0,B
+agricultural intensification,bird communities,A,0,B
+water resource,yield quality,A,0,B
+heat stress,labour productivity,A,0,B
+forest structure variability,resilience,A,0,B
+land use change,local terrestrial biodiversity,A,0,B
+livestock production,ecosystem service provision,A,0,B
+agricultural intensification,cotton bollworms,A,0,B
+agroforestry,livelihood resilience,A,0,B
+gm crops,"farmer’s income, poverty",A,0,B
+agricultural intensification,water resource,A,0,B
+ocean acidification,cadmium accumulation,A,0,B
+higher temperature,rural-urban migration,A,0,B

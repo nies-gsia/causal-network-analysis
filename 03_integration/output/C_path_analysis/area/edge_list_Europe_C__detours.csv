@@ -1,0 +1,28 @@
+u,v,b_edge,alt_path_len,alt_path_nodes,alt_path_edge_origins,alt_uses_nonB_edge
+heat stress,livestock production,heat stress -> livestock production,3,heat stress -> flood -> drought -> livestock production,A ; A ; A+B,1
+extreme precipitation,drought,extreme precipitation -> drought,2,extreme precipitation -> flood -> drought,A+B ; A,1
+wildfire,biodiversity,wildfire -> biodiversity,3,wildfire -> land use change -> coastal erosion -> biodiversity,B ; A ; A,1
+drought,food security,drought -> food security,2,drought -> flood -> food security,A ; B,1
+drought,migration,drought -> migration,2,drought -> flood -> migration,A ; A+B,1
+drought,mortality,drought -> mortality,2,drought -> heat stress -> mortality,A+B ; A+B,1
+drought,crop yield,drought -> crop yield,2,drought -> flood -> crop yield,A ; B,1
+flood,livelihood,flood -> livelihood,2,flood -> migration -> livelihood,A+B ; B,1
+flood,vector-borne diseas,flood -> vector-borne diseas,5,flood -> drought -> wildfire -> biodiversity -> resilience -> vector-borne diseas,A ; B ; B ; B ; B,1
+flood,crop yield,flood -> crop yield,2,flood -> drought -> crop yield,A ; B,1
+land use change,wildfire,land use change -> wildfire,3,land use change -> coastal erosion -> biodiversity -> wildfire,A ; A ; B,1
+migration,human well-being,migration -> human well-being,2,migration -> mental health -> human well-being,A ; B,1
+resilience,food security,resilience -> food security,2,resilience -> poverty -> food security,A+B ; B,1
+fishery,livelihood,fishery -> livelihood,2,fishery -> aquaculture -> livelihood,A ; B,1
+sea-level rise,migration,sea-level rise -> migration,2,sea-level rise -> flood -> migration,A+B ; A+B,1
+fire weather,wildfire,fire weather -> wildfire,3,fire weather -> flood -> drought -> wildfire,A ; A ; B,1
+water resource,scarcity,water resource -> scarcity,4,water resource -> inland flooding -> flood -> drought -> scarcity,A ; A ; A ; B,1
+ocean acidification,aquaculture,ocean acidification -> aquaculture,2,ocean acidification -> fishery -> aquaculture,A+B ; A,1
+higher temperature,livestock production,higher temperature -> livestock production,2,higher temperature -> drought -> livestock production,B ; A+B,1
+higher temperature,malaria,higher temperature -> malaria,4,higher temperature -> storm -> extreme precipitation -> climatic suitability -> malaria,B ; B ; A ; A,1
+higher temperature,mortality,higher temperature -> mortality,2,higher temperature -> heat stress -> mortality,B ; A+B,1
+higher temperature,vector-borne diseas,higher temperature -> vector-borne diseas,3,higher temperature -> sea-level rise -> flood -> vector-borne diseas,B ; A+B ; B,1
+higher temperature,heat stress,higher temperature -> heat stress,2,higher temperature -> drought -> heat stress,B ; A+B,1
+snow,drought,snow -> drought,3,snow -> runoff -> flood -> drought,B ; B ; A,1
+storm,flood,storm -> flood,2,storm -> extreme precipitation -> flood,B ; A+B,1
+air conditioning,morbidity,air conditioning -> morbidity,4,air conditioning -> heat stress -> flood -> vector-borne diseas -> morbidity,B ; A ; B ; B,1
+air conditioning,mortality,air conditioning -> mortality,2,air conditioning -> heat stress -> mortality,B ; A+B,1

@@ -1,0 +1,26 @@
+u,v,b_edge,alt_path_len,alt_path_nodes,alt_path_edge_origins,alt_uses_nonB_edge
+migration,human well-being,migration -> human well-being,2,migration -> livelihood -> human well-being,A+B ; B,1
+livelihood,migration,livelihood -> migration,3,livelihood -> poverty -> armed conflict -> migration,A ; B ; A,1
+armed conflict,poverty,armed conflict -> poverty,3,armed conflict -> migration -> livelihood -> poverty,A ; A+B ; A,1
+poverty,food security,poverty -> food security,2,poverty -> crop yield -> food security,A ; B,1
+food security,malnutrition,food security -> malnutrition,3,food security -> livelihood -> poverty -> malnutrition,A+B ; A ; B,1
+food security,armed conflict,food security -> armed conflict,3,food security -> livelihood -> poverty -> armed conflict,A+B ; A ; B,1
+inequality,social vulnerability,inequality -> social vulnerability,2,inequality -> poverty -> social vulnerability,A+B ; B,1
+flood,sanitation,flood -> sanitation,3,flood -> livelihood -> poverty -> sanitation,A+B ; A ; B,1
+flood,crop yield,flood -> crop yield,3,flood -> livelihood -> poverty -> crop yield,A+B ; A ; A,1
+crop yield,food security,crop yield -> food security,3,crop yield -> livelihood -> poverty -> food security,A ; A ; B,1
+trade,food security,trade -> food security,3,trade -> livelihood -> poverty -> food security,B ; A ; B,1
+trade,livelihood,trade -> livelihood,2,trade -> food security -> livelihood,B ; A+B,1
+income,livelihood,income -> livelihood,2,income -> migration -> livelihood,B ; A+B,1
+income,poverty,income -> poverty,2,income -> inequality -> poverty,B ; A+B,1
+drought,crop yield,drought -> crop yield,3,drought -> livelihood -> poverty -> crop yield,A ; A ; A,1
+heat stress,mortality,heat stress -> mortality,4,heat stress -> livestock production -> food security -> livelihood -> mortality,B ; B ; A+B ; A,1
+livestock production,ghg emission,livestock production -> ghg emission,6,livestock production -> gdp -> income -> inequality -> food system -> resilience -> ghg emission,B ; B ; B ; A ; B ; A,1
+wildfire,mortality,wildfire -> mortality,4,wildfire -> biodiversity -> food security -> livelihood -> mortality,B ; B ; A+B ; A,1
+biodiversity,resilience,biodiversity -> resilience,5,biodiversity -> fishery -> income -> inequality -> food system -> resilience,B ; B ; B ; A ; B,1
+resilience,food security,resilience -> food security,2,resilience -> poverty -> food security,A+B ; B,1
+resilience,livelihood,resilience -> livelihood,2,resilience -> food security -> livelihood,B ; A+B,1
+fishery,livelihood,fishery -> livelihood,2,fishery -> food security -> livelihood,B ; A+B,1
+sea-level rise,coastal flooding,sea-level rise -> coastal flooding,2,sea-level rise -> flood -> coastal flooding,B ; A,1
+air conditioning,morbidity,air conditioning -> morbidity,9,air conditioning -> heat stress -> livestock production -> gdp -> income -> inequality -> food system -> resilience -> vector-borne diseas -> morbidity,B ; B ; B ; B ; B ; A ; B ; B ; B,1
+food system,livelihood,food system -> livelihood,2,food system -> food security -> livelihood,B ; A+B,1

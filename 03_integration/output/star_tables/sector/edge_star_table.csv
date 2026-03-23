@@ -1,0 +1,1266 @@
+﻿source,target,Cities_settlements_and_key_infrastructure,Food_fibre_and_other_ecosystem_products,Health_wellbeing_and_the_changing_structure_of_communities,Ocean_and_coastal_ecosystems_and_their_services,Poverty_livelihoods_and_sustainable_development,Terrestrial_and_freshwater_ecosystems_and_their_services,Water,support
+air conditioning,electricity,✓,✓,✓,✓,✓,✓,✓,7
+air conditioning,heat stress,✓,✓,✓,✓,✓,✓,✓,7
+air conditioning,morbidity,✓,✓,✓,✓,✓,✓,✓,7
+air conditioning,mortality,✓,✓,✓,✓,✓,✓,✓,7
+aridity,drought,✓,✓,✓,✓,✓,✓,✓,7
+aridity,wildfire,✓,✓,✓,✓,✓,✓,✓,7
+armed conflict,poverty,✓,✓,✓,✓,✓,✓,✓,7
+biodiversity,fishery,✓,✓,✓,✓,✓,✓,✓,7
+biodiversity,food security,✓,✓,✓,✓,✓,✓,✓,7
+biodiversity,resilience,✓,✓,✓,✓,✓,✓,✓,7
+biodiversity,tourism,✓,✓,✓,✓,✓,✓,✓,7
+biodiversity,wildfire,✓,✓,✓,✓,✓,✓,✓,7
+crop yield,food security,✓,✓,✓,✓,✓,✓,✓,7
+drought,crop yield,✓,✓,✓,✓,✓,✓,✓,7
+drought,food production,✓,✓,✓,✓,✓,✓,✓,7
+drought,food security,✓,✓,✓,✓,✓,✓,✓,7
+drought,heat stress,✓,✓,✓,✓,✓,✓,✓,7
+drought,livestock production,✓,✓,✓,✓,✓,✓,✓,7
+drought,migration,✓,✓,✓,✓,✓,✓,✓,7
+drought,mortality,✓,✓,✓,✓,✓,✓,✓,7
+drought,scarcity,✓,✓,✓,✓,✓,✓,✓,7
+drought,soil moisture,✓,✓,✓,✓,✓,✓,✓,7
+drought,tree mortality,✓,✓,✓,✓,✓,✓,✓,7
+drought,wildfire,✓,✓,✓,✓,✓,✓,✓,7
+extreme precipitation,drought,✓,✓,✓,✓,✓,✓,✓,7
+extreme precipitation,evapotranspiration,✓,✓,✓,✓,✓,✓,✓,7
+extreme precipitation,flood,✓,✓,✓,✓,✓,✓,✓,7
+extreme precipitation,runoff,✓,✓,✓,✓,✓,✓,✓,7
+extreme precipitation,wildfire,✓,✓,✓,✓,✓,✓,✓,7
+fishery,biodiversity,✓,✓,✓,✓,✓,✓,✓,7
+fishery,food security,✓,✓,✓,✓,✓,✓,✓,7
+fishery,income,✓,✓,✓,✓,✓,✓,✓,7
+fishery,livelihood,✓,✓,✓,✓,✓,✓,✓,7
+flood,crop yield,✓,✓,✓,✓,✓,✓,✓,7
+flood,food security,✓,✓,✓,✓,✓,✓,✓,7
+flood,housing,✓,✓,✓,✓,✓,✓,✓,7
+flood,inundation,✓,✓,✓,✓,✓,✓,✓,7
+flood,livelihood,✓,✓,✓,✓,✓,✓,✓,7
+flood,migration,✓,✓,✓,✓,✓,✓,✓,7
+flood,mortality,✓,✓,✓,✓,✓,✓,✓,7
+flood,sanitation,✓,✓,✓,✓,✓,✓,✓,7
+flood,transportation,✓,✓,✓,✓,✓,✓,✓,7
+flood,vector-borne diseas,✓,✓,✓,✓,✓,✓,✓,7
+flood,water quality,✓,✓,✓,✓,✓,✓,✓,7
+food security,armed conflict,✓,✓,✓,✓,✓,✓,✓,7
+food security,livelihood,✓,✓,✓,✓,✓,✓,✓,7
+food security,malnutrition,✓,✓,✓,✓,✓,✓,✓,7
+gdp,income,✓,✓,✓,✓,✓,✓,✓,7
+heat stress,livestock production,✓,✓,✓,✓,✓,✓,✓,7
+heat stress,mortality,✓,✓,✓,✓,✓,✓,✓,7
+higher temperature,air conditioning,✓,✓,✓,✓,✓,✓,✓,7
+higher temperature,aridity,✓,✓,✓,✓,✓,✓,✓,7
+higher temperature,biodiversity,✓,✓,✓,✓,✓,✓,✓,7
+higher temperature,dengue,✓,✓,✓,✓,✓,✓,✓,7
+higher temperature,drought,✓,✓,✓,✓,✓,✓,✓,7
+higher temperature,extinction,✓,✓,✓,✓,✓,✓,✓,7
+higher temperature,fishery,✓,✓,✓,✓,✓,✓,✓,7
+higher temperature,heat stress,✓,✓,✓,✓,✓,✓,✓,7
+higher temperature,labour productivity,✓,✓,✓,✓,✓,✓,✓,7
+higher temperature,livestock production,✓,✓,✓,✓,✓,✓,✓,7
+higher temperature,malaria,✓,✓,✓,✓,✓,✓,✓,7
+higher temperature,mortality,✓,✓,✓,✓,✓,✓,✓,7
+higher temperature,oxygen,✓,✓,✓,✓,✓,✓,✓,7
+higher temperature,phytoplankton,✓,✓,✓,✓,✓,✓,✓,7
+higher temperature,sea-level rise,✓,✓,✓,✓,✓,✓,✓,7
+higher temperature,snow,✓,✓,✓,✓,✓,✓,✓,7
+higher temperature,storm,✓,✓,✓,✓,✓,✓,✓,7
+higher temperature,vector-borne diseas,✓,✓,✓,✓,✓,✓,✓,7
+higher temperature,water temperature,✓,✓,✓,✓,✓,✓,✓,7
+higher temperature,wildfire,✓,✓,✓,✓,✓,✓,✓,7
+income,food security,✓,✓,✓,✓,✓,✓,✓,7
+income,inequality,✓,✓,✓,✓,✓,✓,✓,7
+income,inequity,✓,✓,✓,✓,✓,✓,✓,7
+income,livelihood,✓,✓,✓,✓,✓,✓,✓,7
+income,malnutrition,✓,✓,✓,✓,✓,✓,✓,7
+income,migration,✓,✓,✓,✓,✓,✓,✓,7
+income,poverty,✓,✓,✓,✓,✓,✓,✓,7
+land use change,ghg emission,✓,✓,✓,✓,✓,✓,✓,7
+land use change,wildfire,✓,✓,✓,✓,✓,✓,✓,7
+livelihood,human well-being,✓,✓,✓,✓,✓,✓,✓,7
+livelihood,migration,✓,✓,✓,✓,✓,✓,✓,7
+livestock production,food security,✓,✓,✓,✓,✓,✓,✓,7
+livestock production,gdp,✓,✓,✓,✓,✓,✓,✓,7
+livestock production,ghg emission,✓,✓,✓,✓,✓,✓,✓,7
+migration,human well-being,✓,✓,✓,✓,✓,✓,✓,7
+migration,livelihood,✓,✓,✓,✓,✓,✓,✓,7
+poverty,armed conflict,✓,✓,✓,✓,✓,✓,✓,7
+poverty,food security,✓,✓,✓,✓,✓,✓,✓,7
+poverty,hunger,✓,✓,✓,✓,✓,✓,✓,7
+poverty,malnutrition,✓,✓,✓,✓,✓,✓,✓,7
+poverty,sanitation,✓,✓,✓,✓,✓,✓,✓,7
+poverty,social vulnerability,✓,✓,✓,✓,✓,✓,✓,7
+resilience,food security,✓,✓,✓,✓,✓,✓,✓,7
+resilience,human well-being,✓,✓,✓,✓,✓,✓,✓,7
+resilience,livelihood,✓,✓,✓,✓,✓,✓,✓,7
+resilience,poverty,✓,✓,✓,✓,✓,✓,✓,7
+resilience,vector-borne diseas,✓,✓,✓,✓,✓,✓,✓,7
+runoff,flood,✓,✓,✓,✓,✓,✓,✓,7
+sea-level rise,coastal flooding,✓,✓,✓,✓,✓,✓,✓,7
+sea-level rise,flood,✓,✓,✓,✓,✓,✓,✓,7
+sea-level rise,inundation,✓,✓,✓,✓,✓,✓,✓,7
+sea-level rise,migration,✓,✓,✓,✓,✓,✓,✓,7
+sea-level rise,storm surge,✓,✓,✓,✓,✓,✓,✓,7
+snow,drought,✓,✓,✓,✓,✓,✓,✓,7
+snow,glacier,✓,✓,✓,✓,✓,✓,✓,7
+snow,runoff,✓,✓,✓,✓,✓,✓,✓,7
+storm,extreme precipitation,✓,✓,✓,✓,✓,✓,✓,7
+storm,flood,✓,✓,✓,✓,✓,✓,✓,7
+storm surge,flood,✓,✓,✓,✓,✓,✓,✓,7
+tourism,livelihood,✓,✓,✓,✓,✓,✓,✓,7
+transportation,energy demand,✓,✓,✓,✓,✓,✓,✓,7
+transportation,tourism,✓,✓,✓,✓,✓,✓,✓,7
+transportation,trade,✓,✓,✓,✓,✓,✓,✓,7
+vector-borne diseas,morbidity,✓,✓,✓,✓,✓,✓,✓,7
+vector-borne diseas,mortality,✓,✓,✓,✓,✓,✓,✓,7
+wildfire,biodiversity,✓,✓,✓,✓,✓,✓,✓,7
+wildfire,ghg emission,✓,✓,✓,✓,✓,✓,✓,7
+wildfire,land use change,✓,✓,✓,✓,✓,✓,✓,7
+wildfire,mortality,✓,✓,✓,✓,✓,✓,✓,7
+wildfire,smoke,✓,✓,✓,✓,✓,✓,✓,7
+wildfire,tree mortality,✓,✓,✓,✓,✓,✓,✓,7
+trade,food security,✓,✓,✓,✓,✓,,✓,6
+trade,livelihood,✓,✓,✓,✓,✓,,✓,6
+energy demand,ghg emission,✓,,✓,✓,✓,,✓,5
+inequality,livelihood,,✓,✓,✓,✓,,✓,5
+inequality,poverty,,✓,✓,✓,✓,,✓,5
+inequality,social vulnerability,,✓,✓,✓,✓,,✓,5
+inequity,poverty,,✓,✓,✓,✓,,✓,5
+water resource,scarcity,✓,✓,,,,✓,✓,4
+deforestation,ghg emission,,✓,,,✓,✓,,3
+deforestation,land use change,,✓,,,✓,✓,,3
+ozone,mortality,,✓,✓,,,✓,,3
+agroforestry,biodiversity,,✓,,,,,✓,2
+agroforestry,food security,,✓,,,,,✓,2
+agroforestry,land use change,,✓,,,,,✓,2
+agroforestry,livelihood,,✓,,,,,✓,2
+air pollution,mortality,✓,,✓,,,,,2
+aquaculture,fishery,,✓,,✓,,,,2
+aquaculture,livelihood,,✓,,✓,,,,2
+armed conflict,migration,,✓,,,✓,,,2
+biodiversity,flood risk management,,✓,,,,✓,,2
+desertification,food security,,✓,,,,,✓,2
+desertification,ghg emission,,✓,,,,,✓,2
+drought,armed conflict,,✓,✓,,,,,2
+drought,income,,,✓,,✓,,,2
+drought,livelihood,,✓,,,✓,,,2
+drought,respiratory health,,,,,✓,✓,,2
+drought,yield losses,,✓,,,,,✓,2
+extreme precipitation,food security,,,✓,,✓,,,2
+extreme precipitation,higher temperature,,,✓,,,✓,,2
+extreme precipitation,sediment load,,,,,,✓,✓,2
+fire weather,wildfire,,,,,,✓,✓,2
+fisheries management,food security,,✓,,✓,,,,2
+fishery,aquaculture,,✓,,✓,,,,2
+flood risk management,flood,,✓,,,,✓,,2
+food system,food security,,✓,,,✓,,,2
+food system,livelihood,,✓,,,✓,,,2
+food system,resilience,,✓,,,✓,,,2
+heat stress,crop yield,,✓,,,,,✓,2
+heat stress,labour capacity,✓,✓,,,,,,2
+heat stress,labour productivity,✓,✓,,,,,,2
+higher temperature,extreme precipitation,✓,,,,,✓,,2
+higher temperature,vegetation changes,,,,,,✓,✓,2
+mental health,human well-being,,,✓,,✓,,,2
+mobility,migration,,,✓,,✓,,,2
+ocean acidification,aquaculture,,✓,,✓,,,,2
+ocean acidification,fishery,,✓,,✓,,,,2
+ozone,air quality,,✓,✓,,,,,2
+storm,migration,,,✓,,✓,,,2
+wildfire,water resource,,,,,,✓,✓,2
+abrupt environmental transition,ecosystem resilience,,,,✓,,,,1
+acidification conditions,fisheries management,,,,✓,,,,1
+"addition, migration",livelihood,,,,,✓,,,1
+adequate diets,malnutrition,,,✓,,,,,1
+afforestation strategies,biodiversity,,,,,,✓,,1
+aflatoxin contamination,cold storage,,✓,,,,,,1
+agricultural drought,food production,,,,,,,✓,1
+agricultural intensification,agricultural productivity,,✓,,,,,,1
+agricultural intensification,biodiversity,,✓,,,,,,1
+agricultural intensification,bird communities,,✓,,,,,,1
+agricultural intensification,cotton bollworms,,✓,,,,,,1
+agricultural intensification,food security,,✓,,,,,,1
+agricultural intensification,livelihood,,✓,,,,,,1
+agricultural intensification,microbial network complexity,,✓,,,,,,1
+agricultural intensification,water pollution,,✓,,,,,,1
+agricultural intensification,water resource,,✓,,,,,,1
+agricultural land deals,land use change,,✓,,,,,,1
+agroecological practices,crop yield,,✓,,,,,,1
+agroecological practices,food security,,✓,,,,,,1
+agroforestry,agronomic practices,,,,,,,✓,1
+agroforestry,crop systems,,,,,,,✓,1
+agroforestry,farm irrigation,,,,,,,✓,1
+agroforestry,livelihood resilience,,✓,,,,,,1
+agroforestry,riverine floods,,,,,,,✓,1
+agroforestry,water management,,,,,,,✓,1
+agronomic practices,agroforestry,,,,,,,✓,1
+agronomic practices,water management,,,,,,,✓,1
+air pollution,carbon storage,,,,,,✓,,1
+air pollution,future mortality levels,,,✓,,,,,1
+air pollution,respiratory health,,,✓,,,,,1
+air quality,pm,,,✓,,,,,1
+algal blooms,water quality,,,,,,,✓,1
+alternative crops/species/harvest,food availability,,✓,,,,,,1
+amphibian fungal panzootic,biodiversity,,,,,,✓,,1
+and mhws,reef growth,,,,✓,,,,1
+anthropogenic co,ocean temperature,,,,✓,,,,1
+anthropogenic disturbance,disease incidence,,,,,,✓,,1
+aquaculture,agroforestry,,✓,,,,,,1
+aquaculture,algal blooms,,✓,,,,,,1
+aquaculture,diversification practices,,✓,,,,,,1
+aquaculture,drought,,✓,,,,,,1
+aquaculture,ecological changes,,,,✓,,,,1
+aquaculture,food security,,✓,,,,,,1
+aquaculture,income,,,,✓,,,,1
+aquaculture,lobster fishery,,,,✓,,,,1
+aquaculture,responsive mpas,,,,✓,,,,1
+aridity,tree mortality,,,,,,✓,,1
+armed conflict,civil unrest,,,✓,,,,,1
+armed conflict,gender norms,,,✓,,,,,1
+armed conflict,healthy food,,,✓,,,,,1
+armed conflict,intra-state conflicts,,,✓,,,,,1
+armed conflict,labour capacity,,,,,✓,,,1
+artificial marsh,coastal erosion,,,,✓,,,,1
+atmospheric co,canopy structure,,,,,,✓,,1
+atmospheric co,global land carbon sink,,,,,,✓,,1
+atmospheric co,shrub growth,,,,,,✓,,1
+atmospheric co,vegetation changes,,,,,,✓,,1
+average ambient temperature,salmonella infections,,,✓,,,,,1
+average temperature,suicide rates,,,✓,,,,,1
+bark beetles,water resource,,,,,,✓,,1
+brackish aquaculture,coastal flooding,,✓,,,,,,1
+brackish aquaculture,freshwater availablility,,✓,,,,,,1
+carbon capture,water security,,,,,,,✓,1
+carbon dioxide,ecosystem integrity,,,,,,✓,,1
+carbon dioxide,malnutrition,,,✓,,,,,1
+carbon dioxide,nutritional quality,,,✓,,,,,1
+carbon dioxide,protein,,,✓,,,,,1
+carbon payments,redd+,,✓,,,,,,1
+carbon storage,heat stress,,,,,,✓,,1
+cash transfers,food security,,,✓,,,,,1
+chemical emissions,water quality,,,,,,,✓,1
+cholera dengue,higher temperature,,,,,,✓,,1
+co-occurring ocean warming ameliorates,ocean acidification,,,,✓,,,,1
+coastal aquaculture,animal escapees,,✓,,,,,,1
+coastal aquaculture,land competition,,✓,,,,,,1
+coastal defences,sediment supply,,,,✓,,,,1
+coastal ecosystems,biodiversity,,,,✓,,,,1
+coastal ecosystems,ecosystem shifts,,,,✓,,,,1
+coastal ecosystems,food provision,,,,✓,,,,1
+coastal ecosystems,livelihood,,,,✓,,,,1
+coastal ecosystems,ocean temperature,,,,✓,,,,1
+coastal ecosystems,saturation states,,,,✓,,,,1
+coastal ecosystems,water oxygen,,,,✓,,,,1
+coastal erosion,migration,,,,,✓,,,1
+coastal erosion,sand dunes,,,,✓,,,,1
+coastal erosion,wildfire,,,✓,,,,,1
+coastal eutrophication,oxygen loss,,,,✓,,,,1
+coastal eutrophication,‘dead zones,,,,✓,,,,1
+coastal flooding,coastal erosion,,,,,,✓,,1
+coastal flooding,coastal flooding,✓,,,,,,,1
+cold waves,energy demand,✓,,,,,,,1
+cold waves,gas production,✓,,,,,,,1
+cold waves,higher regional variability,✓,,,,,,,1
+cold waves,mortality,✓,,,,,,,1
+cold weather,mortality,✓,,,,,,,1
+cold-water coral,survival,,,,✓,,,,1
+cold-water corals,marine heatwave,,,,✓,,,,1
+conventional zoning,land use change,✓,,,,,,,1
+coral bleaching,biotic homogenization,,,,✓,,,,1
+coral bleaching,water security,,,,,✓,,,1
+corporate land grabs,livelihood resilience,,✓,,,,,,1
+crop damage,food production,,✓,,,,,,1
+crop failure,food security,,,,,✓,,,1
+crop failure,imminent food shortage,,,,,✓,,,1
+crop failure,livelihood shifts,,,,,✓,,,1
+crop failures,food security,,,✓,,,,,1
+crop species,food quality,,✓,,,,,,1
+crop systems,farm irrigation,,,,,,,✓,1
+crop systems,water management,,,,,,,✓,1
+crop yield,aridity,,✓,,,,,,1
+crop yield,chronic poverty,,,,,✓,,,1
+crop yield,housing stock,,,,,✓,,,1
+crop yield,livelihood,,,,,✓,,,1
+crop yield,malnutrition,,,,,✓,,,1
+cropping pattern,agronomic practices,,,,,,,✓,1
+cropping pattern,financial incentives,,,,,,,✓,1
+cropping pattern,local knowledge,,,,,,,✓,1
+cropping pattern,urban water,,,,,,,✓,1
+cropping pattern,water management,,,,,,,✓,1
+cryosphere runoff,water quality,,,,,,,✓,1
+cryospheric changes,hydropower production,,,,,,,✓,1
+cultural ecosystem services,biodiversity,,,,✓,,,,1
+cultural heritage,livelihood,,,,,✓,,,1
+current emissions pathways,migration,,,✓,,,,,1
+cyclones,ecosystem shifts,,,,✓,,,,1
+cyclonic storms,flood,,,,,,,✓,1
+deforestation,biome shifts,,,,,,✓,,1
+deforestation,carbon emissions,,,,,,✓,,1
+deforestation,extensive forest dieback,,,,,,✓,,1
+deforestation,extreme precipitation,,,,,,✓,,1
+deforestation,forest fires,,,,,,✓,,1
+deforestation,higher temperature,,,,,,✓,,1
+deforestation,inter-decadal cycles,,,,,,✓,,1
+deforestation,malaria,,,,,✓,,,1
+deforestation,resilience,,✓,,,,,,1
+deforestation,snow albedo,,,,,,✓,,1
+deforestation,traceability,,,,,✓,,,1
+deforestation,tree mortality,,,,,,✓,,1
+deforestation,tree planting,,,,,,✓,,1
+deforestation,unaccounted carbon losses,,,,,,✓,,1
+deforestation,vegetation changes,,,,,,✓,,1
+deforestation,water resource,,,,,,✓,,1
+deforestation,wildfire,,,,,,✓,,1
+demographic change,ghg emission,,,✓,,,,,1
+demographic change,respiratory disease,,,✓,,,,,1
+desertification,migration,,,,,,,✓,1
+dietary change,ghg emission,,,,,,,✓,1
+direct air capture,ghg emission,,,,,,,✓,1
+disease vectors,biodiversity,,✓,,,,,,1
+displace people,water resource,,,,,,✓,,1
+dominant invasive species,mortality,,,,✓,,,,1
+drainage,flood,,,,,,,✓,1
+drought,aflatoxin contamination,,✓,,,,,,1
+drought,atmospheric co,,✓,,,,,,1
+drought,availability change,,,,,,,✓,1
+drought,biodiversity,,✓,,,,,,1
+drought,biome shifts,,,,,,✓,,1
+drought,canopy cover,,,,,,✓,,1
+drought,carbon cycling,,,,,,✓,,1
+drought,carbon dioxide dynamics,,,,,,✓,,1
+drought,charcoal production,,,,,✓,,,1
+drought,children’s growth,,,,,✓,,,1
+drought,coastal erosion,,,,,,✓,,1
+drought,crop fertility,,,,,✓,,,1
+drought,distributional effect,,,,,✓,,,1
+drought,drought severity,,,,,,,✓,1
+drought,ecosystem service provision,,✓,,,,,,1
+drought,energy production,,,,,,,✓,1
+drought,et demand,,,,,,,✓,1
+drought,extinction,,,,,,✓,,1
+drought,fatalities,,,,,✓,,,1
+drought,fire activity,,,,,,✓,,1
+drought,fire seasons,,,,,,✓,,1
+drought,floods,✓,,,,,,,1
+drought,food availability,,✓,,,,,,1
+drought,food imports,,,,,✓,,,1
+drought,forest insects,,,,,,✓,,1
+drought,glacier runoff,,,,,,,✓,1
+drought,global land area,,,,,,,✓,1
+drought,global production,,,,,,,✓,1
+drought,groundwater,,,,,,,✓,1
+drought,habitat degradation,,,,,✓,,,1
+drought,hemorrhagic disease,,,,,,✓,,1
+drought,high-canopy foliage dieback,,,,,,✓,,1
+drought,higher post-harvest losses,,✓,,,,,,1
+drought,infectious diseases,,✓,,,,,,1
+drought,infrastructure damage,,,,,,✓,,1
+drought,inter-ethnic trust,,,,,,,✓,1
+drought,intermittent rivers,,,,,,✓,,1
+drought,livelihood assets,,,✓,,,,,1
+drought,lower dietary diversity,,✓,,,,,,1
+drought,mental health,,,✓,,,,,1
+drought,near-shore fishpond productivity,,✓,,,,,,1
+drought,opportunistic pathogens,,,✓,,,,,1
+drought,persistent drought,,,,,,,✓,1
+drought,pest insect fitness,✓,,,,,,,1
+drought,pollutant concentration,✓,,,,,,,1
+drought,population movement,✓,,,,,,,1
+drought,rainforest soil biogeochemistry,,,,,,✓,,1
+drought,river dilution capacities,,,,,,,✓,1
+drought,river habitat diversity,,,,,,✓,,1
+drought,soil erosion,,,,,,,✓,1
+drought,suicide,,,✓,,,,,1
+drought,summer fires,,,,,,✓,,1
+drought,total population,,,,,✓,,,1
+drought,transpiration,,✓,,,,,,1
+drought,tree growth,,,,,,✓,,1
+drought,urban trees,✓,,,,,,,1
+drought,water application rates,,,,,,,✓,1
+drought,water pollution,,,,,,,✓,1
+drought,water quality,,,,,,✓,,1
+drought,water resource,,,,,,✓,,1
+drought,water retention time,,,,,,✓,,1
+drought,water scarcity,✓,,,,,,,1
+drought,water withdrawals,,,,,,,✓,1
+drought,wheat yield,,,,,,,✓,1
+drought extremes,biodiversity,,,,,,✓,,1
+drought hazards,urban land,✓,,,,,,,1
+drought impacts,yield projections,,✓,,,,,,1
+drought months,migration,✓,,,,,,,1
+droughts,livelihood,,,,,✓,,,1
+droughts,water resource,✓,,,,,,,1
+droughts groundwater,sediment load,,,,,,,✓,1
+dry and wet scenarios,hydropower production,,,,,,,✓,1
+dust storms,cardiovascular diseases,,,✓,,,,,1
+dust storms,reduction targets,,,✓,,,,,1
+ecological restoration,biodiversity,,✓,,,,,,1
+ecological restoration,resource depletion,,✓,,,,,,1
+ecosystem alteration,food system,,,,,✓,,,1
+ecosystem health,health systems,,,✓,,,,,1
+efficient irrigation,soil moisture,,,,,,,✓,1
+emission-reduction schemes,carbon emissions,,,,,,✓,,1
+emissions,air quality,,,✓,,,,,1
+emissions,armed conflict,,,✓,,,,,1
+emissions,climate-sensitive diseases,,,✓,,,,,1
+emissions,ghg emission,,,✓,,,,,1
+emissions,nutrient pollution,,,,✓,,,,1
+employment,gender inequities,,✓,,,,,,1
+employment,income,,✓,,,,,,1
+employment,livelihood,,✓,,,,,,1
+energy efficiency,air quality,,,✓,,,,,1
+environmental oxygen availability,metabolic rates,,,,✓,,,,1
+ethnic exclusion,armed conflict,,,,,✓,,,1
+europe floods,extreme precipitation,,,✓,,,,,1
+eutrophic coastal wetlands,algal blooms,,,,,,,✓,1
+eutrophication,biodiversity,,,,✓,,,,1
+eutrophication,ecosystem resilience,,,,✓,,,,1
+eutrophication,estuarine oxygen content,,,,✓,,,,1
+eutrophication,fishery,,,,✓,,,,1
+eutrophication,macro-organism abundance,,,,✓,,,,1
+evaporation,fresh groundwater,,,,,,,✓,1
+evaporation,heat stress,,,,,,✓,,1
+evaporation,transpiration,,,,,,✓,,1
+evolutionary rescue,extinction,,,,,,✓,,1
+extensive tree-planting,biodiversity,,,,,,✓,,1
+extensive tree-planting,carbon losses,,,,,,✓,,1
+extinction,ecosystem integrity,,,,,,✓,,1
+extinction,functional diversity,,,,✓,,,,1
+extreme cold events,mortality,,,,,✓,,,1
+extreme precipitation,aquaculture feed,,✓,,,,,,1
+extreme precipitation,cholera,,,,,,✓,,1
+extreme precipitation,coastal flooding,,,,,,,✓,1
+extreme precipitation,diarrhoea,,,,,,,✓,1
+extreme precipitation,diarrhoeal diseases,,,✓,,,,,1
+extreme precipitation,diet diversity,,,✓,,,,,1
+extreme precipitation,disease geography,,,,,,✓,,1
+extreme precipitation,disease incidence,,,,,,✓,,1
+extreme precipitation,downslope range shifts,,,,,,✓,,1
+extreme precipitation,ecosystem carbon loss,,,,,,✓,,1
+extreme precipitation,extinction,,,,,,✓,,1
+extreme precipitation,focal outbreaks,,,,,,✓,,1
+extreme precipitation,food availability,,,,,,✓,,1
+extreme precipitation,food production,,,,,,,✓,1
+extreme precipitation,fresh groundwater,,,,,,,✓,1
+extreme precipitation,global land area,✓,,,,,,,1
+extreme precipitation,hydropower production,,,,,,,✓,1
+extreme precipitation,infrastructural damage,,,,,,,✓,1
+extreme precipitation,infrastructure degradation,✓,,,,,,,1
+extreme precipitation,land erosion,,,,,,✓,,1
+extreme precipitation,leptospirosis,,,✓,,,,,1
+extreme precipitation,mining operations,,,,,,,✓,1
+extreme precipitation,mobility,,,,,✓,,,1
+extreme precipitation,peatland area,,,,,,✓,,1
+extreme precipitation,pluvial floods,,,,,,,✓,1
+extreme precipitation,polluted runoff,✓,,,,,,,1
+extreme precipitation,population dynamics,,,,,,✓,,1
+extreme precipitation,precipitation change,,,,,,,✓,1
+extreme precipitation,precipitation variability,,,,,,,✓,1
+extreme precipitation,range boundary,,,,,,✓,,1
+extreme precipitation,respiratory health,,,✓,,,,,1
+extreme precipitation,river discharge,,,,,,,✓,1
+extreme precipitation,river flooding,,,,,,,✓,1
+extreme precipitation,river water,,,,,,,✓,1
+extreme precipitation,sea-level rise,,✓,,,,,,1
+extreme precipitation,seasonal range suitability,,,,,,✓,,1
+extreme precipitation,sediment loads,,,,,,,✓,1
+extreme precipitation,soil erosion,,,,,,,✓,1
+extreme precipitation,soil moisture,,,,,,,✓,1
+extreme precipitation,soil stability,,,,,,✓,,1
+extreme precipitation,solar ultraviolet inactivation,,,✓,,,,,1
+extreme precipitation,stocking rate,,✓,,,,,,1
+extreme precipitation,typhoid fever,,,✓,,,,,1
+extreme precipitation,water cycle,,,,,,,✓,1
+extreme precipitation,water extent,,,,,,✓,,1
+extreme precipitation,water quality,,,,,,,✓,1
+extreme precipitation,water security,,,,,,,✓,1
+extreme precipitation,water temperature,,,,,,✓,,1
+extreme precipitation,weather regimes,,,,,,,✓,1
+extreme precipitation,yields,,,,,,,✓,1
+extreme temperature days,energy production,,,,,,,✓,1
+extreme warming event,biodiversity,,,,✓,,,,1
+extreme wave,drought,,✓,,,,,,1
+extreme weather,drought,,,✓,,,,,1
+extreme weather,flood,,,✓,,,,,1
+farm irrigation,agroforestry,,,,,,,✓,1
+farm irrigation,agronomic practices,,,,,,,✓,1
+farm irrigation,capacity building,,,,,,,✓,1
+farm irrigation,cropping pattern,,,,,,,✓,1
+farm irrigation,urban water,,,,,,,✓,1
+farm irrigation,water management,,,,,,,✓,1
+fire ignition,land use change,,,,,,✓,,1
+fire management,wildfire,,,,,,✓,,1
+fisheries management,fishery,,,,✓,,,,1
+fishery,agricultural outputs,,✓,,,,,,1
+fishery,agricultural productivity,,✓,,,,,,1
+fishery,blue carbon sequestration,,,,✓,,,,1
+fishery,ecosystem management,,,,✓,,,,1
+fishery,fish stocks,,✓,,,,,,1
+fishery,flood risk management,,✓,,,,,,1
+fishery,illegal fishing activities,,✓,,,,,,1
+fishery,marine ecosystem production,,✓,,,,,,1
+fishery,migration,,✓,,,,,,1
+fishery,upwelling events,,,,✓,,,,1
+fishing areas,food security,,✓,,,,,,1
+flood,coastal erosion,,,,,✓,,,1
+flood,coastal flooding,,,,,✓,,,1
+flood,country’s gdp,,,,,✓,,,1
+flood,decade-long poverty reduction,,,,,✓,,,1
+flood,dioxin,,,✓,,,,,1
+flood,disabled populations,,,,,,,✓,1
+flood,drought,,,✓,,,,,1
+flood,electricity services,✓,,,,,,,1
+flood,electricity supply disruptions,✓,,,,,,,1
+flood,emergency responses,,,✓,,,,,1
+flood,flood waters,✓,,,,,,,1
+flood,food production,,,✓,,,,,1
+flood,gastrointestinal illness,,,,,,,✓,1
+flood,gdp,,,,,,,✓,1
+flood,home values,✓,,,,,,,1
+flood,land use change,✓,,,,,,,1
+flood,landslides,,,,,,,✓,1
+flood,mental health,,,✓,,,,,1
+flood,mobility,,,,,✓,,,1
+flood,nine key livelihood resources,,,,,✓,,,1
+flood,organic pollutants,,,✓,,,,,1
+flood,railway assets,✓,,,,,,,1
+flood,resilience,,,✓,,,,,1
+flood,river flooding,,,,,,,✓,1
+flood,road blockages,✓,,,,,,,1
+flood,sanitation infrastructure,✓,,,,,,,1
+flood,social disruptions,,,✓,,,,,1
+flood,supply chains,✓,,,,,,,1
+flood,traffic management,✓,,,,,,,1
+flood,transport networks,✓,,,,,,,1
+flood,urban flood damage,✓,,,,,,,1
+flood,urban water,,,,,,,✓,1
+flood,vector breeding,,,✓,,,,,1
+flood,wildfire,,,✓,,,,,1
+flood-resistant seed varieties,irrigation,,,,,,,✓,1
+food availability,fish growth,,✓,,,,,,1
+food system,employment,,✓,,,,,,1
+food utilisation,food security,,,✓,,,,,1
+forage,livestock production,,,,,,,✓,1
+forage resources,livestock production,,✓,,,,,,1
+forest disturbance,landscape temperature,,,,,,✓,,1
+forest disturbance,water resource,,,,,,✓,,1
+forest insect pests,mortality,,,,,,✓,,1
+forest insect pests,tree mortality,,,,,,✓,,1
+forest management systems,biodiversity,,,,,,✓,,1
+forest restoration,biodiversity,,,,,,✓,,1
+forest restoration,water yield,,,,,,✓,,1
+forest structure variability,resilience,,✓,,,,,,1
+forestry interventions,soil erosion,,,,,,,✓,1
+fresh groundwater,crop yield,,,,,,,✓,1
+fresh groundwater,doc concentrations,,,,,,,✓,1
+fresh groundwater,extinction,,,,,,,✓,1
+fresh groundwater,irrigation,,,,,,,✓,1
+fresh groundwater,poverty,,,,,,,✓,1
+fresh groundwater,spring boxes,,,,,,,✓,1
+fresh groundwater,water quality,,,,,,✓,,1
+full irrigation,yields,,,,,,,✓,1
+fund r&d,biodiversity,,✓,,,,,,1
+future climate scenarios,beach fauna,,,,✓,,,,1
+future urbanisation,higher temperature,✓,,,,,,,1
+future wet season rainfall,water resource,,,,,,,✓,1
+ghg emission,carbon sequestration,,,,,✓,,,1
+ghg emission,extreme precipitation,,,,,,,✓,1
+ghg emission,ocean warming,,,,✓,,,,1
+glacier retreat,crop yield,,,,,✓,,,1
+glacier retreat,cultural heritage,,,,,✓,,,1
+glacier retreat,hydropower production,,,,,,,✓,1
+glacier retreat,river discharge,,,,,,,✓,1
+glacier retreat,water quality,,,,,,,✓,1
+glacier runoff,harvest failure,,,,,,,✓,1
+glacier water,flood,,,,,,,✓,1
+global food riots,food security,,,✓,,,,,1
+gm crops,"farmer’s income, poverty",,✓,,,,,,1
+gm crops,food security,,✓,,,,,,1
+gm crops,workload,,✓,,,,,,1
+gm traits,food security,,✓,,,,,,1
+gmsl,resilience,,,,✓,,,,1
+green grabbing,food security,,✓,,,,,,1
+green infrastructure,flood,✓,,,,,,,1
+green infrastructure,heat stress,✓,,,,,,,1
+green spaces,evapotranspiration,,,,,,✓,,1
+green spaces,urban forests,,,,,,✓,,1
+green stormwater infrastructure,extreme precipitation,✓,,,,,,,1
+green water anomalies,crop yield,,,,,,,✓,1
+groundwater,irrigation,,,,,,,✓,1
+groundwater,water resource,,,,,,,✓,1
+groundwater,water storage,,,,,,,✓,1
+gsat increase,extinction,,,,,,✓,,1
+habitat,biodiversity,,,,,,✓,,1
+habitat,extinction,,,,,,✓,,1
+habitat,freshwater population extinctions,,,,,,✓,,1
+habitat,range shifts,,,,✓,,,,1
+habitat modification,extinction,,,,,,,✓,1
+habitat restoration,livelihood,,,,✓,,,,1
+harmful algae blooms,coastal ecosystem services,,,,✓,,,,1
+harmful algal blooms,aquaculture,,,,✓,,,,1
+harmful algal blooms,differential mortality,,,,✓,,,,1
+harmful algal blooms,fisheries closures,,,,✓,,,,1
+harmful algal blooms,fishery,,,,✓,,,,1
+harmful algal blooms,pathogenic organisms,,,,✓,,,,1
+health systems,resilience,,,✓,,,,,1
+healthcare systems,mental health,,,✓,,,,,1
+heat islands,mortality,,,,,✓,,,1
+heat stress,agricultural labour capacity,,,✓,,,,,1
+heat stress,air quality,,,✓,,,,,1
+heat stress,aridity,,,,,,✓,,1
+heat stress,beef production,,✓,,,,,,1
+heat stress,canopy temperatures,,,,,,,✓,1
+heat stress,cardiovascular disease,,,✓,,,,,1
+heat stress,cardiovascular diseases,,,✓,,,,,1
+heat stress,displacement patterns,,,✓,,,,,1
+heat stress,economic productivity,✓,,,,,,,1
+heat stress,electricity spot markets,✓,,,,,,,1
+heat stress,food shocks,,✓,,,,,,1
+heat stress,food supply,,✓,,,,,,1
+heat stress,grassland quality,,✓,,,,,,1
+heat stress,greater soil moisture deficit,,,,,,✓,,1
+heat stress,habitat,,,✓,,,,,1
+heat stress,hospitalisations,,,✓,,,,,1
+heat stress,income,,,✓,,,,,1
+heat stress,lateral carbon,,,,,,✓,,1
+heat stress,long-term human migration,✓,,,,,,,1
+heat stress,longer droughts,✓,,,,,,,1
+heat stress,malnutrition,,,✓,,,,,1
+heat stress,mental health,,,✓,,,,,1
+heat stress,migration intentions,,,✓,,,,,1
+heat stress,milk production,,✓,,,,,,1
+heat stress,morbidity,✓,,,,,,,1
+heat stress,obesity,,,✓,,,,,1
+heat stress,perennial rivers,,,,,,✓,,1
+heat stress,person-days,,,✓,,,,,1
+heat stress,preterm birth,,,✓,,,,,1
+heat stress,racial inequities,,✓,,,,,,1
+heat stress,respiratory health,,,✓,,,,,1
+heat stress,thermal regime,,,,,,✓,,1
+heat stress,thermal tolerance,,,,✓,,,,1
+heat stress,urban heat island effects,✓,,,,,,,1
+heat stress,vector development,,,,,,✓,,1
+heat stress,water scarcity,✓,,,,,,,1
+heat stress,water security,,,✓,,,,,1
+herbivorous species,wildfire,,,,,,✓,,1
+high emissions scenarios,dengue,,,✓,,,,,1
+high emissions scenarios,salmonellosis,,,✓,,,,,1
+high emissions/low development scenarios,migration,,,✓,,,,,1
+high endemism,water resource,,,,,,,✓,1
+high-emission scenario,wildfire,,,,,,✓,,1
+higher emission scenarios,cardiovascular diseases,,,✓,,,,,1
+higher sea levels,water security,,,,,,,✓,1
+higher temperature,accidents,,,✓,,,,,1
+higher temperature,adaptive management,,,,✓,,,,1
+higher temperature,agricultural expansion losses,,,,,,✓,,1
+higher temperature,air pollution,,,✓,,,,,1
+higher temperature,annual mean frozen volume,,,,,,,✓,1
+higher temperature,armed conflict,,,✓,,,,,1
+higher temperature,asylum applications,,,,,,,✓,1
+higher temperature,atmospheric co,,,,,,✓,,1
+higher temperature,average coral-colony size,,,,✓,,,,1
+higher temperature,barnacle recruitment,,,,✓,,,,1
+higher temperature,biogeographic ranges,,,,✓,,,,1
+higher temperature,biome shifts,,,,,,✓,,1
+higher temperature,cardiovascular diseases,,,✓,,,,,1
+higher temperature,cardiovascular emergency hospitalizations,,,✓,,,,,1
+higher temperature,chalky grains,,✓,,,,,,1
+higher temperature,daily hospitalisation,,,✓,,,,,1
+higher temperature,demographic trends,,,✓,,,,,1
+higher temperature,diarrhoeal diseases,,,✓,,,,,1
+higher temperature,diet diversity,,,✓,,,,,1
+higher temperature,disease transmission,,,,,,✓,,1
+higher temperature,ecosystem carbon loss,,,,,,✓,,1
+higher temperature,ectotherm survival,,,,✓,,,,1
+higher temperature,emergency transportation,,,✓,,,,,1
+higher temperature,exam educational performance,,,,,✓,,,1
+higher temperature,extirpation,,,,✓,,,,1
+higher temperature,fiber,,,,,,✓,,1
+higher temperature,fish reproduction,,,,,✓,,,1
+higher temperature,food production,,✓,,,,,,1
+higher temperature,food-borne diseases,,,✓,,,,,1
+higher temperature,future migration,,,✓,,,,,1
+higher temperature,future spatial distribution,,,,✓,,,,1
+higher temperature,global crop production losses,,✓,,,,,,1
+higher temperature,global economic productivity,✓,,,,,,,1
+higher temperature,global population exposure,,,,,,✓,,1
+higher temperature,grape quality,,✓,,,,,,1
+higher temperature,habitat,,,,,,✓,,1
+higher temperature,herbivorous species,,,,✓,,,,1
+higher temperature,labor supply,,,,,✓,,,1
+higher temperature,labour supply,,,,,✓,,,1
+higher temperature,lower emissions,,,,,,✓,,1
+higher temperature,mental health,,,✓,,,,,1
+higher temperature,metabolic rates,,,,✓,,,,1
+higher temperature,migration,,,,,✓,,,1
+higher temperature,myocardial infarction,,,✓,,,,,1
+higher temperature,non-cholera diarrhoea,,,,,,✓,,1
+higher temperature,oxygen availability,,,,✓,,,,1
+higher temperature,ozone,,,✓,,,,,1
+higher temperature,partner violence,,,✓,,,,,1
+higher temperature,physical fitness,,,✓,,,,,1
+higher temperature,phytoplankton diversity,,,,✓,,,,1
+higher temperature,poor body condition,,,,,,✓,,1
+higher temperature,post-harvest loss,,✓,,,,,,1
+higher temperature,poverty,,,,,✓,,,1
+higher temperature,power system costs,✓,,,,,,,1
+higher temperature,quality and quantity losses,,✓,,,,,,1
+higher temperature,rural-urban migration,,✓,,,,,,1
+higher temperature,salmonellosis,,,✓,,,,,1
+higher temperature,societal vulnerability,,,,,✓,,,1
+higher temperature,sporadic outbreaks,,,,,,✓,,1
+higher temperature,spring leaf-out,,,,,,✓,,1
+higher temperature,suicide incidence,,,✓,,,,,1
+higher temperature,suicide rates,,,✓,,,,,1
+higher temperature,tissue methylmercury concentrations,,,,✓,,,,1
+higher temperature,total permafrost area extent,,,,,,✓,,1
+higher temperature,travel routes,,,✓,,,,,1
+higher temperature,tree mortality,,,,,,✓,,1
+higher temperature,water quality,,,,,,,✓,1
+higher temperature,water resource,✓,,,,,,,1
+higher temperature,water scarcity,✓,,,,,,,1
+higher temperature,water security,,,,,✓,,,1
+higher temperature,water trail access,,,,,,,✓,1
+historical average temperature increase,air quality,,,✓,,,,,1
+human population density,wildfire,,,,,,✓,,1
+human-induced water stress,water resource,,,,,,✓,,1
+humidity,extreme precipitation,,,,,,✓,,1
+humidity,livestock production,,,,,,✓,,1
+hydrological cycle,conflicts,,,,,,,✓,1
+hydrological cycle,global water cycle,,,,,,,✓,1
+hydrological cycle,terrestrial hydrological cycle,,,,,,,✓,1
+hydropower plants,water inputs,,,,,,,✓,1
+hydropower production,flood loads,,,,,,,✓,1
+hydropower reservoirs,ghg emission,,,,,,,✓,1
+hypoxic boundary layer,habitat,,,,✓,,,,1
+improved cultivars,agroforestry,,,,,,,✓,1
+improved cultivars,agronomic practices,,,,,,,✓,1
+improved cultivars,crop systems,,,,,,,✓,1
+improved cultivars,cropping pattern,,,,,,,✓,1
+improved cultivars,farm irrigation,,,,,,,✓,1
+improved cultivars,water management,,,,,,,✓,1
+improved surveillance,mental health,,,✓,,,,,1
+income inequality,economic productivity,✓,,,,,,,1
+incomes,migration,,,✓,,,,,1
+industrial sewage,water quality,,,,,,✓,,1
+industrial water,energy production,,,,,,,✓,1
+inequality,armed conflict,,,✓,,,,,1
+inequality,coastal erosion,,,,,✓,,,1
+inequality,food system,,,,,✓,,,1
+inequity,food security,,✓,,,,,,1
+informal settlements,water security,,,,,,,✓,1
+insect pests,biotic stress,,✓,,,,,,1
+insect pests,crop yield,,✓,,,,,,1
+insect pests,tree mortality,,,,,,✓,,1
+insect/pathogen outbreaks,tree mortality,,,,,,✓,,1
+insurance adoption,crop yield,,,,,,,✓,1
+integrative approaches,armed conflict,,,✓,,,,,1
+intensive groundwater pumping,food production,,,,,,,✓,1
+invasive species,biodiversity,,,,,,,✓,1
+involuntary immobility,exacerbate inequality,,,✓,,,,,1
+involuntary migration,malnutrition,,,,,✓,,,1
+irrigation,agro-climatic conditions,,,,,,,✓,1
+irrigation,coastal flooding,,,,,,,✓,1
+irrigation,crop yield,,,,,,,✓,1
+irrigation,drought,,,,,,,✓,1
+irrigation,extreme precipitation,,,,,,,✓,1
+irrigation,groundwater levels,,,,,,,✓,1
+irrigation,humid heat extremes,,,,,,,✓,1
+irrigation,indian summer monsoon,,,,,,,✓,1
+irrigation,lake levels,,,,,,,✓,1
+irrigation,water resource,,,,,,,✓,1
+irrigation,wheat yields,,,,,,,✓,1
+irrigation expansion,water resource,,,,,,,✓,1
+irrigation system,water security,,,,,✓,,,1
+"irrigation, rainwater",soil moisture,,,,,,,✓,1
+kelp forests,irreversible phase shifts,,,,✓,,,,1
+kelp forests,mortality,,,,✓,,,,1
+labour capacity,quality losses,,✓,,,,,,1
+lake warming,biodiversity,,,,,,✓,,1
+land acquisitions,food security,,✓,,,,,,1
+land cover,boreal streams,,,,,,✓,,1
+land cover,dry season river runoff,,,,,,✓,,1
+land cover,water yield,,,,,,✓,,1
+land degradation,food security,,✓,,,,,,1
+land degradation,ghg emission,,✓,,,,,,1
+land restoration,and small-scale fisheries production,,✓,,,,,,1
+land restoration,livelihood,,✓,,,,,,1
+land tenure,armed conflict,,,✓,,,,,1
+land tenure,gender inequities,,✓,,,,,,1
+land use change,evapotranspiration,,,,,,✓,,1
+land use change,extreme precipitation,,,,,,,✓,1
+land use change,food web interactions,,,,,,✓,,1
+land use change,freshwater macroinvertebrates,,,,,,,✓,1
+land use change,groundwater systems,,,,,,,✓,1
+land use change,irrigation water demand,,,,,,,✓,1
+land use change,local terrestrial biodiversity,,✓,,,,,,1
+land use change,plant functional types,,,,,,✓,,1
+land use change,runoff,,,,,,,✓,1
+land use change,soil infiltration capacity,,,,,,,✓,1
+land use change,soil moisture,,,,,,,✓,1
+land use change,tree cover,,,,,,✓,,1
+land use change,vegetation changes,,,,,,✓,,1
+large- scale irrigation,precipitation change,,,,,,,✓,1
+large-scale migration,food security,,,,,✓,,,1
+lc-pufas,food security,,✓,,,,,,1
+leafy crops,higher temperature,,✓,,,,,,1
+light levels,ocean acidification,,,,✓,,,,1
+limited migration,migration,,,,,✓,,,1
+livelihood,coastal flooding,,,,,✓,,,1
+livelihood,lake discharge,,,,,✓,,,1
+livelihood,livelihood security,,,,,✓,,,1
+livelihood,mortality,,,,,✓,,,1
+livelihood,poverty,,,,,✓,,,1
+livelihood,subsidise loans,,,,,✓,,,1
+livelihood,successive crop failures,,,,,✓,,,1
+livelihood,vulnerable livelihoods,,,,,✓,,,1
+livelihood,yield losses,,✓,,,,,,1
+livestock grazing,air pollution,,,,,,✓,,1
+livestock grazing,composition changes,,,,,,✓,,1
+livestock production,ecosystem degradation,,✓,,,,,,1
+livestock production,ecosystem service provision,,✓,,,,,,1
+livestock production,emissions reductions,,✓,,,,,,1
+livestock production,food production,,✓,,,,,,1
+livestock production,food system,,✓,,,,,,1
+livestock production,herders’ vulnerability,,✓,,,,,,1
+livestock production,human–elephant conflicts,,,✓,,,,,1
+livestock production,livestock water,,✓,,,,,,1
+livestock production,malnutrition,,,✓,,,,,1
+livestock production,plant productivity,,✓,,,,,,1
+livestock production,resilience,,✓,,,,,,1
+livestock production,sedentarisation,,✓,,,,,,1
+livestock production,sediment load,,,,,,,✓,1
+long-term summer maximum,mortality,,,,✓,,,,1
+long-term warming,heat stress,,,,,,,✓,1
+low mobility,migration,✓,,,,,,,1
+low-emission agriculture,safety nets,,✓,,,,,,1
+low-income households,food price spikes,,✓,,,,,,1
+lower rainfall,water resource,✓,,,,,,,1
+lowest ghg emission,biodiversity,,,,,,,✓,1
+lowest ghg emission,fresh groundwater,,,,,,,✓,1
+major hurricanes,coastal erosion,,,,✓,,,,1
+major storms,inequality,,,✓,,,,,1
+maladaptive outcomes,ghg emission,,,,,,,✓,1
+malaria control,humidity,,,,,,✓,,1
+malaria undernutrition,climate-sensitive diseases,,,✓,,,,,1
+malnutrition,agroecological food production,,,✓,,,,,1
+malnutrition,metabolic disturbances,,,✓,,,,,1
+malnutrition,work performance,,,✓,,,,,1
+marginalisation,ecological tipping points,,,,,✓,,,1
+marine habitat restoration,biodiversity,,,,✓,,,,1
+marine heatwave,climate refugia,,,,✓,,,,1
+marine heatwave,coastal ecosystems,,,,✓,,,,1
+marine heatwave,community structure,,,,✓,,,,1
+marine heatwave,coral bleaching,,,,✓,,,,1
+marine heatwave,extinction,,,,✓,,,,1
+marine heatwave,extreme mortality,,,,✓,,,,1
+marine heatwave,fatal disease outbreaks,,,,✓,,,,1
+marine heatwave,fish community structure changes,,,,✓,,,,1
+marine heatwave,heat stress,,,,✓,,,,1
+marine heatwave,kelp forests,,,,✓,,,,1
+marine heatwave,largest seagrass carbon stocks,,,,✓,,,,1
+marine heatwave,massive mortality,,,,✓,,,,1
+marine heatwave,mortality,,,,✓,,,,1
+marine heatwave,net erosion,,,,✓,,,,1
+marine heatwave,resilience,,,,✓,,,,1
+marine heatwave,unprecedented seagrass death,,,,✓,,,,1
+marine reserves,kelp forests,,,,✓,,,,1
+maternal health,heat stress,,,✓,,,,,1
+meat consumption,cardiovascular disease,,,✓,,,,,1
+megafires,wildfire,,,,,,✓,,1
+mental health,mental health,,,✓,,,,,1
+mental health,thermal comfort,,,✓,,,,,1
+methane,crop yield,,✓,,,,,,1
+migrant arrivals,migration,,,✓,,,,,1
+migration,armed conflict,,,✓,,,,,1
+migration,distributional shifts,,,,✓,,,,1
+migration,heat stress,,,,,,,✓,1
+migration,involuntary immobility,,,✓,,,,,1
+migration,livelihood security,,,,,✓,,,1
+migration,marginalisation,,,,,✓,,,1
+migration,mental health,,,,,✓,,,1
+migration,pasture management,,,,,,,✓,1
+migration,political violence,,,,,✓,,,1
+migration,"precarious, resource-dependent livelihoods",✓,,,,,,,1
+migration,voluntary migration,,,✓,,,,,1
+migration,water security issues,✓,,,,,,,1
+migration outcomes,migration,,,,,✓,,,1
+minimum zone,fishery,,,,✓,,,,1
+mining,deforestation,,,,,✓,,,1
+mitigation technologies,water withdrawals,,,,,,,✓,1
+mixed layer,primary production,,,,✓,,,,1
+moderate population growth,population growth,,,,,,,✓,1
+mountain runoff,fishery,,✓,,,,,,1
+mpas,resilience,,,,✓,,,,1
+national parks,carbon storage,,,,,,✓,,1
+natural recharge,fresh groundwater,,,,,,,✓,1
+natural tree cover,carbon storage,,,,,,✓,,1
+new urban agenda,migration,,,✓,,,,,1
+nutrient limitation,primary production,,,,✓,,,,1
+nutrient limitation,thermal tolerance,,,,✓,,,,1
+nutrient pollution,‘dead zones,,,,✓,,,,1
+nutritional needs,food system,,✓,,,,,,1
+ocean acidification,ancient extinctions,,,,✓,,,,1
+ocean acidification,aragonite saturation,,,,✓,,,,1
+ocean acidification,benthic communities,,,,✓,,,,1
+ocean acidification,biodiversity,,,,✓,,,,1
+ocean acidification,biomass production,,,,✓,,,,1
+ocean acidification,cadmium accumulation,,✓,,,,,,1
+ocean acidification,calcification,,,,✓,,,,1
+ocean acidification,calcification rate,,,,✓,,,,1
+ocean acidification,coastal ecosystem services,,,,✓,,,,1
+ocean acidification,community structure,,,,✓,,,,1
+ocean acidification,coral bleaching,,,,✓,,,,1
+ocean acidification,coral response,,,,✓,,,,1
+ocean acidification,early life history development,,,,✓,,,,1
+ocean acidification,ecosystem shifts,,,,✓,,,,1
+ocean acidification,endolithic coral-reef turf,,,,✓,,,,1
+ocean acidification,estuarine carbon,,,,✓,,,,1
+ocean acidification,extinction,,,,✓,,,,1
+ocean acidification,food supply,,,,✓,,,,1
+ocean acidification,"growth, fitness",,,,✓,,,,1
+ocean acidification,hab toxicity,,✓,,,,,,1
+ocean acidification,habitat complexity,,,,✓,,,,1
+ocean acidification,hypoxia tolerance,,,,✓,,,,1
+ocean acidification,juvenile growth,,,,✓,,,,1
+ocean acidification,light levels,,,,✓,,,,1
+ocean acidification,marine ecosystem responses,,,,✓,,,,1
+ocean acidification,metabolic rates,,,,✓,,,,1
+ocean acidification,metabolic traits,,,,✓,,,,1
+ocean acidification,mineral saturation,,,,✓,,,,1
+ocean acidification,olfactory sensitivity,,,,✓,,,,1
+ocean acidification,oxygen loss,,,,✓,,,,1
+ocean acidification,ph levels,,,,✓,,,,1
+ocean acidification,phytoplankton diversity,,,,✓,,,,1
+ocean acidification,primary productivity,,✓,,,,,,1
+ocean acidification,range shifts,,,,✓,,,,1
+ocean acidification,reef carbonate production,,,,✓,,,,1
+ocean acidification,skeletal density,,,,✓,,,,1
+ocean acidification,sperm motility,,✓,,,,,,1
+ocean acidification,survival,,,,✓,,,,1
+ocean acidification,thermal tolerance,,,,✓,,,,1
+ocean acidification,upper thermal niche boundaries,,,,✓,,,,1
+ocean acidification,‘coral bleaching,,,,✓,,,,1
+ocean currents,coral community shift,,,,✓,,,,1
+ocean currents,dispersal ability,,,,✓,,,,1
+ocean currents,kelp forests,,,,✓,,,,1
+ocean temperature,ecological resilience,,,,✓,,,,1
+ocean temperatures,mortality,,,,✓,,,,1
+ocean warming,beach fauna,,,,✓,,,,1
+ocean warming,coral bleaching,,,,✓,,,,1
+ocean warming,deep-sea habitat,,,,✓,,,,1
+ocean warming,disease outbreaks,,,,✓,,,,1
+ocean warming,ecosystem structure,,,,✓,,,,1
+ocean warming,fishery,,,,✓,,,,1
+ocean warming,heat stress,,,,,,✓,,1
+ocean warming,higher species densities,,,,✓,,,,1
+ocean warming,higher temperature,,,,,,✓,,1
+ocean warming,kelp forests,,,,✓,,,,1
+ocean warming,mussel beds,,,,✓,,,,1
+ocean warming,ocean acidification,,,,✓,,,,1
+ocean warming,range shifts,,,,✓,,,,1
+ocean warming,reef dissolution,,,,✓,,,,1
+ocean warming,species distribution,,,,✓,,,,1
+ocean warming,storm,,,,,,✓,,1
+organic amendments,occupational pesticide exposure,,✓,,,,,,1
+organic amendments,resilience,,✓,,,,,,1
+oscillations,crop yield,,✓,,,,,,1
+outdoor labour,heat stress,,✓,,,,,,1
+overall drought,crop yield,,,,,,,✓,1
+ozone,air pollution,,,,,,✓,,1
+ozone,crop yield,,✓,,,,,,1
+ozone,current yield losses,,✓,,,,,,1
+ozone,longer-term deterioration,,,✓,,,,,1
+pacific,soil moisture,,,,,,,✓,1
+palm oil,biodiversity,,,,,,✓,,1
+paris agreement,air quality,,,✓,,,,,1
+paris agreement,fishery,,,,✓,,,,1
+paris agreement,migration,,,✓,,,,,1
+paris agreement,mortality,,,✓,,,,,1
+participatory plant breeding,fishery,,✓,,,,,,1
+particular ghg emissions,extreme precipitation,,,,,,,✓,1
+ph levels,calcification,,,,✓,,,,1
+ph levels,transportation,,,,✓,,,,1
+physical fitness,economic productivity,,,✓,,,,,1
+phytoplankton diversity,microevolution,,,,✓,,,,1
+phytoplankton diversity,primary production,,,,✓,,,,1
+plant transpiration,soil moisture,,,,,,,✓,1
+plant utilisation rates,hydropower production,,,,,,,✓,1
+planting trees,biodiversity,,,,,,✓,,1
+planting trees,carbon gains,,,,,,✓,,1
+planting trees,peoples’ livelihoods,,,,,,✓,,1
+planting trees,stream flow,,,,,,✓,,1
+planting trees,water temperature,,,,,,✓,,1
+planting trees,widespread ecosystem loss,,,,,,✓,,1
+poleward expansion,kelp forests,,,,✓,,,,1
+poleward range shifts,biodiversity,,,,✓,,,,1
+political conflict,mental health,,,✓,,,,,1
+pollinators,food security,,✓,,,,,,1
+pollinators,global fruit supply,,✓,,,,,,1
+pollinators,pollinator activity,,✓,,,,,,1
+population growth,agricultural land,,✓,,,,,,1
+population growth,bio-energy crops,,,,,,,✓,1
+population growth,biodiversity,,✓,,,,,,1
+population growth,drought,,,,,,,✓,1
+population growth,water resource,,,,,,,✓,1
+population growth,water shortages,,,,,,,✓,1
+post-fire erosion,water quality,,,,,,✓,,1
+potable water,infectious diseases,,,✓,,,,,1
+poverty,coastal erosion,,,,,✓,,,1
+poverty,crop yield,,,,,✓,,,1
+poverty,development setbacks,,,,,✓,,,1
+poverty,livelihood,,,,,✓,,,1
+poverty,water security,,,,,✓,,,1
+poverty-environment trap,chronic poverty,,,,,✓,,,1
+precipitation changes,desertification,,,,,,,✓,1
+precipitation intensity,fresh groundwater,,,,,,,✓,1
+precipitation patterns,carbon losses,,,,,,✓,,1
+precipitation patterns,diarrhoeal diseases,,,✓,,,,,1
+precipitation variability,coastal flooding,,,,,,,✓,1
+price volatility,food security,,✓,,,,,,1
+primary production,biogeographic changes,,,,✓,,,,1
+primary production,fluctuations,,,,✓,,,,1
+protected area,biodiversity,,,,,,✓,,1
+protected area,vegetation changes,,,,,,✓,,1
+public water supply systems,water resource,✓,,,,,,,1
+rainfed agriculture,food production,,✓,,,,,,1
+range contractions,water resource,,,,,,✓,,1
+rapid urbanisation,groundwater levels,,,,,,,✓,1
+redd+,food security,,✓,,,,,,1
+reduced frost days,food security,,✓,,,,,,1
+reduced production,carbon emissions,,,,,,✓,,1
+reforestation,biodiversity,,,,,,✓,,1
+reforestation,food production,,✓,,,,,,1
+reforestation,land competition,,✓,,,,,,1
+reforestation,water security,,,,,,,✓,1
+regional climate projections,resilience,,,✓,,,,,1
+regular migration,migration,,,✓,,,,,1
+reindeer herding,livelihood shifts,,,,,✓,,,1
+relocation programmes,migration,,,,,✓,,,1
+renewables,mortality,,,✓,,,,,1
+residential solid fuel use,air quality,,,✓,,,,,1
+residue retention,water security,,,,,✓,,,1
+resilience,ghg emission,,,,,✓,,,1
+resilience,mobility,,,✓,,,,,1
+respiratory health,mortality,,,✓,,,,,1
+revetments,coastal erosion,,,,✓,,,,1
+rhodolith beds,ocean acidification,,,,✓,,,,1
+rubber plantations,coastal erosion,,,,,,✓,,1
+runoff,livestock production,,,✓,,,,,1
+runoff,water contamination,,,✓,,,,,1
+runoff,water shortages,,,,,,,✓,1
+safe water,food security,,,✓,,,,,1
+safety nets,food production,,✓,,,,,,1
+salmonella infections,typhoid fever,,,✓,,,,,1
+salt marshes,ecosystem carbon-storage,,,,✓,,,,1
+salt marshes,vegetation mortality,,,,✓,,,,1
+saltwater intrusion,mortality,,,,✓,,,,1
+sand dams,water resource,✓,,,,,,,1
+sanitation,food security,,,✓,,,,,1
+scarce land,biodiversity,,✓,,,,,,1
+scenarios,dengue,,,✓,,,,,1
+sea ice loss,biodiversity,,,,✓,,,,1
+sea-level rise,available freshwater,,✓,,,,,,1
+sea-level rise,biodiversity,,✓,,,,,,1
+sea-level rise,coastal ecosystems,,,,✓,,,,1
+sea-level rise,coastal erosion,,,,✓,,,,1
+sea-level rise,coastal infrastructure,✓,,,,,,,1
+sea-level rise,coastal population numbers,,,✓,,,,,1
+sea-level rise,coastal wetlands,,,,✓,,,,1
+sea-level rise,crop yield,,,,,✓,,,1
+sea-level rise,emergency response spatial accessibility,✓,,,,,,,1
+sea-level rise,erosion-accretion cycles,,,,✓,,,,1
+sea-level rise,eutrophication,,,,,,,✓,1
+sea-level rise,extended season,,,✓,,,,,1
+sea-level rise,fisheries’ productivity,,,,,✓,,,1
+sea-level rise,fishery,,,,✓,,,,1
+sea-level rise,floods food,,✓,,,,,,1
+sea-level rise,food provisioning,,✓,,,,,,1
+sea-level rise,fresh groundwater,✓,,,,,,,1
+sea-level rise,freshwater wetlands,,,,,,,✓,1
+sea-level rise,landward retreat,✓,,,,,,,1
+sea-level rise,malnutrition,,,,,✓,,,1
+sea-level rise,marine biotic communities,,,,✓,,,,1
+sea-level rise,oceanic storm,,,,✓,,,,1
+sea-level rise,oxygen loss,,,,✓,,,,1
+sea-level rise,population pressure,,,,,,,✓,1
+sea-level rise,range shifts,,,,✓,,,,1
+sea-level rise,reef growth,,,,✓,,,,1
+sea-level rise,regime shifts,,,,✓,,,,1
+sea-level rise,regional extirpations,,,,✓,,,,1
+sea-level rise,river diversions,,,,✓,,,,1
+sea-level rise,salt marshes,,,,✓,,,,1
+sea-level rise,salt-water intrusion,,,,,,,✓,1
+sea-level rise,saltwater inundation,,,,,,,✓,1
+sea-level rise,sea-level rise,,,,✓,,,,1
+sea-level rise,seawater intrusion,,,,✓,,,,1
+sea-level rise,sediment supply,,,,✓,,,,1
+sea-level rise,storm,,,,✓,,,,1
+sea-level rise,tidal range,,,,✓,,,,1
+sea-level rise,tides,,,,✓,,,,1
+sea-level rise,urban land,✓,,,,,,,1
+sea-level rise,vegetative change,,,,✓,,,,1
+sea-level rise,wastewater leakage,,,,✓,,,,1
+sea-level rise,wetland species,,,,✓,,,,1
+seabirds,sea-level rise,,,,✓,,,,1
+seafood,food quality,,✓,,,,,,1
+seafood,food security,,✓,,,,,,1
+seagrass restoration,resilience,,,,✓,,,,1
+seasonality,hydropower production,,,,,,,✓,1
+seasonality,primary production,,,,✓,,,,1
+secondary pollutants,ozone,,,✓,,,,,1
+secure tenure arrangements,food production,,✓,,,,,,1
+sediment augmentation,sea-level rise,,,,✓,,,,1
+selective logging,biodiversity,,,,,,✓,,1
+severe droughts,crop yield,,,,,✓,,,1
+severe fire,biome shifts,,,,,,✓,,1
+severe pollution,air quality,,,✓,,,,,1
+shoreline vegetation,coastal erosion,,,,✓,,,,1
+short-term rapid warming,extinction,,,,,,✓,,1
+situ streamflow,river flooding,,,,,,,✓,1
+slums,malnutrition,,,,,✓,,,1
+snow,glacier retreat,,,,,,,✓,1
+snow,water inputs,,,,,,,✓,1
+snow,water resource,,,,,,,✓,1
+snow albedo,carbon storage,,,,,,✓,,1
+socio-economic scenarios,water quality,,,,,,,✓,1
+soft land cover,green infrastructure,✓,,,,,,,1
+soil and water quality,crop yield,,✓,,,,,,1
+soil erosion,agricultural productivity loss,,,,,,,✓,1
+soil erosion,conflicts,,,,,,,✓,1
+soil erosion,sediment load,,,,,,,✓,1
+soil erosion,water quality,,,,,,,✓,1
+soil microbial populations,crop yield,,✓,,,,,,1
+soil moisture,agricultural drought,,,,,,,✓,1
+soil moisture,agronomic practices,,,,,,,✓,1
+soil moisture,annual mean soil,,,,,,,✓,1
+soil moisture,cropping pattern,,,,,,,✓,1
+soil moisture,dry seasons,,,,,,,✓,1
+soil moisture,et,,,,,,,✓,1
+soil moisture,soil moisture,,,,,,,✓,1
+soil moisture,water management,,,,,,,✓,1
+soil moisture,water security,,,,,,,✓,1
+soil moisture conservation water,agronomic practices,,,,,,,✓,1
+soil moisture conservation water,water management,,,,,,,✓,1
+ssps,food security,,,✓,,,,,1
+ssps,higher temperature,,,✓,,,,,1
+stomatal opening,water cycle,,,,,,,✓,1
+storage facilities,food production,,✓,,,,,,1
+storm,and wildfires,,,,,✓,,,1
+storm,beach fauna,,,,✓,,,,1
+storm,blue spaces,,,✓,,,,,1
+storm,catchment response,,,,,,,✓,1
+storm,coastal erosion,,,,✓,,,,1
+storm,crop yield,,,,,✓,,,1
+storm,erosive events,,,,✓,,,,1
+storm,fisheries landings,,✓,,,,,,1
+storm,poverty,,,,,✓,,,1
+storm,property damage,,,,✓,,,,1
+storm,resilience,,✓,,,,,,1
+storm,sea-level rise,,,,✓,,,,1
+storm,water quality,,,,,,,✓,1
+subsistence agriculture,migration,,,,,✓,,,1
+sufficient clean water,water security,,,,,,,✓,1
+sulfur deposition,ocean acidification,,,,✓,,,,1
+surface temperature,biodiversity,,,,,,✓,,1
+surface temperature,tree mortality,,,,,,✓,,1
+surface temperature rise,fishery,,,,✓,,,,1
+sustainable land management,desertification,,✓,,,,,,1
+sustainable land management,ghg emission,,✓,,,,,,1
+sustainable land management,land competition,,✓,,,,,,1
+sustainable land management,land degradation,,✓,,,,,,1
+temperature increases,ignition sources,,,,,,✓,,1
+temperature increases,mortality,,,,,,✓,,1
+temperature increases,potential refugia,,,,,,✓,,1
+temperature increases,terrestrial-ecosystem carbon stocks,,,,,,✓,,1
+temperature threshold,mortality,,,,,,✓,,1
+temperatures,coral bleaching,,,,✓,,,,1
+thawing-permafrost peatlands,wildfire,,,,,,✓,,1
+thermal extremes,algal blooms,,,,,,,✓,1
+thermal stratification,water quality,,,,,,,✓,1
+timber cutting,tree mortality,,,,,,✓,,1
+tipping points,carbon losses,,,,,,✓,,1
+tipping points,ghg emission,,,,✓,,,,1
+tipping points,species extirpation,,,,✓,,,,1
+trade,food price spikes,,✓,,,,,,1
+trade,local dietary changes,,✓,,,,,,1
+trade,nutrition,,✓,,,,,,1
+tree mortality,fire management,,,,,,✓,,1
+tree mortality,timber productivity,,,,,,✓,,1
+tropospheric ozone concentrations,crop yield,,✓,,,,,,1
+uhi effect,air pollution,,,✓,,,,,1
+uhis,air quality,,,✓,,,,,1
+uhis,mental health,,,✓,,,,,1
+underground water reserves,migration,,,,,✓,,,1
+unpredictable climatic patterns,livelihood shifts,,,,,✓,,,1
+upward nutrient supply,primary production,,,,✓,,,,1
+urban gardens,mental health,,,✓,,,,,1
+urban trees,ozone concentration,✓,,,,,,,1
+urbanization,armed conflict,,,,,,,✓,1
+urbanization,fresh groundwater,,,,,,,✓,1
+urbanization,peak discharge,,,,,,,✓,1
+vegetation corridors,flood,✓,,,,,,,1
+voluntary migration,migration,,,✓,,,,,1
+warm temperatures,migration,,✓,,,,,,1
+warmer atmosphere,extreme precipitation,,,,,,,✓,1
+warmer temperatures,water resource,✓,,,,,,,1
+warming and precipitation alteration,fresh groundwater,,,,,,,✓,1
+warning systems,food security,,,✓,,,,,1
+warning systems,infectious diseases,,,✓,,,,,1
+warning systems,mortality,,,✓,,,,,1
+warning systems,resilience planning,,,✓,,,,,1
+wastewater treatment plants,air pollution,✓,,,,,,,1
+water and surface temperatures,water quality,,,,,,,✓,1
+water conservation,food security,,,,,✓,,,1
+water constraints,food production,,✓,,,,,,1
+water cycle,population growth,,,,,,,✓,1
+water infrastructure,sanitation infrastructure,✓,,,,,,,1
+water quality,evaporative cooling,,,,,,✓,,1
+water quality,saltwater intrusion,,,,,,,✓,1
+water quality,water resource,,,,,,,✓,1
+water reservoirs,drought,,,,,,,✓,1
+water resource,armed conflict,,,,,,,✓,1
+water resource,biomass use,,✓,,,,,,1
+water resource,energy production,,,,,,,✓,1
+water resource,fishery,,✓,,,,,,1
+water resource,hydropower generation,,,,,,,✓,1
+water resource,thermoelectric production capacity,,,,,,,✓,1
+water resource,water scarcity,,,,,,,✓,1
+water resource,water security,,,,,,,✓,1
+water resource,yield quality,,✓,,,,,,1
+water services,water quality,,,,,,,✓,1
+water tankers market,water quality,,,,,,,✓,1
+weak institutions,armed conflict,,,✓,,,,,1
+weather anomalies,migration,,,,,✓,,,1
+wetland restoration,coastal erosion,,,,✓,,,,1
+wetter soils,flood,,,,,,,✓,1
+wildfire,biome shifts,,,,,,✓,,1
+wildfire,carbon losses,,,,,,✓,,1
+wildfire,carbon storage,,,,,,✓,,1
+wildfire,extensive forest dieback,,,,,,✓,,1
+wildfire,food security,,,✓,,,,,1
+wildfire,global emissions,,,✓,,,,,1
+wildfire,habitat,,,,,,✓,,1
+wildfire,inter-decadal cycles,,,,,,✓,,1
+wildfire,large burns,,,,,,✓,,1
+wildfire,organic carbon yields,,,,,,,✓,1
+wildfire,plant productivity,,,,,,✓,,1
+wildfire,potential refugia,,,,,,✓,,1
+wildfire,rtis,,,✓,,,,,1
+wildfire,soil health,,,✓,,,,,1
+wildfire,soil nutrients,,,,,,✓,,1
+wildfire,soil temperature regime,,,,,,✓,,1
+wildfire,stream temperatures,,,,,,✓,,1
+wildfire,timber volumes,,,,,,✓,,1
+wildfire,vegetation changes,,,,,,✓,,1
+wildfire,water-use efficiency,,,,,,✓,,1
+woody-cover encroachment,biodiversity,,,,,,✓,,1
+yield constraint score pests,heat stress,,✓,,,,,,1
+yield projections,crop yield,,✓,,,,,,1
+zinc,seafood,,✓,,,,,,1
+zooplankton communities,fishery,,,,✓,,,,1
+zooplankton taxa,range shifts,,,,✓,,,,1
+– green garden spaces,food security,,✓,,,,,,1
+‘kelp forests,habitat,,,,✓,,,,1
+“coastal niño,extreme precipitation,,,,,,,✓,1

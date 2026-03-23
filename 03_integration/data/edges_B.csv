@@ -1,0 +1,192 @@
+source_surface_text,target_surface_text,relation_type_Overall,direction_Overall
+agroforestry,biodiversity,causal,a_to_b
+agroforestry,food security,causal,a_to_b
+agroforestry,land use change,causal,a_to_b
+agroforestry,livelihood,causal,a_to_b
+air conditioning,electricity,causal,a_to_b
+air conditioning,heat stress,causal,a_to_b
+air conditioning,morbidity,causal,a_to_b
+air conditioning,mortality,causal,a_to_b
+aquaculture,livelihood,causal,a_to_b
+aridity,drought,causal,a_to_b
+aridity,wildfire,causal,a_to_b
+biodiversity,food security,causal,a_to_b
+biodiversity,resilience,causal,a_to_b
+biodiversity,tourism,causal,a_to_b
+crop yield,food security,causal,a_to_b
+cultural heritage,livelihood,causal,a_to_b
+deforestation,ghg emission,causal,a_to_b
+deforestation,land use change,causal,a_to_b
+desertification,food security,causal,a_to_b
+desertification,ghg emission,causal,a_to_b
+disaster risk reduction,resilience,causal,a_to_b
+drainage,flood,causal,a_to_b
+drought,food production,causal,a_to_b
+drought,food security,causal,a_to_b
+drought,heat stress,causal,a_to_b
+drought,livestock production,causal,a_to_b
+drought,migration,causal,a_to_b
+drought,mortality,causal,a_to_b
+drought,scarcity,causal,a_to_b
+drought,soil moisture,causal,a_to_b
+drought,tree mortality,causal,a_to_b
+drought,wildfire,causal,a_to_b
+early warning system,resilience,causal,a_to_b
+economic activity,livelihood,causal,a_to_b
+economic growth,income,causal,a_to_b
+economic growth,inequality,causal,a_to_b
+economic growth,livelihood,causal,a_to_b
+economic growth,poverty,causal,a_to_b
+employment,income,causal,a_to_b
+employment,livelihood,causal,a_to_b
+energy demand,ghg emission,causal,a_to_b
+enso,higher temperature,causal,a_to_b
+extreme precipitation,flood,causal,a_to_b
+extreme precipitation,runoff,causal,a_to_b
+extreme precipitation,wildfire,causal,a_to_b
+extreme weather,flood,causal,a_to_b
+fire management,wildfire,causal,a_to_b
+fire regime,wildfire,causal,a_to_b
+fire suppression,wildfire,causal,a_to_b
+fire weather,wildfire,causal,a_to_b
+fishery,food security,causal,a_to_b
+fishery,income,causal,a_to_b
+fishery,livelihood,causal,a_to_b
+flood,food security,causal,a_to_b
+flood,housing,causal,a_to_b
+flood,inundation,causal,a_to_b
+flood,livelihood,causal,a_to_b
+flood,migration,causal,a_to_b
+flood,mortality,causal,a_to_b
+flood,sanitation,causal,a_to_b
+flood,transportation,causal,a_to_b
+flood,vector-borne diseas,causal,a_to_b
+flood,water quality,causal,a_to_b
+food security,livelihood,causal,a_to_b
+food security,malnutrition,causal,a_to_b
+food system,livelihood,causal,a_to_b
+food system,resilience,causal,a_to_b
+gdp,income,causal,a_to_b
+groundwater,irrigation,causal,a_to_b
+groundwater,water resource,causal,a_to_b
+groundwater,water storage,causal,a_to_b
+heat stress,livestock production,causal,a_to_b
+heat stress,mortality,causal,a_to_b
+higher temperature,labour productivity,causal,a_to_b
+higher temperature,livestock production,causal,a_to_b
+higher temperature,malaria,causal,a_to_b
+higher temperature,mortality,causal,a_to_b
+higher temperature,oxygen,causal,a_to_b
+higher temperature,phytoplankton,causal,a_to_b
+higher temperature,sea-level rise,causal,a_to_b
+higher temperature,snow,causal,a_to_b
+higher temperature,storm,causal,a_to_b
+higher temperature,vector-borne diseas,causal,a_to_b
+higher temperature,water temperature,causal,a_to_b
+higher temperature,wildfire,causal,a_to_b
+humidity,livestock production,causal,a_to_b
+income,inequality,causal,a_to_b
+income,inequity,causal,a_to_b
+income,livelihood,causal,a_to_b
+income,malnutrition,causal,a_to_b
+income,migration,causal,a_to_b
+income,poverty,causal,a_to_b
+inequality,livelihood,causal,a_to_b
+inequality,poverty,causal,a_to_b
+inequality,social vulnerability,causal,a_to_b
+inequity,poverty,causal,a_to_b
+infrastructure,resilience,causal,a_to_b
+infrastructure,tourism,causal,a_to_b
+insurance,resilience,causal,a_to_b
+insurance,social protection,causal,a_to_b
+insurance,social vulnerability,causal,a_to_b
+irrigation,water resource,causal,a_to_b
+poverty,sanitation,causal,a_to_b
+poverty,social vulnerability,causal,a_to_b
+resilience,vector-borne diseas,causal,a_to_b
+sea-level rise,storm surge,causal,a_to_b
+higher temperature,air conditioning,causal,b_to_a
+ocean acidification,aquaculture,causal,b_to_a
+higher temperature,aridity,causal,b_to_a
+food security,armed conflict,causal,b_to_a
+higher temperature,biodiversity,causal,b_to_a
+protected area,biodiversity,causal,b_to_a
+sea-level rise,coastal flooding,causal,b_to_a
+drought,crop yield,causal,b_to_a
+flood,crop yield,causal,b_to_a
+higher temperature,dengue,causal,b_to_a
+sustainable land management,desertification,causal,b_to_a
+infrastructure,disaster risk reduction,causal,b_to_a
+el niño,drought,causal,b_to_a
+extreme precipitation,drought,causal,b_to_a
+extreme weather,drought,causal,b_to_a
+higher temperature,drought,causal,b_to_a
+irrigation,drought,causal,b_to_a
+snow,drought,causal,b_to_a
+transportation,energy demand,causal,b_to_a
+extreme precipitation,evapotranspiration,causal,b_to_a
+higher temperature,extinction,causal,b_to_a
+storm,extreme precipitation,causal,b_to_a
+higher temperature,fishery,causal,b_to_a
+ocean acidification,fishery,causal,b_to_a
+flood protection,flood,causal,b_to_a
+flood risk management,flood,causal,b_to_a
+green infrastructure,flood,causal,b_to_a
+hurricane,flood,causal,b_to_a
+runoff,flood,causal,b_to_a
+sea-level rise,flood,causal,b_to_a
+storm,flood,causal,b_to_a
+storm surge,flood,causal,b_to_a
+food system,food security,causal,b_to_a
+income,food security,causal,b_to_a
+land degradation,food security,causal,b_to_a
+livestock production,food security,causal,b_to_a
+poverty,food security,causal,b_to_a
+resilience,food security,causal,b_to_a
+trade,food security,causal,b_to_a
+livestock production,gdp,causal,b_to_a
+land degradation,ghg emission,causal,b_to_a
+land use change,ghg emission,causal,b_to_a
+livestock production,ghg emission,causal,b_to_a
+sustainable land management,ghg emission,causal,b_to_a
+wildfire,ghg emission,causal,b_to_a
+snow,glacier,causal,b_to_a
+higher temperature,heat stress,causal,b_to_a
+marine heatwave,heat stress,causal,b_to_a
+livelihood,human well-being,causal,b_to_a
+mental health,human well-being,causal,b_to_a
+migration,human well-being,causal,b_to_a
+resilience,human well-being,causal,b_to_a
+poverty,hunger,causal,b_to_a
+insurance,income,causal,b_to_a
+sea-level rise,inundation,causal,b_to_a
+sustainable land management,land degradation,causal,b_to_a
+land use policy,land use change,causal,b_to_a
+resilience,livelihood,causal,b_to_a
+tourism,livelihood,causal,b_to_a
+trade,livelihood,causal,b_to_a
+poverty,malnutrition,causal,b_to_a
+mobility,migration,causal,b_to_a
+sea-level rise,migration,causal,b_to_a
+vector-borne diseas,morbidity,causal,b_to_a
+ozone,mortality,causal,b_to_a
+vector-borne diseas,mortality,causal,b_to_a
+wildfire,mortality,causal,b_to_a
+resilience,poverty,causal,b_to_a
+social protection,resilience,causal,b_to_a
+snow,runoff,causal,b_to_a
+water resource,scarcity,causal,b_to_a
+wildfire,smoke,causal,b_to_a
+transportation,tourism,causal,b_to_a
+transportation,trade,causal,b_to_a
+wildfire,tree mortality,causal,b_to_a
+armed conflict,poverty,causal,bidirectional
+biodiversity,fishery,causal,bidirectional
+biodiversity,wildfire,causal,bidirectional
+land use change,wildfire,causal,bidirectional
+livelihood,migration,causal,bidirectional
+poverty,armed conflict,causal,bidirectional
+fishery,biodiversity,causal,bidirectional
+wildfire,biodiversity,causal,bidirectional
+wildfire,land use change,causal,bidirectional
+migration,livelihood,causal,bidirectional

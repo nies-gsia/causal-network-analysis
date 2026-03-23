@@ -1,0 +1,256 @@
+source,target,origin,conflict_reverse,resolved_by
+debt relief,resilience,A,0,B
+resilience,vector-borne diseas,B,0,B
+resilience,food security,B,0,B
+resilience,human well-being,B,0,B
+resilience,livelihood,B,0,B
+resilience,poverty,B,0,B
+vector-borne diseas,morbidity,B,0,B
+vector-borne diseas,mortality,B,0,B
+food security,livelihood,A+B,1,B
+food security,malnutrition,A+B,1,B
+food security,armed conflict,B,0,B
+livelihood,human well-being,B,0,B
+livelihood,migration,B,0,B
+poverty,sanitation,B,0,B
+poverty,social vulnerability,B,0,B
+poverty,food security,B,0,B
+poverty,hunger,B,0,B
+poverty,malnutrition,B,0,B
+poverty,armed conflict,B,0,B
+armed conflict,poverty,B,0,B
+migration,human well-being,B,0,B
+migration,livelihood,B,0,B
+drought,ghg emission,A,0,B
+drought,food production,B,0,B
+drought,food security,B,0,B
+drought,heat stress,B,0,B
+drought,livestock production,A+B,0,B
+drought,migration,B,0,B
+drought,mortality,B,0,B
+drought,scarcity,B,0,B
+drought,soil moisture,B,0,B
+drought,tree mortality,B,0,B
+drought,wildfire,B,0,B
+drought,crop yield,B,0,B
+heat stress,livestock production,A+B,0,B
+heat stress,mortality,A+B,0,B
+livestock production,food security,B,0,B
+livestock production,gdp,B,0,B
+livestock production,ghg emission,B,0,B
+wildfire,ghg emission,B,0,B
+wildfire,mortality,B,0,B
+wildfire,smoke,B,0,B
+wildfire,tree mortality,B,0,B
+wildfire,biodiversity,B,0,B
+wildfire,land use change,B,0,B
+crop yield,food security,B,0,B
+gdp,income,B,0,B
+biodiversity,food security,B,0,B
+biodiversity,resilience,A+B,0,B
+biodiversity,tourism,B,0,B
+biodiversity,fishery,B,0,B
+biodiversity,wildfire,B,0,B
+land use change,ghg emission,B,0,B
+land use change,wildfire,B,0,B
+extreme precipitation,food security,A,0,B
+extreme precipitation,flood,A+B,0,B
+extreme precipitation,runoff,B,0,B
+extreme precipitation,wildfire,B,0,B
+extreme precipitation,drought,B,0,B
+extreme precipitation,evapotranspiration,B,0,B
+flood,food security,B,0,B
+flood,housing,B,0,B
+flood,inundation,B,0,B
+flood,livelihood,B,0,B
+flood,migration,A+B,0,B
+flood,mortality,B,0,B
+flood,sanitation,B,0,B
+flood,transportation,B,0,B
+flood,vector-borne diseas,B,0,B
+flood,water quality,B,0,B
+flood,crop yield,B,0,B
+runoff,flood,B,0,B
+transportation,energy demand,B,0,B
+transportation,tourism,B,0,B
+transportation,trade,B,0,B
+population growth,sea-level rise,A,0,B
+sea-level rise,storm surge,B,0,B
+sea-level rise,coastal flooding,A+B,0,B
+sea-level rise,flood,A+B,0,B
+sea-level rise,inundation,B,0,B
+sea-level rise,migration,B,0,B
+storm surge,flood,B,0,B
+heat stress,urban population exposure,A,0,B
+heat stress,population growth,A,0,B
+flood,urban land extent,A,0,B
+energy demand,ghg emission,B,0,B
+tourism,livelihood,B,0,B
+trade,food security,B,0,B
+trade,livelihood,B,0,B
+vegetation cover,biodiversity,A,0,B
+fishery,food security,B,0,B
+fishery,income,B,0,B
+fishery,livelihood,B,0,B
+fishery,biodiversity,B,0,B
+income,inequality,B,0,B
+income,inequity,B,0,B
+income,livelihood,B,0,B
+income,malnutrition,B,0,B
+income,migration,B,0,B
+income,poverty,B,0,B
+income,food security,B,0,B
+economic growth,poverty,A+B,0,B
+economic growth,income,B,0,B
+economic growth,inequality,B,0,B
+economic growth,livelihood,B,0,B
+inequality,livelihood,B,0,B
+inequality,poverty,B,0,B
+inequality,social vulnerability,B,0,B
+inequity,poverty,B,0,B
+food system,and livelihoods,A,0,B
+food system,livelihood,A+B,1,B
+food system,resilience,A+B,1,B
+food system,food security,B,0,B
+works programmes,social protection,A,0,B
+social protection,resilience,B,0,B
+healthcare access,resilience,A,0,B
+sendai framework,poverty,A,0,B
+sanitation,water resource,A,0,B
+water resource,scarcity,B,0,B
+mountain endemics,habitat,A,0,B
+urban heat island effects,heat stress,A,0,B
+fisheries management,livelihood,A,0,B
+agricultural diversification,drought-tolerant crop varieties,A,0,B
+small-scale irrigation,food security,A,0,B
+extreme precipitation,resilience,A,0,B
+drought-tolerant crop varieties,resilience,A,0,B
+environmental policy,water resource,A,0,B
+social protection,public works,A,0,B
+assistance programmes,resilience,A,0,B
+paris agreement,poverty,A,0,B
+dry spells,extreme precipitation,A,0,B
+literacy,poverty,A,0,B
+non-farm activities,livelihood,A,0,B
+higher temperature,mortality,A+B,0,B
+higher temperature,labour productivity,B,0,B
+higher temperature,livestock production,B,0,B
+higher temperature,malaria,B,0,B
+higher temperature,oxygen,B,0,B
+higher temperature,phytoplankton,B,0,B
+higher temperature,sea-level rise,B,0,B
+higher temperature,snow,B,0,B
+higher temperature,storm,B,0,B
+higher temperature,vector-borne diseas,B,0,B
+higher temperature,water temperature,B,0,B
+higher temperature,wildfire,B,0,B
+higher temperature,air conditioning,B,0,B
+higher temperature,aridity,B,0,B
+higher temperature,biodiversity,B,0,B
+higher temperature,dengue,B,0,B
+higher temperature,drought,A+B,0,B
+higher temperature,extinction,B,0,B
+higher temperature,fishery,B,0,B
+higher temperature,heat stress,B,0,B
+snow,drought,B,0,B
+snow,glacier,B,0,B
+snow,runoff,B,0,B
+storm,extreme precipitation,B,0,B
+storm,flood,B,0,B
+air conditioning,electricity,B,0,B
+air conditioning,heat stress,B,0,B
+air conditioning,morbidity,B,0,B
+air conditioning,mortality,B,0,B
+aridity,drought,B,0,B
+aridity,wildfire,B,0,B
+ghg emission,higher temperature,A,0,B
+extreme precipitation,higher temperature,A,0,B
+wind storm,heat stress,A,0,B
+dust storm,extreme precipitation,A,0,B
+higher temperature,evaporation,A,0,B
+flood,indigenous plants,A,0,B
+irrigation smallholder farmers,resilience,A,0,B
+literacy,indigenous languages,A,0,B
+extreme precipitation,atmospheric co,A,0,B
+"hot, dry weather",biodiversity,A,0,B
+biodiversity,biome distribution,A,0,B
+atmospheric co,african biomes,A,0,B
+atmospheric co,woody plant cover encroachment,A,0,B
+sedimentation,sea-level rise,A,0,B
+drought,habitat,A,0,B
+drought,biodiversity,A,0,B
+tourism,national park management,A,0,B
+sea-level rise,tourism,A,0,B
+tourism,river flow,A,0,B
+freshwater ecosystems eba,flood,A,0,B
+forest restoration,water resource,A,0,B
+water resource,vulnerable residents,A,0,B
+flood,lake levels,A,0,B
+transnational investments,water resource,A,0,B
+water resource,sanitation,A,0,B
+migration,food security,A,0,B
+wild foods,food crops,A,0,B
+drought,wild foods,A,0,B
+livestock production,net revenues,A,0,B
+drought,crop diversity,A,0,B
+flood,river flow,A,0,B
+informal settlements,urban population,A,0,B
+stagnant economies,migration,A,0,B
+informal settlements,migration,A,0,B
+flood,poverty,A,0,B
+flood,heat stress,A,0,B
+saltwater intrusion,water resource,A,0,B
+population growth,saltwater intrusion,A,0,B
+drought,water resource,A,0,B
+heat island,population growth,A,0,B
+informal settlements,urban land use planning,A,0,B
+informal sector,informal settlements,A,0,B
+electricity,urban population,A,0,B
+water reservoirs,informal settlements,A,0,B
+heat stress,informal settlements,A,0,B
+higher temperature,mosquito thermal biology,A,0,B
+extreme precipitation,protozoal diarrhoeal disease agents,A,0,B
+water resource,disease transmission,A,0,B
+water resource,hygiene practices,A,0,B
+migration,transactional sex,A,0,B
+nutritional deficiencies,food security,A,0,B
+higher temperature,freshwater projects,A,0,B
+higher temperature,hospital admissions,A,0,B
+heat stress,anxiety disorders,A,0,B
+urban heat island,heat stress,A,0,B
+higher temperature,outdoor workers,A,0,B
+pandemics,food security,A,0,B
+trypanosomiasis,food security,A,0,B
+atmospheric co,nutritional quality,A,0,B
+heat stress,emotional control,A,0,B
+seed planting,sanitation,A,0,B
+poverty,and livelihoods,A,0,B
+commodity crops,food crops,A,0,B
+sanitation networks,resilience,A,0,B
+sedimentation,resilience,A,0,B
+urban informal settlements,heat stress,A,0,B
+irrigation technologies,resilience,A,0,B
+rural electrification,poverty,A,0,B
+social protection,food security,A,0,B
+works programmes,resilience,A,0,B
+food security,future epidemics,A,0,B
+extreme precipitation,migration,A,0,B
+non-farm activities,migration,A,0,B
+crop failure,migration,A,0,B
+higher temperature,interpersonal violent crime,A,0,B
+sea-level rise,natural heritage sites,A,0,B
+hot days,water resource,A,0,B
+higher temperature,carbon sinks,A,0,B
+livelihood,productivity gap,A,0,B
+flood,secondary education,A,0,B
+woody- plant encroachment,livestock production,A,0,B
+el niño,el niño,A,0,B
+el niño,drought,B,0,B
+extreme precipitation,economic growth,A,0,B
+higher temperature,suicide rates,A,0,B
+anthropogenic warming,river flooding,A,0,B
+el niño,higher temperature,A,0,B
+weather anomalies,migration,A,0,B
+sea-level rise,river flooding,A,0,B
+enso,drought,A,0,B
+enso,higher temperature,B,0,B

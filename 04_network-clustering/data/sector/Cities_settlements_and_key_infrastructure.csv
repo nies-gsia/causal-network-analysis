@@ -1,0 +1,194 @@
+source,target,origin,conflict_reverse,resolved_by
+sea-level rise,urban land,A,0,B
+sea-level rise,storm surge,B,0,B
+sea-level rise,coastal flooding,A+B,0,B
+sea-level rise,flood,A+B,0,B
+sea-level rise,inundation,B,0,B
+sea-level rise,migration,A+B,0,B
+storm surge,flood,B,0,B
+flood,food security,B,0,B
+flood,housing,B,0,B
+flood,inundation,B,0,B
+flood,livelihood,B,0,B
+flood,migration,B,0,B
+flood,mortality,B,0,B
+flood,sanitation,B,0,B
+flood,transportation,B,0,B
+flood,vector-borne diseas,B,0,B
+flood,water quality,B,0,B
+flood,crop yield,B,0,B
+migration,human well-being,B,0,B
+migration,livelihood,B,0,B
+food security,livelihood,B,0,B
+food security,malnutrition,B,0,B
+food security,armed conflict,B,0,B
+livelihood,human well-being,B,0,B
+livelihood,migration,B,0,B
+transportation,energy demand,B,0,B
+transportation,tourism,B,0,B
+transportation,trade,B,0,B
+vector-borne diseas,morbidity,B,0,B
+vector-borne diseas,mortality,B,0,B
+crop yield,food security,B,0,B
+drought,food security,A+B,0,B
+armed conflict,poverty,B,0,B
+poverty,sanitation,B,0,B
+poverty,social vulnerability,B,0,B
+poverty,food security,B,0,B
+poverty,hunger,B,0,B
+poverty,malnutrition,B,0,B
+poverty,armed conflict,B,0,B
+drought,food production,B,0,B
+drought,heat stress,B,0,B
+drought,livestock production,B,0,B
+drought,migration,A+B,0,B
+drought,mortality,B,0,B
+drought,scarcity,B,0,B
+drought,soil moisture,B,0,B
+drought,tree mortality,B,0,B
+drought,wildfire,B,0,B
+drought,crop yield,B,0,B
+heat stress,livestock production,B,0,B
+heat stress,mortality,A+B,0,B
+livestock production,food security,B,0,B
+livestock production,gdp,B,0,B
+livestock production,ghg emission,B,0,B
+wildfire,ghg emission,B,0,B
+wildfire,mortality,B,0,B
+wildfire,smoke,B,0,B
+wildfire,tree mortality,B,0,B
+wildfire,biodiversity,B,0,B
+wildfire,land use change,B,0,B
+gdp,income,B,0,B
+biodiversity,food security,B,0,B
+biodiversity,resilience,B,0,B
+biodiversity,tourism,B,0,B
+biodiversity,fishery,B,0,B
+biodiversity,wildfire,B,0,B
+land use change,ghg emission,B,0,B
+land use change,wildfire,B,0,B
+flood,traffic management,A,0,B
+energy demand,ghg emission,B,0,B
+tourism,livelihood,B,0,B
+trade,food security,B,0,B
+trade,livelihood,B,0,B
+drought,population movement,A,0,B
+drought hazards,urban land,A,0,B
+drought,floods,A,0,B
+higher temperature,water resource,A,0,B
+water resource,scarcity,B,0,B
+higher temperature,labour productivity,B,0,B
+higher temperature,livestock production,B,0,B
+higher temperature,malaria,B,0,B
+higher temperature,mortality,B,0,B
+higher temperature,oxygen,B,0,B
+higher temperature,phytoplankton,B,0,B
+higher temperature,sea-level rise,B,0,B
+higher temperature,snow,B,0,B
+higher temperature,storm,B,0,B
+higher temperature,vector-borne diseas,B,0,B
+higher temperature,water temperature,B,0,B
+higher temperature,wildfire,B,0,B
+higher temperature,air conditioning,B,0,B
+higher temperature,aridity,B,0,B
+higher temperature,biodiversity,B,0,B
+higher temperature,dengue,B,0,B
+higher temperature,drought,B,0,B
+higher temperature,extinction,B,0,B
+higher temperature,fishery,B,0,B
+higher temperature,heat stress,B,0,B
+snow,drought,B,0,B
+snow,glacier,B,0,B
+snow,runoff,B,0,B
+storm,extreme precipitation,B,0,B
+storm,flood,B,0,B
+air conditioning,electricity,B,0,B
+air conditioning,heat stress,B,0,B
+air conditioning,morbidity,B,0,B
+air conditioning,mortality,B,0,B
+aridity,drought,B,0,B
+aridity,wildfire,B,0,B
+fishery,food security,B,0,B
+fishery,income,B,0,B
+fishery,livelihood,B,0,B
+fishery,biodiversity,B,0,B
+runoff,flood,B,0,B
+extreme precipitation,flood,B,0,B
+extreme precipitation,runoff,B,0,B
+extreme precipitation,wildfire,B,0,B
+extreme precipitation,drought,B,0,B
+extreme precipitation,evapotranspiration,B,0,B
+resilience,vector-borne diseas,B,0,B
+resilience,food security,B,0,B
+resilience,human well-being,B,0,B
+resilience,livelihood,B,0,B
+resilience,poverty,B,0,B
+income,inequality,B,0,B
+income,inequity,B,0,B
+income,livelihood,B,0,B
+income,malnutrition,B,0,B
+income,migration,B,0,B
+income,poverty,B,0,B
+income,food security,B,0,B
+future urbanisation,higher temperature,A,0,B
+heat stress,labour capacity,A,0,B
+higher temperature,global economic productivity,A,0,B
+extreme precipitation,global land area,A,0,B
+flood,urban flood damage,A,0,B
+higher temperature,water scarcity,A,0,B
+droughts,water resource,A,0,B
+drought,water scarcity,A,0,B
+migration,water security issues,A,0,B
+cold waves,higher regional variability,A,0,B
+cold waves,gas production,A,0,B
+cold waves,energy demand,A,0,B
+migration,"precarious, resource-dependent livelihoods",A,0,B
+drought months,migration,A,0,B
+low mobility,migration,A,0,B
+flood,electricity supply disruptions,A,0,B
+higher temperature,power system costs,A,0,B
+income inequality,economic productivity,A,0,B
+flood,railway assets,A,0,B
+flood,land use change,A,0,B
+flood,road blockages,A,0,B
+sea-level rise,coastal infrastructure,A,0,B
+sea-level rise,fresh groundwater,A,0,B
+heat stress,longer droughts,A,0,B
+drought,pollutant concentration,A,0,B
+green infrastructure,heat stress,A,0,B
+green infrastructure,flood,B,0,B
+heat stress,water scarcity,A,0,B
+air pollution,mortality,A,0,B
+heat stress,urban heat island effects,A,0,B
+warmer temperatures,water resource,A,0,B
+flood,sanitation infrastructure,A,0,B
+flood,supply chains,A,0,B
+conventional zoning,land use change,A,0,B
+soft land cover,green infrastructure,A,0,B
+coastal flooding,coastal flooding,A,0,B
+flood,flood waters,A,0,B
+sea-level rise,landward retreat,A,0,B
+higher temperature,extreme precipitation,A,0,B
+water infrastructure,sanitation infrastructure,A,0,B
+wastewater treatment plants,air pollution,A,0,B
+public water supply systems,water resource,A,0,B
+extreme precipitation,polluted runoff,A,0,B
+heat stress,morbidity,A,0,B
+extreme precipitation,infrastructure degradation,A,0,B
+heat stress,economic productivity,A,0,B
+lower rainfall,water resource,A,0,B
+vegetation corridors,flood,A,0,B
+urban trees,ozone concentration,A,0,B
+cold weather,mortality,A,0,B
+drought,pest insect fitness,A,0,B
+drought,urban trees,A,0,B
+flood,electricity services,A,0,B
+sand dams,water resource,A,0,B
+green stormwater infrastructure,extreme precipitation,A,0,B
+flood,home values,A,0,B
+heat stress,long-term human migration,A,0,B
+heat stress,electricity spot markets,A,0,B
+flood,transport networks,A,0,B
+cold waves,mortality,A,0,B
+heat stress,labour productivity,A,0,B
+sea-level rise,emergency response spatial accessibility,A,0,B

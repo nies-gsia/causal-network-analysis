@@ -1,0 +1,82 @@
+node_id,canonical_text,aliases,freq,degree_in,degree_out,node_category,label_confidence
+n_000000,higher temperature,higher temperature,16,0,0,other,0.95
+n_000001,property crime,property crime,2,0,0,damage,0.24
+n_000002,drier surface,drier surface,2,0,0,other,0.66
+n_000003,drought,drought,14,0,0,damage,0.55
+n_000004,snow,snow,4,0,0,damage,0.25
+n_000005,wildfire,wildfire,18,0,0,damage,0.7
+n_000006,coastal development,coastal development,2,0,0,adaptation,0.32
+n_000007,storm,storm,16,0,0,damage,0.38
+n_000008,crop yield,crop yield,8,0,0,loss,0.78
+n_000009,wildland fires,wildland fires,2,0,0,damage,0.66
+n_000010,synchronous fire danger,synchronous fire danger,2,0,0,damage,0.58
+n_000011,open ocean oxygen,open ocean oxygen,2,0,0,adaptation,0.06
+n_000012,extreme precipitation,extreme precipitation,8,0,0,damage,0.6
+n_000013,sea ice conditions,sea ice conditions,2,0,0,adaptation,0.32
+n_000014,fisheries,fisheries,14,0,0,loss,0.6
+n_000015,water quality,water quality,4,0,0,adaptation,0.52
+n_000016,water resource,water resource,10,0,0,adaptation,0.52
+n_000017,glacial mass,glacial mass,2,0,0,other,0.66
+n_000018,riparian buffers,riparian buffers,2,0,0,adaptation,0.86
+n_000019,livestock heat stress,livestock heat stress,2,0,0,loss,0.74
+n_000020,timber production,timber production,2,0,0,loss,0.6
+n_000021,long-term warming,long-term warming,2,0,0,adaptation,0.32
+n_000022,ozone exposure,ozone exposure,2,0,0,damage,0.52
+n_000023,heat stress,heat stress,16,0,0,loss,0.7
+n_000024,habs,habs,4,0,0,adaptation,0.32
+n_000025,feed conversion,feed conversion,2,0,0,other,0.7
+n_000026,resilience,resilience,6,0,0,adaptation,0.7
+n_000027,cotton yields,cotton yields,2,0,0,loss,0.66
+n_000028,perennial crop development,perennial crop development,2,0,0,adaptation,0.62
+n_000029,season precipitation,season precipitation,2,0,0,adaptation,0.32
+n_000030,migration,migration,8,0,0,adaptation,0.7
+n_000031,mortality,mortality,16,0,0,loss,0.99
+n_000032,energy demand,energy demand,4,0,0,adaptation,0.35
+n_000033,sea-level rise,sea-level rise,16,0,0,damage,0.6
+n_000034,gdp,gdp,2,0,0,loss,0.7
+n_000035,green infrastructure,green infrastructure,6,0,0,adaptation,0.7
+n_000036,urban flooding,urban flooding,4,0,0,damage,0.74
+n_000037,high-intensity rainfall events,high-intensity rainfall events,2,0,0,damage,0.55
+n_000038,morbidity high temperatures,morbidity high temperatures,2,0,0,loss,0.86
+n_000039,treatment costs,treatment costs,2,0,0,damage,0.66
+n_000040,cold temperatures,cold temperatures,2,0,0,damage,0.24
+n_000041,respiratory infections,respiratory infections,2,0,0,loss,0.74
+n_000042,relative risks,relative risks,4,0,0,adaptation,0.35
+n_000043,select tourism activities,select tourism activities,2,0,0,adaptation,0.32
+n_000044,tourism,tourism,4,0,0,adaptation,0.35
+n_000045,labour productivity,labour productivity,4,0,0,loss,0.66
+n_000046,attributable risk,attributable risk,2,0,0,other,0.86
+n_000047,flooding,flooding,2,0,0,damage,0.7
+n_000048,climate hazards,climate hazards,2,0,0,damage,0.35
+n_000049,settlement,settlement,2,0,0,adaptation,0.32
+n_000050,wildfire activity,wildfire activity,2,0,0,damage,0.6
+n_000051,ecosystem transformation,ecosystem transformation,2,0,0,loss,0.66
+n_000052,freshwater resources,freshwater resources,4,0,0,loss,0.6
+n_000053,nutrient loading,nutrient loading,2,0,0,damage,0.58
+n_000054,nutritional security,nutritional security,2,0,0,loss,0.66
+n_000055,coastal ecosystems,coastal ecosystems,2,0,0,loss,0.6
+n_000056,new vegetation types,new vegetation types,2,0,0,adaptation,0.58
+n_000057,soil deterioration,soil deterioration,2,0,0,loss,0.7
+n_000058,prosperity,prosperity,2,0,0,loss,0.55
+n_000059,excessive warming,excessive warming,2,0,0,damage,0.42
+n_000060,asset management programmes,asset management programmes,2,0,0,adaptation,0.58
+n_000061,to aridification,to aridification,2,0,0,other,0.86
+n_000062,cultural burning,cultural burning,2,0,0,adaptation,0.86
+n_000063,carbon storage,carbon storage,6,0,0,adaptation,0.52
+n_000064,forest preservation,forest preservation,2,0,0,adaptation,0.66
+n_000065,soil erosion,soil erosion,2,0,0,damage,0.7
+n_000066,net economic losses,net economic losses,2,0,0,loss,0.74
+n_000067,seawater intrusion,seawater intrusion,2,0,0,damage,0.74
+n_000068,recreation,recreation,2,0,0,adaptation,0.35
+n_000069,building heating,building heating,2,0,0,adaptation,0.32
+n_000070,suicide rates,suicide rates,2,0,0,loss,0.74
+n_000071,cold weather,cold weather,2,0,0,damage,0.24
+n_000072,economic growth,economic growth,2,0,0,adaptation,0.35
+n_000073,insect pests,insect pests,2,0,0,damage,0.52
+n_000074,aquaculture,aquaculture,2,0,0,adaptation,0.6
+n_000075,coastal squeeze,coastal squeeze,2,0,0,loss,0.66
+n_000076,extreme cold events,extreme cold events,2,0,0,damage,0.55
+n_000077,water security,water security,2,0,0,adaptation,0.6
+n_000078,environmental flows,environmental flows,2,0,0,adaptation,0.58
+n_000079,cold waves,cold waves,2,0,0,damage,0.55
+n_000080,future heat waves,future heat waves,2,0,0,damage,0.52

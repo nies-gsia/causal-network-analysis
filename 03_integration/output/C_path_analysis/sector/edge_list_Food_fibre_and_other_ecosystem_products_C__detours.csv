@@ -1,0 +1,43 @@
+u,v,b_edge,alt_path_len,alt_path_nodes,alt_path_edge_origins,alt_uses_nonB_edge
+drought,food production,drought -> food production,2,drought -> livestock production -> food production,B ; A,1
+drought,migration,drought -> migration,2,drought -> livelihood -> migration,A ; B,1
+drought,wildfire,drought -> wildfire,2,drought -> biodiversity -> wildfire,A ; B,1
+heat stress,livestock production,heat stress -> livestock production,4,heat stress -> crop yield -> aridity -> drought -> livestock production,A ; A ; B ; B,1
+heat stress,mortality,heat stress -> mortality,4,heat stress -> crop yield -> aridity -> wildfire -> mortality,A ; A ; B ; B,1
+livestock production,food security,livestock production -> food security,2,livestock production -> resilience -> food security,A ; A+B,1
+migration,human well-being,migration -> human well-being,2,migration -> livelihood -> human well-being,A+B ; B,1
+wildfire,land use change,wildfire -> land use change,5,wildfire -> biodiversity -> fishery -> aquaculture -> agroforestry -> land use change,B ; B ; A ; A ; A+B,1
+food security,livelihood,food security -> livelihood,3,food security -> armed conflict -> migration -> livelihood,B ; A ; A+B,1
+biodiversity,resilience,biodiversity -> resilience,5,biodiversity -> fishery -> aquaculture -> drought -> livestock production -> resilience,B ; A ; A ; B ; A,1
+biodiversity,tourism,biodiversity -> tourism,4,biodiversity -> flood risk management -> flood -> transportation -> tourism,A ; B ; B ; B,1
+biodiversity,wildfire,biodiversity -> wildfire,4,biodiversity -> fishery -> aquaculture -> drought -> wildfire,B ; A ; A ; B,1
+crop yield,food security,crop yield -> food security,3,crop yield -> aridity -> drought -> food security,A ; B ; A+B,1
+income,livelihood,income -> livelihood,2,income -> migration -> livelihood,B ; A+B,1
+income,food security,income -> food security,2,income -> inequity -> food security,B ; A,1
+resilience,livelihood,resilience -> livelihood,2,resilience -> food security -> livelihood,A+B ; B,1
+resilience,poverty,resilience -> poverty,3,resilience -> food security -> armed conflict -> poverty,A+B ; B ; B,1
+fishery,food security,fishery -> food security,2,fishery -> biodiversity -> food security,B ; A+B,1
+fishery,income,fishery -> income,5,fishery -> aquaculture -> drought -> livestock production -> gdp -> income,A ; A ; B ; B ; B,1
+fishery,livelihood,fishery -> livelihood,2,fishery -> migration -> livelihood,A ; A+B,1
+fishery,biodiversity,fishery -> biodiversity,3,fishery -> aquaculture -> drought -> biodiversity,A ; A ; A,1
+flood,livelihood,flood -> livelihood,2,flood -> migration -> livelihood,B ; A+B,1
+flood,vector-borne diseas,flood -> vector-borne diseas,6,flood -> crop yield -> aridity -> drought -> livestock production -> resilience -> vector-borne diseas,B ; A ; B ; B ; A ; B,1
+trade,livelihood,trade -> livelihood,2,trade -> food security -> livelihood,A+B ; B,1
+inequity,poverty,inequity -> poverty,3,inequity -> food security -> armed conflict -> poverty,A ; B ; B,1
+higher temperature,labour productivity,higher temperature -> labour productivity,2,higher temperature -> heat stress -> labour productivity,B ; A,1
+higher temperature,sea-level rise,higher temperature -> sea-level rise,3,higher temperature -> storm -> extreme precipitation -> sea-level rise,B ; B ; A,1
+higher temperature,vector-borne diseas,higher temperature -> vector-borne diseas,3,higher temperature -> storm -> resilience -> vector-borne diseas,B ; A ; B,1
+higher temperature,aridity,higher temperature -> aridity,3,higher temperature -> drought -> crop yield -> aridity,B ; A+B ; A,1
+higher temperature,biodiversity,higher temperature -> biodiversity,2,higher temperature -> drought -> biodiversity,B ; A,1
+snow,drought,snow -> drought,5,snow -> runoff -> flood -> crop yield -> aridity -> drought,B ; B ; B ; A ; B,1
+air conditioning,morbidity,air conditioning -> morbidity,5,air conditioning -> heat stress -> livestock production -> resilience -> vector-borne diseas -> morbidity,B ; B ; A ; B ; B,1
+aridity,drought,aridity -> drought,5,aridity -> wildfire -> biodiversity -> fishery -> aquaculture -> drought,B ; B ; B ; A ; A,1
+extreme precipitation,flood,extreme precipitation -> flood,2,extreme precipitation -> sea-level rise -> flood,A ; B,1
+extreme precipitation,drought,extreme precipitation -> drought,4,extreme precipitation -> flood -> crop yield -> aridity -> drought,B ; B ; A ; B,1
+aquaculture,livelihood,aquaculture -> livelihood,2,aquaculture -> agroforestry -> livelihood,A ; B,1
+food system,livelihood,food system -> livelihood,2,food system -> employment -> livelihood,A ; B,1
+food system,food security,food system -> food security,2,food system -> resilience -> food security,B ; A+B,1
+ozone,mortality,ozone -> mortality,4,ozone -> crop yield -> aridity -> drought -> mortality,A ; A ; B ; B,1
+agroforestry,livelihood,agroforestry -> livelihood,2,agroforestry -> food security -> livelihood,A+B ; B,1
+water resource,scarcity,water resource -> scarcity,4,water resource -> fishery -> aquaculture -> drought -> scarcity,A ; A ; A ; B,1
+ocean acidification,aquaculture,ocean acidification -> aquaculture,2,ocean acidification -> fishery -> aquaculture,A+B ; A,1

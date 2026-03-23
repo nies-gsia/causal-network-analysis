@@ -1,0 +1,27 @@
+u,v,b_edge,alt_path_len,alt_path_nodes,alt_path_edge_origins,alt_uses_nonB_edge
+higher temperature,livestock production,higher temperature -> livestock production,2,higher temperature -> drought -> livestock production,A+B ; B,1
+higher temperature,snow,higher temperature -> snow,2,higher temperature -> heat stress -> snow,B ; A,1
+higher temperature,storm,higher temperature -> storm,2,higher temperature -> sea-level rise -> storm,B ; A,1
+higher temperature,dengue,higher temperature -> dengue,2,higher temperature -> landslides -> dengue,A ; A,1
+sea-level rise,coastal flooding,sea-level rise -> coastal flooding,2,sea-level rise -> storm -> coastal flooding,A ; A,1
+sea-level rise,flood,sea-level rise -> flood,2,sea-level rise -> storm -> flood,A ; B,1
+sea-level rise,migration,sea-level rise -> migration,2,sea-level rise -> flood -> migration,B ; A+B,1
+storm,flood,storm -> flood,2,storm -> extreme precipitation -> flood,B ; A+B,1
+wildfire,mortality,wildfire -> mortality,3,wildfire -> land use change -> flood -> mortality,B ; A ; B,1
+wildfire,biodiversity,wildfire -> biodiversity,2,wildfire -> land use change -> biodiversity,B ; A,1
+air conditioning,morbidity,air conditioning -> morbidity,6,air conditioning -> heat stress -> wildfire -> biodiversity -> resilience -> vector-borne diseas -> morbidity,B ; A ; B ; B ; B ; B,1
+biodiversity,food security,biodiversity -> food security,2,biodiversity -> fishery -> food security,B ; A+B,1
+biodiversity,tourism,biodiversity -> tourism,5,biodiversity -> wildfire -> land use change -> flood -> transportation -> tourism,B ; B ; A ; B ; B,1
+heat stress,livestock production,heat stress -> livestock production,3,heat stress -> snow -> drought -> livestock production,A ; B ; B,1
+heat stress,mortality,heat stress -> mortality,2,heat stress -> wildfire -> mortality,A ; B,1
+drought,food security,drought -> food security,2,drought -> livestock production -> food security,B ; A+B,1
+drought,livestock production,drought -> livestock production,2,drought -> heat stress -> livestock production,A+B ; B,1
+drought,migration,drought -> migration,2,drought -> wildfire -> migration,B ; A,1
+drought,wildfire,drought -> wildfire,2,drought -> heat stress -> wildfire,A+B ; A,1
+drought,crop yield,drought -> crop yield,4,drought -> wildfire -> land use change -> flood -> crop yield,B ; B ; A ; B,1
+extreme precipitation,runoff,extreme precipitation -> runoff,2,extreme precipitation -> snow -> runoff,A ; B,1
+extreme precipitation,wildfire,extreme precipitation -> wildfire,2,extreme precipitation -> heat stress -> wildfire,A ; A,1
+land use change,wildfire,land use change -> wildfire,2,land use change -> biodiversity -> wildfire,A ; B,1
+deforestation,ghg emission,deforestation -> ghg emission,2,deforestation -> land degradation -> ghg emission,A ; B,1
+agroforestry,biodiversity,agroforestry -> biodiversity,2,agroforestry -> land use change -> biodiversity,B ; A,1
+agroforestry,livelihood,agroforestry -> livelihood,2,agroforestry -> food security -> livelihood,A+B ; B,1
