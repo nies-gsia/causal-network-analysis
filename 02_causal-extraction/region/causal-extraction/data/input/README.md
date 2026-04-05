@@ -8,4 +8,4 @@
   - area/IPCC_AR6_WGII_Chapter14_NorthAmerica.pdf
   - area/IPCC_AR6_WGII_Chapter15_SmallIslands.pdf
 
-2. Put the files within this repository: 02_causal-extraction/area/causal-extraction/data/input
+2. Put the files within this repository: 02_causal-extraction/region/causal-extraction/data/input
