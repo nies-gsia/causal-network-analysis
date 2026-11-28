@@ -1,0 +1,26 @@
+# Original source PDF files
+01_skeleton-construction/data/pdfs_raw/*.pdf
+02_causal-extraction/region/causal-extraction/data/input/*.pdf
+02_causal-extraction/sector/causal-extraction/data/input/*.pdf
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+desktop.ini
