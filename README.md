@@ -52,3 +52,8 @@ The datasets generated during this study are available at:
 An archived version of this repository is available on Zenodo:
 
 [ZENODO_DOI]
+
+## License
+
+The code in this repository is licensed under the BSD 3-Clause License.
+See the [LICENSE](LICENSE) file for details.
