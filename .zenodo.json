@@ -1,0 +1,24 @@
+{
+  "title": "Code for: Constructing causal networks of loss and damage and adaptation from reported causal relationships using deep learning and expert knowledge",
+  "description": "Research code for constructing and analysing causal networks of climate-related loss and damage and adaptation from reported causal relationships. The repository includes code for skeleton network construction, causal relation extraction, network integration, and network clustering.",
+  "creators": [
+    {
+      "name": "Odaka, Mitsuhiro",
+      "affiliation": "National Institute for Environmental Studies, Tsukuba, Japan",
+      "orcid": "0000-0001-8725-3366"
+    }
+  ],
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "mit",
+  "language": "eng",
+  "keywords": [
+    "Climate change",
+    "Loss and damage",
+    "Adaptation",
+    "Causal networks",
+    "Causal relation extraction",
+    "Deep learning",
+    "Network analysis"
+  ]
+}
