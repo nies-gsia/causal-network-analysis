@@ -1,0 +1,21 @@
+group,candidate_id,cause,effect,importance_score,importance_group,n_semantic,n_inclusive,n_additional_semantic,n_additional_inclusive,original_occurrence_detected
+area,area_REF_001,Longer-term climate change,Increased migration flows across Asia,4,high,2,2,1,1,1
+area,area_REF_010,Climate change,Promotion of invasion by Ambrosia artemisiifolia,3,low_medium,1,1,0,0,1
+area,area_REF_034,Early snowmelt and an extended growing season,Prolonged pasture use,3,low_medium,1,1,0,0,1
+area,area_REF_039,Agricultural water resource management,Reduced drought risk,4,high,1,1,0,0,1
+area,area_REF_042,Future agricultural water resource policies,Potentially important effects on crop production,3,low_medium,1,1,0,0,1
+area,area_REF_048,Structural interventions in existing drainage systems,A 7–19% reduction in flooding risk,4,high,1,1,0,0,1
+area,area_REF_061,Adoption of global dietary guidelines,Prevention of 5.1 million deaths per year,5,high,1,1,0,0,1
+area,area_REF_071,Initiative by non-co-op farmers,Market sale of apples grown without leaf-picking,2,low_medium,1,1,0,0,1
+area,area_REF_085,Providing information alone,Is insufficient to mobilise public action on climate change,3,low_medium,1,1,0,0,1
+area,area_REF_089,Engaging communities in documenting and understanding long-term trends and practices,Will enable IKLK to contribute to the design of appropriate climate adaptation measures,4,high,1,1,0,0,1
+sector,sector_REF_092,Irrigation,Reduced river flows,3,low_medium,1,1,0,0,1
+sector,sector_REF_107,Climate change,Changes in erosion,3,low_medium,1,2,0,1,1
+sector,sector_REF_108,Climate change,Changes in sediment load,3,low_medium,1,2,0,1,1
+sector,sector_REF_113,Water supply disruptions caused by extreme weather events,Impacts on mental health,4,high,1,1,0,0,1
+sector,sector_REF_124,Deterioration in the quality of nearby feed,Reduced livestock populations,3,low_medium,1,1,0,0,1
+sector,sector_REF_133,Global warming of 3.2–5.4°C,Global glacier mass loss of 36 ± 20%,5,high,1,1,0,0,1
+sector,sector_REF_157,Interest in assessing adaptations with documented outcomes,Restriction of the analysis to 359 unique articles measuring adaptation outcomes,1,low_medium,1,2,0,1,1
+sector,sector_REF_165,"Economic, institutional, developmental and political barriers",Constraints on climate adaptation planning approaches,4,high,1,2,0,1,1
+sector,sector_REF_168,A long-term decrease in groundwater tables,A direct effect on water availability,4,high,1,1,0,0,1
+sector,sector_REF_172,Irrigation,Effective adaptation to water-induced stress,4,high,1,4,0,3,1

@@ -1,0 +1,152 @@
+[
+  {
+    "reference_audit_id": "area_REF_CAND_001",
+    "atomic_id": "area_REF_CAND_001_A01",
+    "cause": "Rising temperatures",
+    "effect": "Greater likelihood of heatwaves",
+    "essential_conditions": [
+      "Across Asia"
+    ],
+    "relationship_status": "general",
+    "supplementary_information": [
+      "Medium confidence"
+    ],
+    "reason": "The excerpt supports an increase in the likelihood of heatwaves across Asia. The reference already contains one cause and one effect; the other outcomes listed in the excerpt are outside its scope.",
+    "decomposition_status": "validated"
+  },
+  {
+    "reference_audit_id": "area_REF_CAND_035",
+    "atomic_id": "area_REF_CAND_035_A01",
+    "cause": "Risk perception",
+    "effect": "Motivation to undertake adaptation",
+    "essential_conditions": [
+      "Evidence in Asia comes primarily from agriculture and disaster risk reduction.",
+      "Evidence is stronger for individual adaptation than for decisions by governments and private-sector actors."
+    ],
+    "relationship_status": "general",
+    "supplementary_information": [
+      "The source assigns high confidence to the overall finding about factors motivating adaptation."
+    ],
+    "reason": "The excerpt identifies risk perception as a distinct motivating factor without specifying its effect size or how motivation changes as perceived risk changes.",
+    "decomposition_status": "validated"
+  },
+  {
+    "reference_audit_id": "area_REF_CAND_035",
+    "atomic_id": "area_REF_CAND_035_A02",
+    "cause": "Perceived self-efficacy",
+    "effect": "Motivation to undertake adaptation",
+    "essential_conditions": [
+      "Evidence in Asia comes primarily from agriculture and disaster risk reduction.",
+      "Evidence is stronger for individual adaptation than for decisions by governments and private-sector actors."
+    ],
+    "relationship_status": "general",
+    "supplementary_information": [
+      "The source assigns high confidence to the overall finding about factors motivating adaptation."
+    ],
+    "reason": "The excerpt lists perceived self-efficacy separately as a motivating factor. The relationship concerns motivation, not whether adaptation actually occurs.",
+    "decomposition_status": "validated"
+  },
+  {
+    "reference_audit_id": "area_REF_CAND_035",
+    "atomic_id": "area_REF_CAND_035_A03",
+    "cause": "Sociocultural norms and beliefs",
+    "effect": "Motivation to undertake adaptation",
+    "essential_conditions": [
+      "Evidence in Asia comes primarily from agriculture and disaster risk reduction.",
+      "Evidence is stronger for individual adaptation than for decisions by governments and private-sector actors."
+    ],
+    "relationship_status": "general",
+    "supplementary_information": [
+      "The source assigns high confidence to the overall finding about factors motivating adaptation."
+    ],
+    "reason": "The excerpt identifies sociocultural norms and beliefs as a grouped factor and does not establish their separate effects.",
+    "decomposition_status": "validated"
+  },
+  {
+    "reference_audit_id": "area_REF_CAND_035",
+    "atomic_id": "area_REF_CAND_035_A04",
+    "cause": "Previous experiences of impacts",
+    "effect": "Motivation to undertake adaptation",
+    "essential_conditions": [
+      "Evidence in Asia comes primarily from agriculture and disaster risk reduction.",
+      "Evidence is stronger for individual adaptation than for decisions by governments and private-sector actors."
+    ],
+    "relationship_status": "general",
+    "supplementary_information": [
+      "The source assigns high confidence to the overall finding about factors motivating adaptation."
+    ],
+    "reason": "The excerpt identifies prior experience of impacts as a distinct motivating factor; it does not make the same claim about past impacts regardless of whether they were experienced.",
+    "decomposition_status": "validated"
+  },
+  {
+    "reference_audit_id": "area_REF_CAND_035",
+    "atomic_id": "area_REF_CAND_035_A05",
+    "cause": "Levels of education and awareness",
+    "effect": "Motivation to undertake adaptation",
+    "essential_conditions": [
+      "Evidence in Asia comes primarily from agriculture and disaster risk reduction.",
+      "Evidence is stronger for individual adaptation than for decisions by governments and private-sector actors."
+    ],
+    "relationship_status": "general",
+    "supplementary_information": [
+      "The source assigns high confidence to the overall finding about factors motivating adaptation."
+    ],
+    "reason": "The excerpt identifies levels of education and awareness together and does not establish their separate effects.",
+    "decomposition_status": "validated"
+  },
+  {
+    "reference_audit_id": "area_REF_CAND_038",
+    "atomic_id": "area_REF_CAND_038_A01",
+    "cause": "Climate-smart agriculture, ecosystem-based disaster risk reduction and investment in urban blue–green infrastructure",
+    "effect": "Simultaneous progress toward adaptation, mitigation and Sustainable Development Goals",
+    "essential_conditions": [],
+    "relationship_status": "general",
+    "supplementary_information": [
+      "The assessment is stated with high confidence.",
+      "The excerpt identifies these options as opportunities for climate-resilient development pathways in Asia."
+    ],
+    "reason": "The excerpt makes a general claim about the listed options and emphasizes simultaneous progress. It does not establish separate effects for each option or state that all three must be implemented together.",
+    "decomposition_status": "validated"
+  },
+  {
+    "reference_audit_id": "sector_REF_CAND_001",
+    "atomic_id": "sector_REF_CAND_001_A01",
+    "cause": "Combined climatic and non-climatic pressures on water availability",
+    "effect": "Severe water scarcity during at least part of the year",
+    "essential_conditions": [],
+    "relationship_status": "observed (current estimate; medium confidence)",
+    "supplementary_information": [
+      "Roughly half of the world's approximately 8 billion people are estimated to experience this scarcity."
+    ],
+    "reason": "The excerpt attributes severe water scarcity to climatic and non-climatic factors together without establishing their separate effects. The part-year duration qualifies the effect, while the estimated share of the global population describes its prevalence rather than a condition for the causal relationship.",
+    "decomposition_status": "validated"
+  },
+  {
+    "reference_audit_id": "sector_REF_CAND_034",
+    "atomic_id": "sector_REF_CAND_034_A01",
+    "cause": "Limited water resources",
+    "effect": "Potential to reach biophysical limits to adaptation",
+    "essential_conditions": [
+      "Warming exceeds 1.5°C.",
+      "Applies to small islands and to regions dependent on glaciers and snowmelt."
+    ],
+    "relationship_status": "projected",
+    "supplementary_information": [
+      "Medium confidence for small islands.",
+      "Medium confidence for regions dependent on glaciers and snowmelt."
+    ],
+    "reason": "The evidence identifies one cause and one projected effect. The two settings define where the relationship applies, and the wording indicates that the limits could be reached, not that they have been reached.",
+    "decomposition_status": "validated"
+  },
+  {
+    "reference_audit_id": "sector_REF_CAND_036",
+    "atomic_id": "sector_REF_CAND_036_A01",
+    "cause": "Adequate and safe water",
+    "effect": "Ability to meet sustainable development goals and pursue climate-resilient systems transitions",
+    "essential_conditions": [],
+    "relationship_status": "general",
+    "supplementary_information": [],
+    "reason": "Original relationship retained after failed validation.",
+    "decomposition_status": "original_retained"
+  }
+]
