@@ -68,6 +68,8 @@ The data files do not include the source passages from the IPCC report. The pass
 
 Notebook `15` uses pandas and the [Water assessment data](region/causal-extraction/data/outputs/validation/water_final_evaluation/README.md). It runs independently of the extraction notebooks and requires no API key or source PDFs.
 
+The [aggregation script](annotation_tool/README.md) writes the Water judgments, agreement statistics and final decisions to CSV files.
+
 ## Output
 
 The resulting regional and sectoral node and edge lists are used in `03_integration`.
