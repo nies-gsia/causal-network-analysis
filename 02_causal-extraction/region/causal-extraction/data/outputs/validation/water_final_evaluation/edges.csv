@@ -1,0 +1,235 @@
+edge_id,evaluation_edge_id,cause,effect,source_location,source_section
+W001,sector_EDGE_0001,drought,yield losses,p5_s27,main_text
+W002,sector_EDGE_0002,plant utilisation rates,hydropower production,p5_s28,main_text
+W003,sector_EDGE_0003,flood,gdp,p6_s17,main_text
+W004,sector_EDGE_0004,"irrigation, rainwater",soil moisture,p6_s24,main_text
+W005,sector_EDGE_0005,large- scale irrigation,precipitation change,p6_s28,main_text
+W006,sector_EDGE_0006,moderate population growth,population growth,p9_s9,main_text
+W007,sector_EDGE_0007,hydrological cycle,conflicts,p9_s15,main_text
+W008,sector_EDGE_0008,soil moisture,water security,p9_s15,main_text
+W009,sector_EDGE_0009,cryosphere runoff,water quality,p9_s15,main_text
+W010,sector_EDGE_0010,droughts groundwater,sediment load,p9_s15,main_text
+W011,sector_EDGE_0011,soil erosion,conflicts,p9_s15,main_text
+W012,sector_EDGE_0012,water resource,water scarcity,p11_s0,main_text
+W013,sector_EDGE_0013,water services,water quality,p12_s3,main_text
+W014,sector_EDGE_0014,carbon capture,water security,p12_s16,main_text
+W015,sector_EDGE_0015,reforestation,water security,p12_s16,main_text
+W016,sector_EDGE_0016,precipitation changes,desertification,p13_s4,main_text
+W017,sector_EDGE_0017,water cycle,population growth,p13_s9,main_text
+W018,sector_EDGE_0018,water quality,water resource,p13_s29,main_text
+W019,sector_EDGE_0019,ghg emission,extreme precipitation,p14_s17,main_text
+W020,sector_EDGE_0020,irrigation,groundwater levels,p14_s30,main_text
+W021,sector_EDGE_0021,stomatal opening,water cycle,p15_s8,main_text
+W022,sector_EDGE_0022,hydrological cycle,global water cycle,p15_s12,main_text
+W023,sector_EDGE_0023,soil moisture,dry seasons,p17_s2,main_text
+W024,sector_EDGE_0024,extreme precipitation,weather regimes,p17_s2,main_text
+W025,sector_EDGE_0025,particular ghg emissions,extreme precipitation,p17_s7,main_text
+W026,sector_EDGE_0026,extreme precipitation,soil moisture,p19_s1,main_text
+W027,sector_EDGE_0027,soil moisture,surface soil moisture,p19_s12,main_text
+W028,sector_EDGE_0028,cryospheric changes,hydropower production,p20_s26,main_text
+W029,sector_EDGE_0029,land use changes,runoff,p22_s8,main_text
+W030,sector_EDGE_0030,flood,river flooding,p23_s28,main_text
+W031,sector_EDGE_0031,situ streamflow,river flooding,p23_s35,main_text
+W032,sector_EDGE_0032,flood,landslides,p25_s16,main_text
+W033,sector_EDGE_0033,extreme precipitation,pluvial floods,p27_s18,main_text
+W034,sector_EDGE_0034,extreme precipitation,coastal flooding,p27_s34,main_text
+W035,sector_EDGE_0035,extreme precipitation,river flooding,p27_s38,main_text
+W036,sector_EDGE_0036,fresh groundwater,spring boxes,p29_s31,main_text
+W037,sector_EDGE_0037,long-term warming,heat stress,p30_s8,main_text
+W038,sector_EDGE_0038,wildfire,water resources,p30_s28,main_text
+W039,sector_EDGE_0039,extreme precipitation,food production,p30_s28,main_text
+W040,sector_EDGE_0040,drought,persistent drought,p31_s12,main_text
+W041,sector_EDGE_0041,drought,extreme precipitation,p31_s15,main_text
+W042,sector_EDGE_0042,pacific,soil moisture,p31_s15,main_text
+W043,sector_EDGE_0043,natural recharge,fresh groundwater,p31_s17,main_text
+W044,sector_EDGE_0044,higher temperature,water quality,p32_s27,main_text
+W045,sector_EDGE_0045,glacier retreat,water quality,p32_s29,main_text
+W046,sector_EDGE_0046,algal blooms,water quality,p32_s31,main_text
+W047,sector_EDGE_0047,flood,gastrointestinal illness,p32_s38,main_text
+W048,sector_EDGE_0048,drought,river dilution capacities,p32_s39,main_text
+W049,sector_EDGE_0049,water and surface temperatures,water quality,p33_s15,main_text
+W050,sector_EDGE_0050,soil erosion,sediment load,p33_s16,main_text
+W051,sector_EDGE_0051,extreme precipitation,sediment loads,p33_s32,main_text
+W052,sector_EDGE_0052,drought,food production,p34_s17,main_text
+W053,sector_EDGE_0053,irrigation,extreme precipitation,p34_s28,main_text
+W054,sector_EDGE_0054,irrigation,agro-climatic conditions,p34_s32,main_text
+W055,sector_EDGE_0055,forage,livestock production,p35_s10,main_text
+W056,sector_EDGE_0056,fresh groundwater,crop yield,p35_s14,main_text
+W057,sector_EDGE_0057,hydropower plants,water inputs,p35_s31,main_text
+W058,sector_EDGE_0058,hydropower reservoirs,ghg emission,p35_s38,main_text
+W059,sector_EDGE_0059,water resource,hydropower generation,p35_s43,main_text
+W060,sector_EDGE_0060,extreme temperature days,energy production,p36_s8,main_text
+W061,sector_EDGE_0061,extreme precipitation,diarrhoea,p36_s20,main_text
+W062,sector_EDGE_0062,urbanization,peak discharge,p37_s25,main_text
+W063,sector_EDGE_0063,storm,catchment response,p37_s25,main_text
+W064,sector_EDGE_0064,land use change,extreme precipitation,p37_s25,main_text
+W065,sector_EDGE_0065,population growth,water resource,p37_s27,main_text
+W066,sector_EDGE_0066,informal settlements,water security,p37_s31,main_text
+W067,sector_EDGE_0067,flood,disabled populations,p39_s12,main_text
+W068,sector_EDGE_0068,“coastal niño,extreme precipitation,p39_s14,main_text
+W069,sector_EDGE_0069,extreme precipitation,river discharge,p40_s21,main_text
+W070,sector_EDGE_0070,wildfire,wildfire weather conditions,p41_s12,main_text
+W071,sector_EDGE_0071,higher temperature,vegetation changes,p42_s23,main_text
+W072,sector_EDGE_0072,thermal extremes,algal blooms,p42_s24,main_text
+W073,sector_EDGE_0073,eutrophic coastal wetlands,algal blooms,p42_s29,main_text
+W074,sector_EDGE_0074,water resource,armed conflict,p43_s9,main_text
+W075,sector_EDGE_0075,drought,migration,p43_s43,main_text
+W076,sector_EDGE_0076,flood,migration,p43_s43,main_text
+W077,sector_EDGE_0077,migration,pasture management,p45_s11,main_text
+W078,sector_EDGE_0078,higher temperature,water trail access,p45_s22,main_text
+W079,sector_EDGE_0079,sea-level rise,salt-water intrusion,p46_s0,main_text
+W080,sector_EDGE_0080,hydrological cycle,terrestrial hydrological cycle,p46_s10,main_text
+W081,sector_EDGE_0081,snow,glacier retreat,p46_s12,main_text
+W082,sector_EDGE_0082,extreme precipitation,water cycle,p46_s17,main_text
+W083,sector_EDGE_0083,extreme precipitation,precipitation change,p47_s15,main_text
+W084,sector_EDGE_0084,soil moisture,et,p49_s2,main_text
+W085,sector_EDGE_0085,soil moisture,annual mean soil,p50_s6,main_text
+W086,sector_EDGE_0086,plant transpiration,soil moisture,p51_s2,main_text
+W087,sector_EDGE_0087,drought,glacier runoff,p52_s9,main_text
+W088,sector_EDGE_0088,runoff,water shortages,p52_s10,main_text
+W089,sector_EDGE_0089,snow,water inputs,p53_s2,main_text
+W090,sector_EDGE_0090,higher temperature,annual mean frozen volume,p53_s10,main_text
+W091,sector_EDGE_0091,soil moisture,agricultural drought,p58_s35,main_text
+W092,sector_EDGE_0092,extreme precipitation,fresh groundwater,p60_s15,main_text
+W093,sector_EDGE_0093,drought,global land area,p60_s25,main_text
+W094,sector_EDGE_0094,drought,drought severity,p60_s25,main_text
+W095,sector_EDGE_0095,precipitation intensity,fresh groundwater,p61_s11,main_text
+W096,sector_EDGE_0096,fresh groundwater,doc concentrations,p61_s15,main_text
+W097,sector_EDGE_0097,land use change,groundwater systems,p61_s24,main_text
+W098,sector_EDGE_0098,irrigation,lake levels,p61_s35,main_text
+W099,sector_EDGE_0099,drought,water pollution,p62_s7,main_text
+W100,sector_EDGE_0100,sea-level rise,eutrophication,p62_s7,main_text
+W101,sector_EDGE_0101,extreme precipitation,soil erosion,p62_s20,main_text
+W102,sector_EDGE_0102,overall drought,crop yield,p63_s6,main_text
+W103,sector_EDGE_0103,land use change,soil moisture,p63_s13,main_text
+W104,sector_EDGE_0104,full irrigation,yields,p63_s18,main_text
+W105,sector_EDGE_0105,population growth,bio-energy crops,p63_s24,main_text
+W106,sector_EDGE_0106,land use change,irrigation water demand,p63_s26,main_text
+W107,sector_EDGE_0107,industrial water,energy production,p64_s22,main_text
+W108,sector_EDGE_0108,snow,water resource,p64_s25,main_text
+W109,sector_EDGE_0109,seasonality,hydropower production,p64_s26,main_text
+W110,sector_EDGE_0110,extreme precipitation,hydropower production,p65_s3,main_text
+W111,sector_EDGE_0111,dry and wet scenarios,hydropower production,p65_s8,main_text
+W112,sector_EDGE_0112,hydropower production,flood loads,p65_s19,main_text
+W113,sector_EDGE_0113,water resource,thermoelectric production capacity,p65_s26,main_text
+W114,sector_EDGE_0114,extreme precipitation,mining operations,p65_s41,main_text
+W115,sector_EDGE_0115,water quality,saltwater intrusion,p66_s28,main_text
+W116,sector_EDGE_0116,rapid urbanisation,groundwater levels,p67_s5,main_text
+W117,sector_EDGE_0117,lowest ghg emission,biodiversity,p67_s22,main_text
+W118,sector_EDGE_0118,warming and precipitation alteration,fresh groundwater,p67_s22,main_text
+W119,sector_EDGE_0119,high endemism,water resource,p68_s1,main_text
+W120,sector_EDGE_0120,habitat modification,extinction,p68_s7,main_text
+W121,sector_EDGE_0121,invasive species,biodiversity,p68_s7,main_text
+W122,sector_EDGE_0122,lowest ghg emission,fresh groundwater,p68_s13,main_text
+W123,sector_EDGE_0123,urbanization,armed conflict,p68_s27,main_text
+W124,sector_EDGE_0124,higher temperature,asylum applications,p69_s5,main_text
+W125,sector_EDGE_0125,future wet season rainfall,water resource,p70_s3,main_text
+W126,sector_EDGE_0126,sea-level rise,saltwater inundation,p70_s5,main_text
+W127,sector_EDGE_0127,extreme precipitation,precipitation variability,p70_s10,main_text
+W128,sector_EDGE_0128,sea-level rise,freshwater wetlands,p70_s12,main_text
+W129,sector_EDGE_0129,extreme precipitation,sediment load,p71_s0,main_text
+W130,sector_EDGE_0130,flood,urban water,p71_s2,main_text
+W131,sector_EDGE_0131,water resources,energy production,p72_s22,main_text
+W132,sector_EDGE_0132,sea-level rise,population pressure,p73_s29,main_text
+W133,sector_EDGE_0133,irrigation,crop yield,p76_s6,main_text
+W134,sector_EDGE_0134,drought,et demand,p76_s6,main_text
+W135,sector_EDGE_0135,heat stress,canopy temperatures,p76_s6,main_text
+W136,sector_EDGE_0136,irrigation,humid heat extremes,p76_s9,main_text
+W137,sector_EDGE_0137,irrigation expansion,water resource,p76_s31,main_text
+W138,sector_EDGE_0138,drainage,flood,p79_s5,main_text
+W139,sector_EDGE_0139,water reservoirs,droughts,p82_s28,main_text
+W140,sector_EDGE_0140,drought,water withdrawals,p89_s34,main_text
+W141,sector_EDGE_0141,improved cultivars,crop systems,p91_s0,main_text
+W142,sector_EDGE_0142,agronomic practices,water management,p91_s0,main_text
+W143,sector_EDGE_0143,cropping pattern,financial incentives,p91_s0,main_text
+W144,sector_EDGE_0144,farm irrigation,capacity building,p91_s0,main_text
+W145,sector_EDGE_0145,migration,heat stress,p91_s0,main_text
+W146,sector_EDGE_0146,agro-forestry,riverine floods,p91_s0,main_text
+W147,sector_EDGE_0147,forestry interventions,soil erosion,p91_s0,main_text
+W148,sector_EDGE_0148,livestock production,sediment load,p91_s0,main_text
+W149,sector_EDGE_0149,drought,availability change,p91_s0,main_text
+W150,sector_EDGE_0150,precipitation variability,coastal hazards,p91_s0,main_text
+W151,sector_EDGE_0151,drought,wheat yield,p92_s8,main_text
+W152,sector_EDGE_0152,irrigation,drought,p92_s8,main_text
+W153,sector_EDGE_0153,drought,soil erosion,p93_s2,main_text
+W154,sector_EDGE_0154,cyclonic storms,flood,p93_s4,main_text
+W155,sector_EDGE_0155,crop systems,water management,p96_s0,main_text
+W156,sector_EDGE_0156,farm irrigation,water management,p96_s0,main_text
+W157,sector_EDGE_0157,farm irrigation,agronomic practices,p96_s0,main_text
+W158,sector_EDGE_0158,improved cultivars,cropping pattern,p96_s0,main_text
+W159,sector_EDGE_0159,agro-forestry,crop systems,p96_s0,main_text
+W160,sector_EDGE_0160,improved cultivars,farm irrigation,p96_s0,main_text
+W161,sector_EDGE_0161,cropping pattern,water management,p96_s0,main_text
+W162,sector_EDGE_0162,improved cultivars,agronomic practices,p96_s0,main_text
+W163,sector_EDGE_0163,agro-forestry,farm irrigation,p96_s0,main_text
+W164,sector_EDGE_0164,soil moisture conservation water,water management,p96_s0,main_text
+W165,sector_EDGE_0165,soil moisture conservation,cropping pattern,p96_s0,main_text
+W166,sector_EDGE_0166,farm irrigation,agro-forestry,p96_s0,main_text
+W167,sector_EDGE_0167,soil moisture conservation,water management,p96_s0,main_text
+W168,sector_EDGE_0168,improved cultivars,agro-forestry,p96_s0,main_text
+W169,sector_EDGE_0169,agronomic practices,agro-forestry,p96_s0,main_text
+W170,sector_EDGE_0170,farm irrigation,cropping pattern,p96_s0,main_text
+W171,sector_EDGE_0171,cropping pattern,agronomic practices,p96_s0,main_text
+W172,sector_EDGE_0172,crop systems,farm irrigation,p96_s0,main_text
+W173,sector_EDGE_0173,agro-forestry,agronomic practices,p96_s0,main_text
+W174,sector_EDGE_0174,improved cultivars,water management,p96_s0,main_text
+W175,sector_EDGE_0175,farm irrigation,urban water,p96_s0,main_text
+W176,sector_EDGE_0176,cropping pattern,urban water,p96_s0,main_text
+W177,sector_EDGE_0177,agro-forestry,water management,p96_s0,main_text
+W178,sector_EDGE_0178,soil moisture conservation,agronomic practices,p96_s0,main_text
+W179,sector_EDGE_0179,soil moisture conservation water,agronomic practices,p96_s0,main_text
+W180,sector_EDGE_0180,irrigation,coastal flooding,p101_s0,main_text
+W181,sector_EDGE_0181,glacier runoff,harvest failure,p101_s0,main_text
+W182,sector_EDGE_0182,maladaptive outcomes,ghg emission,p103_s7,main_text
+W183,sector_EDGE_0183,mitigation technologies,water withdrawals,p103_s11,main_text
+W184,sector_EDGE_0184,intensive groundwater pumping,food production,p103_s13,main_text
+W185,sector_EDGE_0185,sufficient clean water,water security,p110_s4,main_text
+W186,sector_EDGE_0186,extreme precipitation,water quality,p110_s10,main_text
+W187,sector_EDGE_0187,higher sea levels,water security,p110_s11,main_text
+W188,sector_EDGE_0188,water resources,water security,p110_s12,main_text
+W189,sector_EDGE_0189,extreme precipitation,river water,p111_s6,main_text
+W190,sector_EDGE_0190,evaporation,fresh groundwater,p111_s6,main_text
+W191,sector_EDGE_0191,warmer atmosphere,extreme precipitation,p111_s18,main_text
+W192,sector_EDGE_0192,extreme precipitation,infrastructural damage,p112_s2,main_text
+W193,sector_EDGE_0193,droughts,global production,p112_s13,main_text
+W194,sector_EDGE_0194,agricultural drought,food production,p113_s7,main_text
+W195,sector_EDGE_0195,wetter soils,flood,p113_s13,main_text
+W196,sector_EDGE_0196,glacier water,flood,p113_s15,main_text
+W197,sector_EDGE_0197,population growth,droughts,p113_s18,main_text
+W198,sector_EDGE_0198,droughts,energy production,p113_s20,main_text
+W199,sector_EDGE_0199,desertification,migration,p113_s27,main_text
+W200,sector_EDGE_0200,extreme precipitation,yields,p114_s16,main_text
+W201,sector_EDGE_0201,drought,water application rates,p114_s30,main_text
+W202,sector_EDGE_0202,flood-resistant seed varieties,irrigation,p114_s30,main_text
+W203,sector_EDGE_0203,efficient irrigation,soil moisture,p114_s30,main_text
+W204,sector_EDGE_0204,cropping pattern,local knowledge,p115_s3,main_text
+W205,sector_EDGE_0205,dietary change,ghg emission,p118_s63,references
+W206,sector_EDGE_0206,drought,groundwater resources,p120_s73,references
+W207,sector_EDGE_0207,direct air capture,ghg emission,p121_s54,references
+W208,sector_EDGE_0208,green water anomalies,crop yield,p122_s60,references
+W209,sector_EDGE_0209,population growth,water shortages,p123_s6,references
+W210,sector_EDGE_0210,higher temperature,malaria,p125_s37,references
+W211,sector_EDGE_0211,water tankers market,water quality,p125_s52,references
+W212,sector_EDGE_0212,drought,inter-ethnic trust,p127_s2,references
+W213,sector_EDGE_0213,extreme precipitation,water security,p129_s2,references
+W214,sector_EDGE_0214,insurance adoption,crop yield,p129_s23,references
+W215,sector_EDGE_0215,irrigation,indian summer monsoon,p133_s27,references
+W216,sector_EDGE_0216,soil erosion,water quality,p136_s32,references
+W217,sector_EDGE_0217,sea-level rise,migration,p136_s57,references
+W218,sector_EDGE_0218,storm,water quality,p140_s16,references
+W219,sector_EDGE_0219,wildfire,organic carbon yields,p141_s45,references
+W220,sector_EDGE_0220,land use change,freshwater macroinvertebrates,p142_s38,references
+W221,sector_EDGE_0221,fresh groundwater,extinction,p144_s50,references
+W222,sector_EDGE_0222,thermal stratification,water quality,p146_s47,references
+W223,sector_EDGE_0223,urbanization,fresh groundwater,p147_s9,references
+W224,sector_EDGE_0224,soil erosion,agricultural productivity loss,p147_s64,references
+W225,sector_EDGE_0225,glacier retreat,hydropower production,p152_s25,references
+W226,sector_EDGE_0226,fresh groundwater,poverty,p152_s74,references
+W227,sector_EDGE_0227,glacier retreat,river discharge,p153_s38,references
+W228,sector_EDGE_0228,heat stress,crop yield,p154_s13,references
+W229,sector_EDGE_0229,chemical emissions,water quality,p154_s36,references
+W230,sector_EDGE_0230,land use change,soil infiltration capacity,p155_s45,references
+W231,sector_EDGE_0231,extreme precipitation,flood,p155_s66,references
+W232,sector_EDGE_0232,socio-economic scenarios,water quality,p159_s76,references
+W233,sector_EDGE_0233,irrigation,wheat yields,p161_s43,references
+W234,sector_EDGE_0234,fresh groundwater,irrigation,p161_s77,references

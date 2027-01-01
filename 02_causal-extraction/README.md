@@ -44,7 +44,7 @@ The Stage 2 training and development data consist of example sentences generated
 
 The final Stage 1 classifier was trained on all sentences, using rule-based labels with manual corrections. The evaluation sentences in Notebook `02` are part of this training data and keep the uncorrected rule-based labels. The metrics in that notebook therefore show agreement with these labels on sentences seen during training. They do not measure accuracy against human judgment or performance on unseen texts.
 
-Notebooks `07`–`14` in `region/causal-extraction/notebooks/` evaluate the extraction results for both the regional and sectoral analyses.
+Notebooks `07`–`15` in `region/causal-extraction/notebooks/` evaluate the extraction results for both the regional and sectoral analyses.
 
 | Notebook | Content |
 | --- | --- |
@@ -56,6 +56,7 @@ Notebooks `07`–`14` in `region/causal-extraction/notebooks/` evaluate the extr
 | `12_chapter_level_recall` | Checks how many of 40 Executive Summary relationships appear in the Stage 2 output and the final network. |
 | `13_atomic_causal_relationship_coverage` | Repeats the matching in a pilot after splitting six statements into individual cause-effect pairs. |
 | `14_relationship_recurrence_and_capture` | Examines whether repeated mentions and importance are associated with network coverage. |
+| [`15_water_final_evaluation`](region/causal-extraction/notebooks/15_water_final_evaluation.ipynb) | Calculates agreement and textual support for 234 edges in the Water chapter from human judgments. |
 
 Notebook `07` is based on human annotations of sentences from the same corpus, which were also part of the Stage 1 training data. In notebooks `08`–`14`, the relationships were assessed using an LLM, and the analyses are exploratory.
 
@@ -64,6 +65,8 @@ Notebook `07` is based on human annotations of sentences from the same corpus, w
 Notebooks `07`–`14` can be run without running notebooks `00`–`06`. They summarize saved assessment results in `region/causal-extraction/data/outputs/validation/` and do not require an OpenAI API key, the original PDF files or trained models. They need pandas, NumPy, SciPy, Matplotlib and openpyxl. They do not repeat the human annotation or the LLM-based assessment.
 
 The data files do not include the source passages from the IPCC report. The passages can be found in the chapters listed under [Input data](#input-data).
+
+Notebook `15` uses pandas and the [Water assessment data](region/causal-extraction/data/outputs/validation/water_final_evaluation/README.md). It runs independently of the extraction notebooks and requires no API key or source PDFs.
 
 ## Output
 
