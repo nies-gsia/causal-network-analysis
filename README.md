@@ -45,7 +45,7 @@ Some parts of the code require an OpenAI API key. Users need to prepare their ow
 
 The datasets generated during this study are available at:
 
-[Figshare repository](https://figshare.com/s/a9fdde6c000370202b0f)
+[https://doi.org/10.6084/m9.figshare.31471966](https://doi.org/10.6084/m9.figshare.31471966)
 
 ## Code availability
 
