@@ -12,7 +12,7 @@ Each row of `edges.csv` identifies a directed edge from `cause` to `effect`. The
 
 ## Judgments
 
-The annotation tool (version 0.12.1, criteria 2026-12-21b) recorded 529 judgments. In `judgments.csv`, `edge_id` links to the edge list and `rater` identifies a reader within this dataset.
+The annotation tool recorded 529 judgments. In `judgments.csv`, `edge_id` links to the edge list and `rater` identifies a reader within this dataset.
 
 - `primary`: two of five readers (R1–R5) assessed each edge independently, giving 468 judgments.
 - `adjudication`: a sixth reader (A) assessed the 61 edges with a disagreement in at least one scope. This reader had previously assessed W133, W137 and W199. Only the judgments from the adjudication round enter the vote for these three edges.
