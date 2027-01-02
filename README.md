@@ -51,7 +51,7 @@ The datasets generated during this study are available at:
 
 An archived version of this repository is available on Zenodo:
 
-[ZENODO_DOI](https://doi.org/10.5281/zenodo.25871458)
+[https://doi.org/10.5281/zenodo.25871458](https://doi.org/10.5281/zenodo.25871458)
 
 ## License
 
